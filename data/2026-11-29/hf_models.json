@@ -1,0 +1,239 @@
+[
+ {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "likes": 6655,
+  "downloads": 177012,
+  "pipeline": "image-text-to-text",
+  "trending": 790.5
+ },
+ {
+  "id": "unsloth/Inkling-2-Mini-GGUF",
+  "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+  "likes": 1704,
+  "downloads": 3621301,
+  "pipeline": "image-text-to-text",
+  "trending": 706
+ },
+ {
+  "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "likes": 764,
+  "downloads": 473980,
+  "pipeline": "text-generation",
+  "trending": 630
+ },
+ {
+  "id": "SulphurAI/Sulphur-3",
+  "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+  "likes": 1470,
+  "downloads": 759937,
+  "trending": 533
+ },
+ {
+  "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+  "likes": 1114,
+  "downloads": 1297386,
+  "pipeline": "image-text-to-text",
+  "trending": 385
+ },
+ {
+  "id": "inworld/voice-isolator",
+  "url": "https://huggingface.co/inworld/voice-isolator",
+  "likes": 1057,
+  "downloads": 22810,
+  "pipeline": "audio-to-audio",
+  "trending": 354
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 13882,
+  "downloads": 3063511,
+  "pipeline": "image-to-video",
+  "trending": 333
+ },
+ {
+  "id": "llamaindex/OCRia-nano-1",
+  "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+  "likes": 420,
+  "downloads": 9982,
+  "pipeline": "image-to-text",
+  "trending": 296
+ },
+ {
+  "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "likes": 378,
+  "downloads": 97896,
+  "pipeline": "text-generation",
+  "trending": 291
+ },
+ {
+  "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+  "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+  "likes": 397,
+  "downloads": 2331,
+  "pipeline": "text-to-image",
+  "trending": 277
+ },
+ {
+  "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+  "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+  "likes": 315,
+  "downloads": 974,
+  "pipeline": "image-to-image",
+  "trending": 250
+ },
+ {
+  "id": "apple/DepthPro2",
+  "url": "https://huggingface.co/apple/DepthPro2",
+  "likes": 1397,
+  "downloads": 0,
+  "pipeline": "depth-estimation",
+  "trending": 147.5
+ },
+ {
+  "id": "strata-engine/Inkling-2-Mini-Strata",
+  "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+  "likes": 356,
+  "downloads": 5018,
+  "pipeline": "image-text-to-text",
+  "trending": 120
+ },
+ {
+  "id": "baidu/ERNIE-5.5-Flash-Preview",
+  "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+  "likes": 433,
+  "downloads": 3585,
+  "pipeline": "text-generation",
+  "trending": 120
+ },
+ {
+  "id": "Qwen/Qwen3.8-27B",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+  "likes": 22014,
+  "downloads": 5507087,
+  "pipeline": "image-text-to-text",
+  "trending": 112
+ },
+ {
+  "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+  "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
+  "likes": 383,
+  "downloads": 22971,
+  "pipeline": "text-generation",
+  "trending": 111
+ },
+ {
+  "id": "ai-sage/GigaChat4-708B-A41B",
+  "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+  "likes": 147,
+  "downloads": 644,
+  "pipeline": "text-generation",
+  "trending": 110
+ },
+ {
+  "id": "inclusionAI/Ling-3.2-air",
+  "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+  "likes": 331,
+  "downloads": 2797,
+  "trending": 104
+ },
+ {
+  "id": "sand-ai/MAGI-2-preview",
+  "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+  "likes": 421,
+  "downloads": 0,
+  "pipeline": "image-text-to-video",
+  "trending": 98
+ },
+ {
+  "id": "facebook/sam-3d-body-dinov3",
+  "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+  "likes": 2237,
+  "downloads": 22652,
+  "trending": 92
+ },
+ {
+  "id": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
+  "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+  "likes": 289,
+  "downloads": 39569,
+  "pipeline": "image-text-to-text",
+  "trending": 89.5
+ },
+ {
+  "id": "black-forest-labs/flux-3-image-klein-comfy",
+  "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+  "likes": 4857,
+  "downloads": 830099,
+  "pipeline": "image-to-image",
+  "trending": 85.5
+ },
+ {
+  "id": "higurashi-ai/Haru-4B",
+  "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+  "likes": 1166,
+  "downloads": 11170,
+  "pipeline": "audio-to-audio",
+  "trending": 82
+ },
+ {
+  "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+  "url": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+  "likes": 4519,
+  "downloads": 1976924,
+  "pipeline": "image-text-to-text",
+  "trending": 80.5
+ },
+ {
+  "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+  "url": "https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+  "likes": 1104,
+  "downloads": 636548,
+  "pipeline": "text-to-image",
+  "trending": 78
+ },
+ {
+  "id": "inclusionAI/Ming-Image-0.2-Design",
+  "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+  "likes": 234,
+  "downloads": 714,
+  "pipeline": "text-to-image",
+  "trending": 77
+ },
+ {
+  "id": "facebook/sam3",
+  "url": "https://huggingface.co/facebook/sam3",
+  "likes": 8464,
+  "downloads": 1675720,
+  "pipeline": "mask-generation",
+  "trending": 74.5
+ },
+ {
+  "id": "KRAFTON/Raon-1-mini",
+  "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+  "likes": 233,
+  "downloads": 1951,
+  "pipeline": "text-generation",
+  "trending": 73.5
+ },
+ {
+  "id": "harness-hub/Qwen3.8-27B-pi-adapted",
+  "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-pi-adapted",
+  "likes": 1229,
+  "downloads": 4528,
+  "pipeline": "image-text-to-text",
+  "trending": 73
+ },
+ {
+  "id": "inclusionAI/LingSante-3.1-flash",
+  "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+  "likes": 282,
+  "downloads": 2606,
+  "pipeline": "text-generation",
+  "trending": 72
+ }
+]

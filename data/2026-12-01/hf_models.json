@@ -1,0 +1,238 @@
+[
+ {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "likes": 7072,
+  "downloads": 264829,
+  "pipeline": "image-text-to-text",
+  "trending": 1002
+ },
+ {
+  "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "likes": 1078,
+  "downloads": 793413,
+  "pipeline": "text-generation",
+  "trending": 863
+ },
+ {
+  "id": "baidu/Unlimited-SVG",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "likes": 659,
+  "downloads": 206,
+  "pipeline": "image-text-to-text",
+  "trending": 633
+ },
+ {
+  "id": "SulphurAI/Sulphur-3",
+  "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+  "likes": 1606,
+  "downloads": 1033077,
+  "trending": 510
+ },
+ {
+  "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+  "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+  "likes": 564,
+  "downloads": 4002,
+  "pipeline": "image-to-image",
+  "trending": 444
+ },
+ {
+  "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "likes": 507,
+  "downloads": 201798,
+  "pipeline": "text-generation",
+  "trending": 359
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 14214,
+  "downloads": 3075785,
+  "pipeline": "image-to-video",
+  "trending": 354
+ },
+ {
+  "id": "unsloth/Inkling-2-Mini-GGUF",
+  "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+  "likes": 1848,
+  "downloads": 4564134,
+  "pipeline": "image-text-to-text",
+  "trending": 200
+ },
+ {
+  "id": "ibm-granite/granite-docling-v2-2b",
+  "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+  "likes": 225,
+  "downloads": 602,
+  "pipeline": "image-text-to-text",
+  "trending": 182
+ },
+ {
+  "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+  "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+  "likes": 533,
+  "downloads": 3190,
+  "pipeline": "text-to-image",
+  "trending": 177
+ },
+ {
+  "id": "mistralai/Mistral-Multimodal-Embed-1B",
+  "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+  "likes": 191,
+  "downloads": 932,
+  "pipeline": "feature-extraction",
+  "trending": 166
+ },
+ {
+  "id": "Amazon-FMR/Ergo",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "likes": 150,
+  "downloads": 41,
+  "pipeline": "text-generation",
+  "trending": 143
+ },
+ {
+  "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+  "likes": 1225,
+  "downloads": 1758702,
+  "pipeline": "image-text-to-text",
+  "trending": 139.5
+ },
+ {
+  "id": "poseljacob/Inkling-2-Mini-tweet-v5",
+  "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+  "likes": 144,
+  "downloads": 0,
+  "trending": 137
+ },
+ {
+  "id": "sand-ai/MAGI-2-preview",
+  "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+  "likes": 523,
+  "downloads": 0,
+  "pipeline": "image-text-to-video",
+  "trending": 123.5
+ },
+ {
+  "id": "llamaindex/OCRia-nano-1",
+  "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+  "likes": 523,
+  "downloads": 17416,
+  "pipeline": "image-to-text",
+  "trending": 118
+ },
+ {
+  "id": "inclusionAI/Ming-Image-0.2-Design",
+  "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+  "likes": 364,
+  "downloads": 1623,
+  "pipeline": "text-to-image",
+  "trending": 117
+ },
+ {
+  "id": "harness-hub/Inkling-2-Mini-pi-adapted",
+  "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
+  "likes": 149,
+  "downloads": 261,
+  "pipeline": "image-text-to-text",
+  "trending": 113
+ },
+ {
+  "id": "Qwen/Qwen3.8-27B",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+  "likes": 22184,
+  "downloads": 4953420,
+  "pipeline": "image-text-to-text",
+  "trending": 108
+ },
+ {
+  "id": "higurashi-ai/Haru-4B",
+  "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+  "likes": 1302,
+  "downloads": 13368,
+  "pipeline": "audio-to-audio",
+  "trending": 100
+ },
+ {
+  "id": "sliderforthewin/Looped-Qwen3.8-27B",
+  "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+  "likes": 117,
+  "downloads": 0,
+  "trending": 99
+ },
+ {
+  "id": "inworld/voice-isolator",
+  "url": "https://huggingface.co/inworld/voice-isolator",
+  "likes": 1132,
+  "downloads": 32135,
+  "pipeline": "audio-to-audio",
+  "trending": 91
+ },
+ {
+  "id": "facebook/sam-3d-body-dinov3",
+  "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+  "likes": 2445,
+  "downloads": 24036,
+  "trending": 88
+ },
+ {
+  "id": "strata-engine/Inkling-2-Mini-Strata",
+  "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+  "likes": 421,
+  "downloads": 6428,
+  "pipeline": "image-text-to-text",
+  "trending": 85.5
+ },
+ {
+  "id": "RightNowAI/duplex-v0",
+  "url": "https://huggingface.co/RightNowAI/duplex-v0",
+  "likes": 104,
+  "downloads": 68,
+  "pipeline": "audio-to-audio",
+  "trending": 82
+ },
+ {
+  "id": "black-forest-labs/flux-3-image-klein-comfy",
+  "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+  "likes": 5027,
+  "downloads": 816112,
+  "pipeline": "image-to-image",
+  "trending": 79.5
+ },
+ {
+  "id": "ibm-granite/granite-docling-v2-500m",
+  "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m",
+  "likes": 114,
+  "downloads": 423,
+  "pipeline": "image-text-to-text",
+  "trending": 77
+ },
+ {
+  "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+  "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
+  "likes": 474,
+  "downloads": 30850,
+  "pipeline": "text-generation",
+  "trending": 75
+ },
+ {
+  "id": "apple/DepthPro2",
+  "url": "https://huggingface.co/apple/DepthPro2",
+  "likes": 1472,
+  "downloads": 0,
+  "pipeline": "depth-estimation",
+  "trending": 74.5
+ },
+ {
+  "id": "Ashmotv/H3-Style-Transfer-LoRA",
+  "url": "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA",
+  "likes": 105,
+  "downloads": 8329,
+  "pipeline": "image-to-video",
+  "trending": 74
+ }
+]

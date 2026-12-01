@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-qppr-rxr4-jjq2",
+  "cve": "CVE-2026-140098",
+  "severity": "medium",
+  "summary": "Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`",
+  "url": "https://github.com/advisories/GHSA-qppr-rxr4-jjq2",
+  "published": "2026-12-01T19:02:48Z"
+ },
+ {
+  "id": "GHSA-8wcq-xq25-7fhm",
+  "cve": "CVE-2026-140014",
+  "severity": "medium",
+  "summary": "cookie: Private cookie nonces can repeat in processes that fork",
+  "url": "https://github.com/advisories/GHSA-8wcq-xq25-7fhm",
+  "published": "2026-12-01T19:00:12Z"
+ },
+ {
+  "id": "GHSA-w73w-hhm4-q25p",
+  "cve": "CVE-2026-140099",
+  "severity": "low",
+  "summary": "Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
+  "url": "https://github.com/advisories/GHSA-w73w-hhm4-q25p",
+  "published": "2026-12-01T18:42:05Z"
+ },
+ {
+  "id": "GHSA-hvp5-3mrg-q5hg",
+  "cve": "CVE-2026-140102",
+  "severity": "high",
+  "summary": "http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
+  "url": "https://github.com/advisories/GHSA-hvp5-3mrg-q5hg",
+  "published": "2026-12-01T18:41:09Z"
+ },
+ {
+  "id": "GHSA-955h-xwp6-26x3",
+  "cve": null,
+  "severity": "medium",
+  "summary": "SiYuan Publish service exposes block memos to Readers",
+  "url": "https://github.com/advisories/GHSA-955h-xwp6-26x3",
+  "published": "2026-12-01T18:39:28Z"
+ },
+ {
+  "id": "GHSA-6jpm-p5cq-9q44",
+  "cve": "CVE-2026-140012",
+  "severity": "medium",
+  "summary": "Terser: Input sourcemap sourcesContent leaks, revealing input source code",
+  "url": "https://github.com/advisories/GHSA-6jpm-p5cq-9q44",
+  "published": "2026-12-01T18:35:11Z"
+ },
+ {
+  "id": "GHSA-x8j4-g9rr-8j87",
+  "cve": "CVE-2026-139998",
+  "severity": "high",
+  "summary": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
+  "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87",
+  "published": "2026-12-01T18:28:24Z"
+ },
+ {
+  "id": "GHSA-8wpx-2pj4-ggvx",
+  "cve": "CVE-2026-139999",
+  "severity": "medium",
+  "summary": "React Router: Cross-scheme CSRF bypass in Origin validation",
+  "url": "https://github.com/advisories/GHSA-8wpx-2pj4-ggvx",
+  "published": "2026-12-01T18:27:30Z"
+ },
+ {
+  "id": "GHSA-7m2v-44vx-v55w",
+  "cve": "CVE-2026-139997",
+  "severity": "medium",
+  "summary": "React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
+  "url": "https://github.com/advisories/GHSA-7m2v-44vx-v55w",
+  "published": "2026-12-01T18:25:22Z"
+ },
+ {
+  "id": "GHSA-c4gv-fww2-jp3r",
+  "cve": "CVE-2026-140003",
+  "severity": "high",
+  "summary": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
+  "url": "https://github.com/advisories/GHSA-c4gv-fww2-jp3r",
+  "published": "2026-12-01T18:23:50Z"
+ },
+ {
+  "id": "GHSA-pf93-24xc-xgxc",
+  "cve": "CVE-2026-140016",
+  "severity": "critical",
+  "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+  "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc",
+  "published": "2026-12-01T18:21:15Z"
+ },
+ {
+  "id": "GHSA-v36f-rjg3-3v46",
+  "cve": "CVE-2026-140004",
+  "severity": "critical",
+  "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+  "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46",
+  "published": "2026-12-01T18:20:33Z"
+ },
+ {
+  "id": "GHSA-9g4r-f5gq-qjrr",
+  "cve": "CVE-2026-140005",
+  "severity": "high",
+  "summary": "websocket-driver: Denial of service triggered by client sending a single pong frame",
+  "url": "https://github.com/advisories/GHSA-9g4r-f5gq-qjrr",
+  "published": "2026-12-01T18:19:11Z"
+ },
+ {
+  "id": "GHSA-5qm2-87xf-x3ff",
+  "cve": "CVE-2026-140011",
+  "severity": "high",
+  "summary": "permessage-deflate-ruby: Memory exhaustion triggered by message decompression",
+  "url": "https://github.com/advisories/GHSA-5qm2-87xf-x3ff",
+  "published": "2026-12-01T18:18:31Z"
+ },
+ {
+  "id": "GHSA-vp89-2qrg-8fwc",
+  "cve": "CVE-2026-140103",
+  "severity": "medium",
+  "summary": "http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival",
+  "url": "https://github.com/advisories/GHSA-vp89-2qrg-8fwc",
+  "published": "2026-12-01T18:15:48Z"
+ },
+ {
+  "id": "GHSA-37g9-w4hg-h9qr",
+  "cve": "CVE-2026-140009",
+  "severity": "high",
+  "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+  "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr",
+  "published": "2026-12-01T18:12:48Z"
+ },
+ {
+  "id": "GHSA-c859-jr93-m5j4",
+  "cve": "CVE-2026-140006",
+  "severity": "medium",
+  "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+  "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+  "published": "2026-12-01T18:06:47Z"
+ },
+ {
+  "id": "GHSA-hqmv-qgp3-jx75",
+  "cve": "CVE-2026-140007",
+  "severity": "medium",
+  "summary": "minimatch: Global pattern cache retains large expansions, enabling memory exhaustion",
+  "url": "https://github.com/advisories/GHSA-hqmv-qgp3-jx75",
+  "published": "2026-12-01T18:05:29Z"
+ },
+ {
+  "id": "GHSA-cf2h-pxjq-68xw",
+  "cve": "CVE-2026-140008",
+  "severity": "high",
+  "summary": "minimatch: Quadratic compile time for long wildcard patterns (regression in 11.0.0 `mergeRows`)",
+  "url": "https://github.com/advisories/GHSA-cf2h-pxjq-68xw",
+  "published": "2026-12-01T18:00:15Z"
+ },
+ {
+  "id": "GHSA-9wmg-23wv-h297",
+  "cve": "CVE-2026-140010",
+  "severity": "high",
+  "summary": "HTML Minifier Next: Regular expressions in `minify()` cause O(n²) backtracking on ignored and custom-fragment content",
+  "url": "https://github.com/advisories/GHSA-9wmg-23wv-h297",
+  "published": "2026-12-01T17:56:57Z"
+ },
+ {
+  "id": "GHSA-2g46-22mc-6gwp",
+  "cve": "CVE-2026-85393",
+  "severity": "high",
+  "summary": "node-forge: RSA PKCS#1 v1.5 signature forgery via extra elements in nested DigestAlgorithm",
+  "url": "https://github.com/advisories/GHSA-2g46-22mc-6gwp",
+  "published": "2026-12-01T17:53:12Z"
+ },
+ {
+  "id": "GHSA-f858-585q-v7xp",
+  "cve": null,
+  "severity": "high",
+  "summary": "FlexViz: Cross-site scripting through a map style in a shared or imported dashboard spec",
+  "url": "https://github.com/advisories/GHSA-f858-585q-v7xp",
+  "published": "2026-12-01T17:41:14Z"
+ },
+ {
+  "id": "GHSA-pmw7-2mfv-4592",
+  "cve": "CVE-2026-63194",
+  "severity": "high",
+  "summary": "Bahmni-Core: Path traversal enables arbitrary file write via admin CSV import",
+  "url": "https://github.com/advisories/GHSA-pmw7-2mfv-4592",
+  "published": "2026-12-01T17:30:00Z"
+ },
+ {
+  "id": "GHSA-cg9w-r5g6-cxq5",
+  "cve": "CVE-2026-63192",
+  "severity": "high",
+  "summary": "Bahmni-Core: High Risk Patient Search is Vulnerable to SQL Injection",
+  "url": "https://github.com/advisories/GHSA-cg9w-r5g6-cxq5",
+  "published": "2026-12-01T17:22:16Z"
+ },
+ {
+  "id": "GHSA-ghv9-86vm-4v8m",
+  "cve": "CVE-2026-137199",
+  "severity": "critical",
+  "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+  "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+  "published": "2026-12-01T02:58:48Z"
+ },
+ {
+  "id": "GHSA-v775-f652-7rv6",
+  "cve": "CVE-2026-137200",
+  "severity": "high",
+  "summary": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
+  "url": "https://github.com/advisories/GHSA-v775-f652-7rv6",
+  "published": "2026-12-01T02:56:43Z"
+ },
+ {
+  "id": "GHSA-637h-v79h-mvqf",
+  "cve": "CVE-2026-137181",
+  "severity": "high",
+  "summary": "OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access",
+  "url": "https://github.com/advisories/GHSA-637h-v79h-mvqf",
+  "published": "2026-12-01T02:54:09Z"
+ },
+ {
+  "id": "GHSA-2rq8-3rm6-2w8f",
+  "cve": "CVE-2026-139995",
+  "severity": "high",
+  "summary": "React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
+  "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+  "published": "2026-12-01T02:39:03Z"
+ },
+ {
+  "id": "GHSA-qhgm-jj2j-75wj",
+  "cve": "CVE-2026-139996",
+  "severity": "high",
+  "summary": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
+  "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
+  "published": "2026-12-01T02:36:18Z"
+ },
+ {
+  "id": "GHSA-mjj8-rxh9-q8f5",
+  "cve": "CVE-2026-139994",
+  "severity": "medium",
+  "summary": "React Router: Cross-site Scripting due to escapeHtml use in meta refresh HTML attributes",
+  "url": "https://github.com/advisories/GHSA-mjj8-rxh9-q8f5",
+  "published": "2026-12-01T02:31:25Z"
+ },
+ {
+  "id": "GHSA-4whp-jx7j-xvrm",
+  "cve": null,
+  "severity": "medium",
+  "summary": "Hugo highlight wrapperClass option allows stored cross-site scripting",
+  "url": "https://github.com/advisories/GHSA-4whp-jx7j-xvrm",
+  "published": "2026-12-01T02:24:46Z"
+ },
+ {
+  "id": "GHSA-r48v-r4vw-h9v8",
+  "cve": null,
+  "severity": "medium",
+  "summary": "Hugo: Build-host file disclosure through path traversal in vendored module metadata",
+  "url": "https://github.com/advisories/GHSA-r48v-r4vw-h9v8",
+  "published": "2026-12-01T02:23:54Z"
+ },
+ {
+  "id": "GHSA-cx3c-rmcx-ff35",
+  "cve": null,
+  "severity": "medium",
+  "summary": "OpenTelemetry Collector: exporterhelper metadata partition-key collisions allow cross-tenant telemetry mixture",
+  "url": "https://github.com/advisories/GHSA-cx3c-rmcx-ff35",
+  "published": "2026-12-01T01:59:32Z"
+ },
+ {
+  "id": "GHSA-qxr8-q827-836c",
+  "cve": "CVE-2026-137196",
+  "severity": "medium",
+  "summary": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+  "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
+  "published": "2026-12-01T01:39:39Z"
+ },
+ {
+  "id": "GHSA-p79r-mf8q-r78h",
+  "cve": "CVE-2026-137190",
+  "severity": "high",
+  "summary": "Vite+: Shell Command Injection via an Unvalidated Registry Version String",
+  "url": "https://github.com/advisories/GHSA-p79r-mf8q-r78h",
+  "published": "2026-12-01T01:35:46Z"
+ },
+ {
+  "id": "GHSA-5qr3-w62x-jmwx",
+  "cve": "CVE-2026-137191",
+  "severity": "high",
+  "summary": "Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
+  "url": "https://github.com/advisories/GHSA-5qr3-w62x-jmwx",
+  "published": "2026-12-01T01:31:44Z"
+ },
+ {
+  "id": "GHSA-8r27-mm5g-38ww",
+  "cve": null,
+  "severity": "high",
+  "summary": "blakesmith/ar: Denial of service through negative archive-member size",
+  "url": "https://github.com/advisories/GHSA-8r27-mm5g-38ww",
+  "published": "2026-12-01T01:27:06Z"
+ },
+ {
+  "id": "GHSA-q8r2-h7c5-29vp",
+  "cve": null,
+  "severity": "high",
+  "summary": "Go Event Log: Denial of service through unknown event types",
+  "url": "https://github.com/advisories/GHSA-q8r2-h7c5-29vp",
+  "published": "2026-12-01T01:24:13Z"
+ },
+ {
+  "id": "GHSA-r32g-3hfv-h4jj",
+  "cve": "CVE-2026-137188",
+  "severity": "medium",
+  "summary": "PinePaper MCP: Server-side request forgery in URL fetching",
+  "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
+  "published": "2026-12-01T01:14:38Z"
+ },
+ {
+  "id": "GHSA-5xhm-p3jx-2fmc",
+  "cve": "CVE-2026-137187",
+  "severity": "medium",
+  "summary": "@zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
+  "url": "https://github.com/advisories/GHSA-5xhm-p3jx-2fmc",
+  "published": "2026-12-01T00:53:25Z"
+ }
+]

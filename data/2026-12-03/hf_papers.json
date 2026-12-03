@@ -1,0 +1,242 @@
+[
+ {
+  "title": "Representation-Augmented Diffusions",
+  "url": "https://huggingface.co/papers/2611.38485",
+  "upvotes": 1,
+  "summary": "Diffusion models achieve state-of-the-art sample quality but lack an inherent mechanism to learn explicit semantic representations of the data. We propose Representation-Augmented Diffusions (RAD), a new class of diffusion models that augments the denoising process with semantic representations as latent variables. We derive a variational lower bound for this model that recovers existing represent"
+ },
+ {
+  "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+  "url": "https://huggingface.co/papers/2611.36290",
+  "upvotes": 0,
+  "summary": "Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the next action. This process is computationally expensive: accumulating screenshots incurs substantial prefill overhead, while generating reasoning and actions demands extensive decoding. We present SpecGUI, a training-free, plug-and-play framework that co-designs speculative decoding a"
+ },
+ {
+  "title": "Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations",
+  "url": "https://huggingface.co/papers/2611.31621",
+  "upvotes": 2,
+  "summary": "Reasoning models degrade as their context grows, so longer reasoning traces do not by themselves give longer effective horizons. One way to extend the horizon is to compress the reasoning history into a compact state from time to time and continue from the state. Existing methods train the state with the final-answer reward or distill it from a stronger model. Neither signal is tailored to measure"
+ },
+ {
+  "title": "Contact-WAM: Unifying Geometry and Touch in World Action Models",
+  "url": "https://huggingface.co/papers/2612.01086",
+  "upvotes": 1,
+  "summary": "World action models learn how the world responds to a robot's motion by generating future observations together with actions. Most of them, however, predict only future camera images, while contact-rich manipulation also depends on the 3D geometry needed to align parts and on contact that only touch reveals. We present Contact-WAM, a 10.5B-parameter unified world action model that jointly predicts"
+ },
+ {
+  "title": "cosmicjellyfish: Fisher-matrix and Monte Carlo forecasts for cosmological surveys in Python and JAX",
+  "url": "https://huggingface.co/papers/2611.38546",
+  "upvotes": 1,
+  "summary": "cosmicjellyfish is a Python package for Fisher-matrix and Monte Carlo forecasts of cosmological surveys. It is the current version of cosmicfishpie, the Python successor of the CosmicFish code, and has been used in about ten publications since the Euclid forecast-validation programme. It computes the observables of photometric galaxy clustering and weak lensing, spectroscopic galaxy clustering, 21"
+ },
+ {
+  "title": "Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts",
+  "url": "https://huggingface.co/papers/2612.00485",
+  "upvotes": 1,
+  "summary": "Repository-level instructions act as persistent configuration for coding agents, yet projects increasingly maintain parallel files for different tools. These files can appear reasonable in isolation while prescribing incompatible actions. We estimate how often such cross-tool conflicts occur and test whether lightweight screeners can distinguish them from legitimate tool-specific guidance. Two ann"
+ },
+ {
+  "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+  "url": "https://huggingface.co/papers/2611.40556",
+  "upvotes": 1,
+  "summary": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation and restricted visibility under large viewpoint variations. While video diffusion priors offer a promising alternative, the iterative denoising incurs substantial computational costs, and autoregressi"
+ },
+ {
+  "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+  "url": "https://huggingface.co/papers/2612.00565",
+  "upvotes": 7,
+  "summary": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail that evaluates multi-step recovery plans rather than isolated calls. It discards any plan that can violate policy on any branch, uses randomized logs to bound all candidate risks simultaneously so gua"
+ },
+ {
+  "title": "Mighty Models, Terrible Teammates",
+  "url": "https://huggingface.co/papers/2612.01514",
+  "upvotes": 1,
+  "summary": "Today's leading AI models excel at solo problem-solving, yet collaborative work still breaks down over poor communication and under-informing, a friction human users increasingly feel and downstream models suffer from directly. Pairing seven frontier models across four collaborative engineering tasks with private constraints (702 live episodes, 4,042 pairwise teammate preferences and 2,560 mid-tas"
+ },
+ {
+  "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
+  "url": "https://huggingface.co/papers/2611.36109",
+  "upvotes": 5,
+  "summary": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of"
+ },
+ {
+  "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+  "url": "https://huggingface.co/papers/2611.39870",
+  "upvotes": 2,
+  "summary": "Recent advances in agentic models are expanding the role of language models from reasoning and responding to interacting with applications and acting on behalf of users. Bringing this transition to on-device intelligence requires developing reliable agentic capabilities within stringent memory and computational budgets. Existing work, however, either develops proprietary construction recipes for l"
+ },
+ {
+  "title": "MySAM: Inverting Any Object Identity into the Prompt Space of SAM3",
+  "url": "https://huggingface.co/papers/2612.01964",
+  "upvotes": 7,
+  "summary": "We address personalized segmentation, where given a single reference image with a masked object, the goal is to segment all objects sharing its identity in a new image, and nothing when it is absent. SAM3, the most capable segmentation foundation model, does not support this task since language cannot always describe what sets an object apart from its look-alikes. We show that the prompt space of "
+ },
+ {
+  "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+  "url": "https://huggingface.co/papers/2612.00750",
+  "upvotes": 11,
+  "summary": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds o"
+ },
+ {
+  "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+  "url": "https://huggingface.co/papers/2612.01883",
+  "upvotes": 1,
+  "summary": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark that assesses anonymization along three complementary desiderata: identity suppression, utility preservation, and robustness to malicious inputs. Using TUTUS, we conduct a systemati"
+ },
+ {
+  "title": "ICAD: Search-based Algorithm for CAD Reconstruction",
+  "url": "https://huggingface.co/papers/2611.37246",
+  "upvotes": 1,
+  "summary": "We propose a search-based approach to CAD reverse engineering that recovers a CAD program from a triangle mesh. Our method outperform state-of-the-art accuracy being generally faster than existing approaches, and running on a standard desktop CPU. The pipeline is multi-stage: First, primitive detectors extract candidate extrusions and revolutions from the target mesh to seed an initial population;"
+ },
+ {
+  "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
+  "url": "https://huggingface.co/papers/2611.10746",
+  "upvotes": 1,
+  "summary": "Lane-level maps provide foundational structured road information for navigation, intelligent driving, and intelligent transportation systems. Understanding road-scene semantics from structural and contextual cues is essential for reliable lane-level map updating, yet remains challenging in production due to occlusions, ambiguous lane markings, temporary obstacles, and viewpoint changes, while down"
+ },
+ {
+  "title": "DramaFlow: A State-Driven Multi-Agent Pipeline for Industrial Short-Drama Video Production",
+  "url": "https://huggingface.co/papers/2612.00084",
+  "upvotes": 2,
+  "summary": "Industrial short-drama production is turning to AI video generation for shorter shooting cycles, lower cost, and rapid creative iteration after script or market feedback. A release-ready episode, however, is not a collection of independent clips: existing workflows leave the production state -- who wears what, who stands where, and how the camera relates to them -- implicit in prompts, so acting d"
+ },
+ {
+  "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+  "url": "https://huggingface.co/papers/2612.02432",
+  "upvotes": 5,
+  "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones o"
+ },
+ {
+  "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+  "url": "https://huggingface.co/papers/2611.39630",
+  "upvotes": 11,
+  "summary": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to steer such biases. We investigate the opportunities and limits of this approach. We build a controlled behavioral test bed of seven cue conflicts across spatial, chromatic, spectral, a"
+ },
+ {
+  "title": "Diffusion Large Language Models as Judges: Accuracy, Latency and Biases",
+  "url": "https://huggingface.co/papers/2611.36705",
+  "upvotes": 1,
+  "summary": "LLM judges, Large Language Models that evaluate the outputs of other language models, suffer from evaluation biases, such as position and verbosity. Autoregressive LLMs, today's standard, read their input sequentially, whereas Diffusion Large Language Models (dLLMs) can read it with bidirectional attention. Hence, dLLMs are strong candidates as judges. In this work we present the first evaluation "
+ },
+ {
+  "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+  "url": "https://huggingface.co/papers/2612.01881",
+  "upvotes": 2,
+  "summary": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network timeout, overwriting a concurrent security patch, or acting on a frozen account. To solve this problem, we introduce En"
+ },
+ {
+  "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
+  "url": "https://huggingface.co/papers/2611.37400",
+  "upvotes": 0,
+  "summary": "Offline retrieval-augmented generation (RAG) on edge devices receives knowledge as signed packs of text and precomputed embedding vectors. Prior work showed that a signature does not bind the vectors to the text, that any verifier which accepts recomputed vectors within a cosine tolerance concedes a predictable share of queries, and that on a Raspberry Pi 5 the recomputation needed for exact check"
+ },
+ {
+  "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
+  "url": "https://huggingface.co/papers/2611.36272",
+  "upvotes": 11,
+  "summary": "Diffusion transformers require repeated, computationally intensive denoising evaluations, motivating low-bit weight and activation quantization. Yet low-bit activation quantization can degrade generation quality. We identify a source of this degradation in classifier-free guidance (CFG): existing quantizers process conditional and unconditional branches independently, while CFG amplifies their dif"
+ },
+ {
+  "title": "Stereo Geometry Transformer",
+  "url": "https://huggingface.co/papers/2612.01501",
+  "upvotes": 0,
+  "summary": "We present Stereo Geometry Transformer (SGT), a large transformer for full-resolution stereo matching with strong zero-shot generalization. Despite the success of transformers in 3D vision, effective model scaling for full-resolution stereo matching remains challenging. SGT retains simple geometric guidance and uses standard vision transformer architectures for disparity initialization and iterati"
+ },
+ {
+  "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+  "url": "https://huggingface.co/papers/2612.00173",
+  "upvotes": 1,
+  "summary": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that the terminal is inherently a visually rich environment: modern Terminal User Int"
+ },
+ {
+  "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+  "url": "https://huggingface.co/papers/2612.01153",
+  "upvotes": 15,
+  "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past interactions. Several methods rely on domain-specific pretraining or label historic"
+ },
+ {
+  "title": "Steering Policies with Emergent Registers",
+  "url": "https://huggingface.co/papers/2612.01958",
+  "upvotes": 1,
+  "summary": "Vision-language-action (VLA) policies acquire rich manipulation skills, yet deployment may require using these skills in ways not seen during training, such as manipulating new objects, correcting an ongoing reach, or avoiding a designated region. Test-time steering can provide guidance to the policy for these issues without retraining. Prior steering methods largely modify the action-generation p"
+ },
+ {
+  "title": "SCoPE: Leveraging Search and Confirmatory Patterns in Eye-Gaze Improves Gaze-Guided Medical Image Analysis",
+  "url": "https://huggingface.co/papers/2612.00189",
+  "upvotes": 6,
+  "summary": "Image-based medical diagnosis involves distinct phases of visual attention, including exploratory search for potential abnormalities and focused inspection of diagnostic evidence. Despite their distinct visual characteristics, existing gaze prediction models do not explicitly distinguish between these phases. We introduce SCoPE, a finding-conditioned gaze predictor that models the distinct spatial"
+ },
+ {
+  "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
+  "url": "https://huggingface.co/papers/2612.02445",
+  "upvotes": 1,
+  "summary": "Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image independently overlooks details visible in other views, while generative restoration may introduce plausible content that does not match the scene. Using complementary views is challenging because viewpoint changes, partial overlap, and varying image quality make useful reference"
+ },
+ {
+  "title": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
+  "url": "https://huggingface.co/papers/2611.38227",
+  "upvotes": 7,
+  "summary": "Can the geometric predictions of pretrained feed-forward models be improved without retraining or fine-tuning? We investigate training-free looped inference across five geometric foundation models: VGGT, Pi3, Depth Anything~3, MapAnything, and VGGT-Ω. We introduce LoopVGGT, an architecture-aware framework that replays a contiguous block window with damped updates while preserving each backbone's n"
+ },
+ {
+  "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+  "url": "https://huggingface.co/papers/2612.01681",
+  "upvotes": 16,
+  "summary": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in the interaction history is sufficient for later decisions and struggle with accumulating context noise and irreversible co"
+ },
+ {
+  "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+  "url": "https://huggingface.co/papers/2611.40699",
+  "upvotes": 8,
+  "summary": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:anagentobservesego-centricRGBviewsandexecutescontinuous6-DoFactionsin3Dspacetosee"
+ },
+ {
+  "title": "Quantum Negativity Is Monogamous",
+  "url": "https://huggingface.co/papers/2611.40361",
+  "upvotes": 0,
+  "summary": "He and Vidal conjectured that the squared negativity obeys N_{AB}^2+N_{AC}^2 le N_{A|BC}^2 for every pure state of three parties. I prove this conjecture in all finite dimensions. This gives a computable monogamy relation in every dimension."
+ },
+ {
+  "title": "Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost",
+  "url": "https://huggingface.co/papers/2611.35121",
+  "upvotes": 3,
+  "summary": "Chatbots and AI agents often answer from the few passages that a search puts on top, so the order of the search results decides what they can use. Rerankers set this order. Decision models are AI models built for one type of task: given a question about some input, they answer yes or no, pick one of several options or give a score, with a probability for each answer. Because they write no text, th"
+ },
+ {
+  "title": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
+  "url": "https://huggingface.co/papers/2612.00868",
+  "upvotes": 1,
+  "summary": "Retrieval systems and agents use reranker scores not only to order candidates but as decisions: which documents to keep, and whether any is relevant. Current models trade one use for the other: rerankers order well but decide poorly at one threshold, and a dedicated decision model decides well but ranks worse. Instinct-Reranker (0.8B, 2B, and 4B) judges each candidate on its own under a task instr"
+ },
+ {
+  "title": "RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop",
+  "url": "https://huggingface.co/papers/2611.23855",
+  "upvotes": 0,
+  "summary": "Can AI agents design robots that work in the real world? We introduce RoboBuilder, a benchmark in which coding agents co-design a robot's hardware and program from standard parts, motors and a custom 3D-printed part, and every design that passes in simulation is built and tested on a physical course. Simulation alone is not enough: under public part data, none of 15 initial passing designs crossed"
+ },
+ {
+  "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+  "url": "https://huggingface.co/papers/2612.02356",
+  "upvotes": 57,
+  "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosy"
+ },
+ {
+  "title": "VeriScope: Measuring Verification-Ready Verilog Artifacts",
+  "url": "https://huggingface.co/papers/2612.01356",
+  "upvotes": 0,
+  "summary": "Large language models (LLMs) are increasingly used in hardware-oriented coding workflows, yet open resources for evaluating first-pass RTL beyond execution remain limited. We present VeriScope, an open benchmark and evaluation suite of 568 problems spanning basic combinational gates through module-level designs and a 95-task L4+ top-end slice (92 L4 system tasks plus 3 L5 stress tests). A develope"
+ },
+ {
+  "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+  "url": "https://huggingface.co/papers/2612.02431",
+  "upvotes": 63,
+  "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, "
+ },
+ {
+  "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+  "url": "https://huggingface.co/papers/2612.02442",
+  "upvotes": 140,
+  "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "id": "Amazon-FMR/Ergo",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "likes": 1595,
+  "downloads": 3035,
+  "pipeline": "text-generation",
+  "trending": 1381
+ },
+ {
+  "id": "baidu/Unlimited-SVG",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "likes": 1328,
+  "downloads": 5610,
+  "pipeline": "image-text-to-text",
+  "trending": 1112
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "likes": 3890,
+  "downloads": 286752,
+  "pipeline": "image-text-to-text",
+  "trending": 905
+ },
+ {
+  "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "likes": 1075,
+  "downloads": 881090,
+  "pipeline": "text-generation",
+  "trending": 665
+ },
+ {
+  "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+  "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+  "likes": 560,
+  "downloads": 5452,
+  "pipeline": "image-to-image",
+  "trending": 493
+ },
+ {
+  "id": "SulphurAI/Sulphur-3",
+  "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+  "likes": 1339,
+  "downloads": 1105896,
+  "trending": 402
+ },
+ {
+  "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "likes": 459,
+  "downloads": 230289,
+  "pipeline": "text-generation",
+  "trending": 394
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 13778,
+  "downloads": 3059203,
+  "pipeline": "image-to-video",
+  "trending": 358
+ },
+ {
+  "id": "unsloth/Inkling-2-Mini-GGUF",
+  "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+  "likes": 1704,
+  "downloads": 4862336,
+  "pipeline": "image-text-to-text",
+  "trending": 352
+ },
+ {
+  "id": "ibm-granite/granite-docling-v2-2b",
+  "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+  "likes": 329,
+  "downloads": 3088,
+  "pipeline": "image-text-to-text",
+  "trending": 275
+ },
+ {
+  "id": "google/cellgemma-e4b",
+  "url": "https://huggingface.co/google/cellgemma-e4b",
+  "likes": 318,
+  "downloads": 1544,
+  "pipeline": "text-generation",
+  "trending": 263
+ },
+ {
+  "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+  "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+  "likes": 457,
+  "downloads": 3488,
+  "pipeline": "text-to-image",
+  "trending": 261
+ },
+ {
+  "id": "inclusionAI/Ming-Image-0.2-Design",
+  "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+  "likes": 307,
+  "downloads": 1979,
+  "pipeline": "text-to-image",
+  "trending": 261
+ },
+ {
+  "id": "mistralai/Mistral-Multimodal-Embed-1B",
+  "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+  "likes": 286,
+  "downloads": 3636,
+  "pipeline": "feature-extraction",
+  "trending": 246
+ },
+ {
+  "id": "Qwen/Qwen3.8-27B",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+  "likes": 20806,
+  "downloads": 4794947,
+  "pipeline": "image-text-to-text",
+  "trending": 232
+ },
+ {
+  "id": "poseljacob/Inkling-2-Mini-tweet-v5",
+  "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+  "likes": 275,
+  "downloads": 0,
+  "trending": 227
+ },
+ {
+  "id": "sand-ai/MAGI-2-preview",
+  "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+  "likes": 426,
+  "downloads": 0,
+  "pipeline": "image-text-to-video",
+  "trending": 204
+ },
+ {
+  "id": "facebook/sam-3d-body-dinov3",
+  "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+  "likes": 2196,
+  "downloads": 24957,
+  "trending": 197
+ },
+ {
+  "id": "llamaindex/OCRia-nano-1",
+  "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+  "likes": 432,
+  "downloads": 20043,
+  "pipeline": "image-to-text",
+  "trending": 175
+ },
+ {
+  "id": "strata-engine/Inkling-2-Mini-Strata",
+  "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+  "likes": 333,
+  "downloads": 6709,
+  "pipeline": "image-text-to-text",
+  "trending": 160
+ },
+ {
+  "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+  "likes": 1063,
+  "downloads": 1903528,
+  "pipeline": "image-text-to-text",
+  "trending": 158.2
+ },
+ {
+  "id": "facebook/sam3",
+  "url": "https://huggingface.co/facebook/sam3",
+  "likes": 7601,
+  "downloads": 1637839,
+  "pipeline": "mask-generation",
+  "trending": 154
+ },
+ {
+  "id": "black-forest-labs/flux-3-image-klein-comfy",
+  "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+  "likes": 3940,
+  "downloads": 812556,
+  "pipeline": "image-to-image",
+  "trending": 152
+ },
+ {
+  "id": "sliderforthewin/Looped-Qwen3.8-27B",
+  "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+  "likes": 182,
+  "downloads": 0,
+  "trending": 148
+ },
+ {
+  "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+  "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+  "likes": 174,
+  "downloads": 0,
+  "trending": 146
+ },
+ {
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "likes": 5220,
+  "downloads": 564875,
+  "pipeline": "image-text-to-text",
+  "trending": 144
+ },
+ {
+  "id": "LumineResearch/Lumine2",
+  "url": "https://huggingface.co/LumineResearch/Lumine2",
+  "likes": 182,
+  "downloads": 39,
+  "pipeline": "image-text-to-text",
+  "trending": 135
+ },
+ {
+  "id": "harness-hub/Inkling-2-Mini-pi-adapted",
+  "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
+  "likes": 164,
+  "downloads": 623,
+  "pipeline": "image-text-to-text",
+  "trending": 131
+ },
+ {
+  "id": "caveman-so/caveling-2-mini",
+  "url": "https://huggingface.co/caveman-so/caveling-2-mini",
+  "likes": 156,
+  "downloads": 867,
+  "pipeline": "image-text-to-text",
+  "trending": 129
+ },
+ {
+  "id": "ai-sage/GigaChat4-708B-A41B",
+  "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+  "likes": 168,
+  "downloads": 1951,
+  "pipeline": "text-generation",
+  "trending": 127
+ }
+]

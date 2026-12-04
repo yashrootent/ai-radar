@@ -1,0 +1,242 @@
+[
+ {
+  "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+  "url": "https://huggingface.co/papers/2612.00725",
+  "upvotes": 1,
+  "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage"
+ },
+ {
+  "title": "KnowinAgent-for-RoboDojo Technical Report",
+  "url": "https://huggingface.co/papers/2612.01893",
+  "upvotes": 3,
+  "summary": "We present KnowinAgent-for-RoboDojo (KARD), an embodied-agent harness for bimanual manipulation built around a fixed vision-language model (VLM) without demonstrations or weight updates. A coding agent controls both arms through short Python programs with immediate outcome checks, delegating fine contact alignment to a local agent under explicit step and motion limits. During scored practice, the "
+ },
+ {
+  "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+  "url": "https://huggingface.co/papers/2612.03411",
+  "upvotes": 3,
+  "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for"
+ },
+ {
+  "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+  "url": "https://huggingface.co/papers/2612.03907",
+  "upvotes": 3,
+  "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared laye"
+ },
+ {
+  "title": "Native Autoregressive Few-step Video Diffusion Model",
+  "url": "https://huggingface.co/papers/2612.04334",
+  "upvotes": 20,
+  "summary": "We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional pretrained model, requiring an additional ODE-init stage to bridge the gap between bidirectional and AR models, yielding subopti"
+ },
+ {
+  "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
+  "url": "https://huggingface.co/papers/2612.02243",
+  "upvotes": 3,
+  "summary": "Multimodal large language models (MLLMs) predominantly rely on CLIP-style vision encoders trained with image-text contrastive learning, leading to a limitation when MLLMs are deployed in the physical world. Recent works attempt to enhance the spatial capability of CLIP-style vision encoders. However, by incorporating both semantic and spatial information into the same patch tokens, these methods u"
+ },
+ {
+  "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+  "url": "https://huggingface.co/papers/2611.41659",
+  "upvotes": 24,
+  "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E)"
+ },
+ {
+  "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+  "url": "https://huggingface.co/papers/2612.02821",
+  "upvotes": 7,
+  "summary": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated s"
+ },
+ {
+  "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+  "url": "https://huggingface.co/papers/2612.04347",
+  "upvotes": 8,
+  "summary": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips. We present TTT-Drive, a local-to-global framework tailored to this structure: views synchronize"
+ },
+ {
+  "title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
+  "url": "https://huggingface.co/papers/2612.03034",
+  "upvotes": 0,
+  "summary": "Shown two videos with the same content but different temporal structure, Multimodal LLMs (MLLMs) struggle to tell them apart. Motivated by the Platonic Representation Hypothesis, we ask: is the temporal information captured by the vision encoder preserved throughout all layers of the language decoder? To this end, we measure the alignment between the visual representations from the MLLM's vision e"
+ },
+ {
+  "title": "Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction",
+  "url": "https://huggingface.co/papers/2612.03183",
+  "upvotes": 2,
+  "summary": "LLM pre-training commonly treats every token in a training sequence as an independent sample of the gradient. Under this assumption, gradient noise scales as 1/(BS) for batch size B and sequence length S, so B is halved whenever S is doubled. We show that this rule breaks down beyond a certain length, and that the point where it breaks down can be measured. Guided by a simple model of how gradient"
+ },
+ {
+  "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+  "url": "https://huggingface.co/papers/2612.03329",
+  "upvotes": 25,
+  "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet made such a breakthrough, because the field lacks trustworthy verification of progress. Benchmarks for AI-driven ML research have proliferated, but many are built automatically or by crowdsourcing, w"
+ },
+ {
+  "title": "Werracle v2.0: Constant-Storage EVM Procedural Oracles, Multi-Chain OEV Surveillance, and Formally Verified Liquidation Models",
+  "url": "https://huggingface.co/papers/2609.30719",
+  "upvotes": 2,
+  "summary": "Decentralized finance (DeFi) protocols face a severe storage and latency barrier when embedding adaptive risk scoring directly inside Ethereum Virtual Machine (EVM) smart contracts: storing 100,000 FP32 neural weights on-chain demands ~250M SSTORE gas (or ~80M gas via bytecode storage), while Zero-Knowledge Machine Learning (ZK-ML) incurs 10--300 s off-chain proving latency and ~380k verification "
+ },
+ {
+  "title": "Fast and Adaptive Visual Memory for Video and World Models",
+  "url": "https://huggingface.co/papers/2612.04174",
+  "upvotes": 3,
+  "summary": "We present CodecMem, a fast (100+ fps) and adaptive codec for long-context video and world models. We introduce the first motion-compensated tubelet codec designed for generative video models: to encode an observation, it warps its own reconstruction of the previous frame with estimated flow and stores additional multi-scale tubelets only where this warping fails. We condition video models on this"
+ },
+ {
+  "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+  "url": "https://huggingface.co/papers/2611.41874",
+  "upvotes": 2,
+  "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answering a question about a million-token document. Millie 2 streams model weights by predicting which experts a layer will us"
+ },
+ {
+  "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+  "url": "https://huggingface.co/papers/2612.04274",
+  "upvotes": 3,
+  "summary": "A user tells an AI assistant that a one-week delivery delay is fine, or a packaging change is fine, but not both. An orchestrator splits the request across parallel subagents. Each part passes its own check, yet the merged plan can break the rule: accepted, but wrong. We tested which handoff designs keep such requirements in seven preregistered layers with over 8,000 workflows and nine models, sco"
+ },
+ {
+  "title": "SWGDN: Improving Gated Delta Networks with Sliding-Window Attention",
+  "url": "https://huggingface.co/papers/2611.33257",
+  "upvotes": 5,
+  "summary": "Linear attention compresses historical context into a fixed-size recurrent state, reducing the computational and memory costs of long-sequence modeling. From the perspective of test-time regression (TTR), the state matrix can be viewed as an online-learned regression model, where keys and values serve as inputs and targets respectively, and queries are used to read from the model. From this perspe"
+ },
+ {
+  "title": "GovernRAG: Governance of Retrieval and Response Generation",
+  "url": "https://huggingface.co/papers/2612.02208",
+  "upvotes": 3,
+  "summary": "Industrial maintenance assistants use Retrieval-Augmented Generation (RAG) to answer questions from equipment manuals, standard operating procedures, inspection reports, and troubleshooting records. Access-aware retrieval, document versioning, evidence tracking, grounding checks, and abstention address individual failure modes, but do not jointly preserve the scope of a human deployment approval a"
+ },
+ {
+  "title": "Used Is Not READ: Testing LiDAR and Radar Grounding in Driving VLMs",
+  "url": "https://huggingface.co/papers/2612.01612",
+  "upvotes": 3,
+  "summary": "When poor lighting or blur hides camera detail, LiDAR and radar can still give driving vision-language models (VLMs) distance and motion measurements. Their benefit depends on how accurately the model reports them, but altering or removing an input shows only that it is used, not that it is read. We ask whether VLMs report these measurements accurately and how representation, training, and degrade"
+ },
+ {
+  "title": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+  "url": "https://huggingface.co/papers/2611.36547",
+  "upvotes": 13,
+  "summary": "Expert pruning, the process of removing a subset of routed experts from a Mixture-of-Experts (MoE) model, is a popular way to reduce the size of MoE models. However, currently, state-of-the-art methods fail to push beyond the 50% sparsity mark without significant accuracy degradation. Specifically, past this mark, models usually become task-specific or collapse in accuracy. In this paper, we show "
+ },
+ {
+  "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+  "url": "https://huggingface.co/papers/2612.02878",
+  "upvotes": 4,
+  "summary": "Scenario-based testing of automated driving systems must cover safety-critical corner cases, which are difficult to collect on real roads and laborious to script in simulation. Existing methods use language models to generate programs in Scenic, a human- and machine-readable domain-specific language for representing driving scenarios. However, generating diverse, executable scenarios that faithful"
+ },
+ {
+  "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+  "url": "https://huggingface.co/papers/2612.01618",
+  "upvotes": 83,
+  "summary": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-spac"
+ },
+ {
+  "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+  "url": "https://huggingface.co/papers/2612.02459",
+  "upvotes": 2,
+  "summary": "Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe that Born-rule attention, whose weights are quantum-measurement probabilities |<Q_k,K_j>|^2 over complex queries and keys, is an exact finite kernel with the rank-one density-matrix feature map rho_x = x x^dagger, since |<Q_k,K_j>|^2 = tr(rh"
+ },
+ {
+  "title": "World Turing Machine: Learning Read-Write Memory for 3D Worlds",
+  "url": "https://huggingface.co/papers/2612.00140",
+  "upvotes": 9,
+  "summary": "Spatial world modeling requires collecting evidence across viewpoints and maintaining it in a persistent state for predictions at unobserved views. However, organizing and accessing such accumulated information over time remains a central challenge. In this study, we introduce the World Turing Machine (WTM), which addresses this through learned read-write computation over an Address-Content memory"
+ },
+ {
+  "title": "CORO-V: Consistent Orientations of Multiple Objects in Video",
+  "url": "https://huggingface.co/papers/2612.04204",
+  "upvotes": 4,
+  "summary": "The orientations of objects in a video are not independent: the surrounding scene and the other objects provide cues about an object's orientation, and the way it changes over time provides another. Current orientation foundation models use neither cue: they estimate each object from a crop and relate at most two of its views. We introduce CORO-V (Consistent ORientations of Objects in Video), a mo"
+ },
+ {
+  "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+  "url": "https://huggingface.co/papers/2611.39516",
+  "upvotes": 11,
+  "summary": "Coding agents are increasingly evaluated on repository-level tasks, where a change is judged by the repository's own tests. Yet much software runs inside a live host program, where correctness depends on runtime state, lifecycle events, and third-party components loaded alongside it. We introduce GameSWE, a benchmark of 150 repair and construction tasks built from open-source mods for 12 popular g"
+ },
+ {
+  "title": "Rethinking Cross-View Geo-Localization: A Probabilistic Motivation",
+  "url": "https://huggingface.co/papers/2612.02623",
+  "upvotes": 4,
+  "summary": "Cross-view geo-localization (CVGL) matches a street-view query, typically a panorama, to a geo-tagged satellite reference image of the same location. Existing methods primarily address the severe viewpoint gap between the two modalities, but pay much less attention to appearance variation caused by weather and daylight. We model a CVGL image as x=Φ(z,v,a,ξ), where Φ is an image formation function "
+ },
+ {
+  "title": "Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation",
+  "url": "https://huggingface.co/papers/2611.37479",
+  "upvotes": 7,
+  "summary": "Generating physically coherent videos from a first frame, a scene description, and an action instruction requires coordinating subject motion with scene geometry and visibility over time. Existing methods commonly use image-plane motion, trajectories, geometry, or rendered outputs as control conditions. Three-dimensional spatial information plays a crucial role in guiding physically plausible vide"
+ },
+ {
+  "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+  "url": "https://huggingface.co/papers/2612.02018",
+  "upvotes": 36,
+  "summary": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models"
+ },
+ {
+  "title": "PVGT: Pixel-Aware Visual Geometry Transformer for Feed-Forward 3D Reconstruction",
+  "url": "https://huggingface.co/papers/2612.03790",
+  "upvotes": 6,
+  "summary": "Feed-forward 3D reconstruction models have made remarkable progress in recovering camera poses and dense geometry from unposed images. However, achieving fine-grained geometric consistency across views remains challenging because multi-view interactions predominantly operate on patch-level representations. We find that simply enlarging the same images by bicubic interpolation reduces depth errors "
+ },
+ {
+  "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
+  "url": "https://huggingface.co/papers/2611.35460",
+  "upvotes": 9,
+  "summary": "Long-horizon narrative reasoning games require agents to integrate clues, retrieve memories, acquire evidence and advance the story through concrete actions. Reasoning and execution are interdependent during interaction, while a shared outcome signal makes it difficult to distinguish errors in intent from failures in execution. To address this problem, we construct Game408, a dataset for game reas"
+ },
+ {
+  "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
+  "url": "https://huggingface.co/papers/2612.00098",
+  "upvotes": 13,
+  "summary": "Consistent long video generation requires preserving entity identity while tracking evolving states. Existing planning-based methods typically predefine entity-state trajectories and visual references, which can diverge from the actual content of generated clips and continuing user inputs. We introduce EvoMA, an Evolving Entity Memory Agent that treats memory management as an online decision-makin"
+ },
+ {
+  "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+  "url": "https://huggingface.co/papers/2612.04228",
+  "upvotes": 11,
+  "summary": "Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world model that unifies these settings through view-time autoregression. Synchro generates one video chunk of any view at a time, conditioned on a shared memory of all given and generated observations. This"
+ },
+ {
+  "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
+  "url": "https://huggingface.co/papers/2612.03522",
+  "upvotes": 1,
+  "summary": "Long-horizon memory-dependent manipulation requires Vision-Language-Action (VLA) models to remember past observations and executed actions. While existing methods attach a memory module to maintain visual history, adding more frames to their memory state increases computation and storage overhead without necessarily improving performance, and visual history alone does not record what the robot has"
+ },
+ {
+  "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+  "url": "https://huggingface.co/papers/2612.04362",
+  "upvotes": 196,
+  "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and con"
+ },
+ {
+  "title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",
+  "url": "https://huggingface.co/papers/2612.01173",
+  "upvotes": 10,
+  "summary": "We introduce RePin, a benchmark for interaction-grounded object memory in egocentric video. Its three connected tasks (Instance Identification, Place Tracking, and Direction Estimation) link a past use event to a specific instance among similar objects, its latest resting place, and that place's direction from the current view. The target object is out of view for place and direction queries. Matc"
+ },
+ {
+  "title": "Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos",
+  "url": "https://huggingface.co/papers/2612.03722",
+  "upvotes": 2,
+  "summary": "Occlusions in monocular video leave 3D human motion underconstrained, even when pretrained diffusion models provide plausible completions. A limb hidden in one interval may be reliably visible elsewhere in the same video. We propose a test-time training (TTT) framework for motion diffusion that turns these observations into a self-supervised recovery objective. We mask the limb in RGB frames where"
+ },
+ {
+  "title": "SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse",
+  "url": "https://huggingface.co/papers/2611.32828",
+  "upvotes": 3,
+  "summary": "Independently pretrained vision and language models may learn shared structures of the same underlying world, providing a foundation for combining them to build multimodal capabilities. However, a key challenge remains in aligning cross-modal feature representations while preserving access to visual information before and after language adaptation. To this end, we propose sparse alignment with vis"
+ },
+ {
+  "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+  "url": "https://huggingface.co/papers/2612.02421",
+  "upvotes": 3,
+  "summary": "Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build means the bug is fixed. We study one trap: a flagged exception handler in a function whose docstring says the exception must propagate. Hidden tests check the documented behavior. In two synthetic-code stu"
+ },
+ {
+  "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+  "url": "https://huggingface.co/papers/2612.03065",
+  "upvotes": 5,
+  "summary": "We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitions, and performance objectives while leaving implementation choices open. Using this method, we construct AscendInfraBench: 24 tasks on Ascend NPUs across Pre-Training, Reinforcement Learning (RL) Training, a"
+ }
+]

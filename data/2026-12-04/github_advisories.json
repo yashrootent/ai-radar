@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-m6qr-m48x-3xhh",
+  "cve": "CVE-2026-137198",
+  "severity": "high",
+  "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+  "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+  "published": "2026-12-04T00:14:09Z"
+ },
+ {
+  "id": "GHSA-c25c-x5r7-2v5m",
+  "cve": "CVE-2026-142610",
+  "severity": "high",
+  "summary": "Laravel: Numeric validation can exhaust resources via extreme exponent input",
+  "url": "https://github.com/advisories/GHSA-c25c-x5r7-2v5m",
+  "published": "2026-12-04T00:07:19Z"
+ },
+ {
+  "id": "GHSA-25v4-hrwm-qj9f",
+  "cve": "CVE-2026-142595",
+  "severity": "medium",
+  "summary": "Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
+  "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
+  "published": "2026-12-04T00:05:04Z"
+ },
+ {
+  "id": "GHSA-xfcm-rmv3-crmq",
+  "cve": "CVE-2026-142596",
+  "severity": "high",
+  "summary": "Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
+  "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
+  "published": "2026-12-04T00:02:36Z"
+ },
+ {
+  "id": "GHSA-hrxw-jjj6-2g2j",
+  "cve": "CVE-2026-144292",
+  "severity": "high",
+  "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+  "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
+  "published": "2026-12-03T23:56:52Z"
+ },
+ {
+  "id": "GHSA-58mf-c3jj-277p",
+  "cve": "CVE-2026-142592",
+  "severity": "high",
+  "summary": "Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion",
+  "url": "https://github.com/advisories/GHSA-58mf-c3jj-277p",
+  "published": "2026-12-03T23:55:28Z"
+ },
+ {
+  "id": "GHSA-f7cc-57h7-qrcg",
+  "cve": "CVE-2026-142591",
+  "severity": "medium",
+  "summary": "Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&`, allowing denial of service via memory amplification",
+  "url": "https://github.com/advisories/GHSA-f7cc-57h7-qrcg",
+  "published": "2026-12-03T23:54:47Z"
+ },
+ {
+  "id": "GHSA-xj2x-f8qw-37mr",
+  "cve": null,
+  "severity": "medium",
+  "summary": "bcrypt: Non-ASCII hash input can cause verification panic",
+  "url": "https://github.com/advisories/GHSA-xj2x-f8qw-37mr",
+  "published": "2026-12-03T23:53:37Z"
+ },
+ {
+  "id": "GHSA-mhj6-xc86-54m8",
+  "cve": "CVE-2026-142593",
+  "severity": "medium",
+  "summary": "Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
+  "url": "https://github.com/advisories/GHSA-mhj6-xc86-54m8",
+  "published": "2026-12-03T23:44:42Z"
+ },
+ {
+  "id": "GHSA-ww2c-pqp9-rvrq",
+  "cve": "CVE-2026-142622",
+  "severity": "low",
+  "summary": "Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback",
+  "url": "https://github.com/advisories/GHSA-ww2c-pqp9-rvrq",
+  "published": "2026-12-03T23:03:14Z"
+ },
+ {
+  "id": "GHSA-ch34-gjmh-c4hp",
+  "cve": "CVE-2026-142637",
+  "severity": "medium",
+  "summary": "Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
+  "url": "https://github.com/advisories/GHSA-ch34-gjmh-c4hp",
+  "published": "2026-12-03T23:00:40Z"
+ },
+ {
+  "id": "GHSA-p9g8-wvh4-2jmx",
+  "cve": "CVE-2026-74870",
+  "severity": "low",
+  "summary": "openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
+  "url": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx",
+  "published": "2026-12-03T22:59:52Z"
+ },
+ {
+  "id": "GHSA-vxf9-vwp6-2w43",
+  "cve": "CVE-2026-74871",
+  "severity": "medium",
+  "summary": "openssl-encrypt sequential XOR cancels the last key-derivation stage",
+  "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43",
+  "published": "2026-12-03T22:52:57Z"
+ },
+ {
+  "id": "GHSA-xp2r-69xx-wgx3",
+  "cve": "CVE-2026-91111",
+  "severity": "medium",
+  "summary": "silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
+  "url": "https://github.com/advisories/GHSA-xp2r-69xx-wgx3",
+  "published": "2026-12-03T22:32:00Z"
+ },
+ {
+  "id": "GHSA-m5w3-5gq7-2crg",
+  "cve": "CVE-2026-91110",
+  "severity": "medium",
+  "summary": "silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
+  "url": "https://github.com/advisories/GHSA-m5w3-5gq7-2crg",
+  "published": "2026-12-03T22:25:48Z"
+ },
+ {
+  "id": "GHSA-c7hh-3mcg-3rjx",
+  "cve": "CVE-2026-88992",
+  "severity": "medium",
+  "summary": "silverstripe/userforms exposes restricted uploaded files through CSV export",
+  "url": "https://github.com/advisories/GHSA-c7hh-3mcg-3rjx",
+  "published": "2026-12-03T22:05:47Z"
+ },
+ {
+  "id": "GHSA-6ppq-9x26-5r92",
+  "cve": null,
+  "severity": "medium",
+  "summary": "OTS Expire override allows creation of non-expiring secrets despite configured maximum TTL",
+  "url": "https://github.com/advisories/GHSA-6ppq-9x26-5r92",
+  "published": "2026-12-03T21:32:59Z"
+ },
+ {
+  "id": "GHSA-92r4-rpw3-7cwm",
+  "cve": null,
+  "severity": "medium",
+  "summary": "OTS Redis storage backend allows non-atomic one-time secret retrieval under concurrent requests",
+  "url": "https://github.com/advisories/GHSA-92r4-rpw3-7cwm",
+  "published": "2026-12-03T21:31:42Z"
+ },
+ {
+  "id": "GHSA-h84h-g58v-xg2h",
+  "cve": "CVE-2026-142644",
+  "severity": "medium",
+  "summary": "Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service",
+  "url": "https://github.com/advisories/GHSA-h84h-g58v-xg2h",
+  "published": "2026-12-03T21:08:03Z"
+ },
+ {
+  "id": "GHSA-h2hg-mfj4-rg7q",
+  "cve": "CVE-2026-142649",
+  "severity": "medium",
+  "summary": "Laravel: `in` / `Rule::in` validation rule bypass via loose comparison",
+  "url": "https://github.com/advisories/GHSA-h2hg-mfj4-rg7q",
+  "published": "2026-12-03T18:54:45Z"
+ },
+ {
+  "id": "GHSA-wwq3-m3j5-wv66",
+  "cve": "CVE-2026-142643",
+  "severity": "medium",
+  "summary": "Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB",
+  "url": "https://github.com/advisories/GHSA-wwq3-m3j5-wv66",
+  "published": "2026-12-03T18:54:21Z"
+ },
+ {
+  "id": "GHSA-f3ph-5p6j-34xr",
+  "cve": "CVE-2026-142624",
+  "severity": "medium",
+  "summary": " Laravel: Nested sometimes validation rules skipped when value is __missing__",
+  "url": "https://github.com/advisories/GHSA-f3ph-5p6j-34xr",
+  "published": "2026-12-03T18:53:55Z"
+ },
+ {
+  "id": "GHSA-cgwv-q695-mj8g",
+  "cve": "CVE-2026-142623",
+  "severity": "medium",
+  "summary": "Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service",
+  "url": "https://github.com/advisories/GHSA-cgwv-q695-mj8g",
+  "published": "2026-12-03T18:53:09Z"
+ },
+ {
+  "id": "GHSA-hv67-wfqj-w9xv",
+  "cve": "CVE-2026-142642",
+  "severity": "medium",
+  "summary": "Laravel: XSS via unescaped Stringable values in Blade component attribute bag",
+  "url": "https://github.com/advisories/GHSA-hv67-wfqj-w9xv",
+  "published": "2026-12-03T18:52:18Z"
+ },
+ {
+  "id": "GHSA-hxc4-wvjf-r59p",
+  "cve": "CVE-2026-142641",
+  "severity": "medium",
+  "summary": "Laravel: File validation bypass via empty input field colliding with an upload in Request::all()",
+  "url": "https://github.com/advisories/GHSA-hxc4-wvjf-r59p",
+  "published": "2026-12-03T18:50:55Z"
+ },
+ {
+  "id": "GHSA-9966-43cq-4mpr",
+  "cve": "CVE-2026-142638",
+  "severity": "medium",
+  "summary": "Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components",
+  "url": "https://github.com/advisories/GHSA-9966-43cq-4mpr",
+  "published": "2026-12-03T18:45:06Z"
+ },
+ {
+  "id": "GHSA-gvpq-g4gw-8p4x",
+  "cve": "CVE-2026-142648",
+  "severity": "medium",
+  "summary": "Laravel: Storage Signed URL Mode Confusion",
+  "url": "https://github.com/advisories/GHSA-gvpq-g4gw-8p4x",
+  "published": "2026-12-03T18:42:12Z"
+ },
+ {
+  "id": "GHSA-cvfq-f547-rv2g",
+  "cve": "CVE-2026-142625",
+  "severity": "medium",
+  "summary": "Laravel: Denial of service in email validation via oversized Unicode domains",
+  "url": "https://github.com/advisories/GHSA-cvfq-f547-rv2g",
+  "published": "2026-12-03T18:20:42Z"
+ },
+ {
+  "id": "GHSA-hmj2-jgmw-v4m4",
+  "cve": "CVE-2026-142650",
+  "severity": "medium",
+  "summary": "Laravel: SQL Injection in Laravel PostgreSQL Query Grammar",
+  "url": "https://github.com/advisories/GHSA-hmj2-jgmw-v4m4",
+  "published": "2026-12-03T18:19:30Z"
+ },
+ {
+  "id": "GHSA-559m-v249-7qw2",
+  "cve": "CVE-2026-142635",
+  "severity": "medium",
+  "summary": "Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection",
+  "url": "https://github.com/advisories/GHSA-559m-v249-7qw2",
+  "published": "2026-12-03T18:17:54Z"
+ },
+ {
+  "id": "GHSA-5xc4-gpwg-p8wq",
+  "cve": "CVE-2026-142626",
+  "severity": "low",
+  "summary": "Laravel: Markdown secured encoding bypassed when Blade views are cached",
+  "url": "https://github.com/advisories/GHSA-5xc4-gpwg-p8wq",
+  "published": "2026-12-03T18:16:35Z"
+ },
+ {
+  "id": "GHSA-6pxv-c29g-cc5h",
+  "cve": "CVE-2026-142634",
+  "severity": "medium",
+  "summary": "Laravel: Eloquent mass-assignment guard bypass via attribute-name normalization mismatch",
+  "url": "https://github.com/advisories/GHSA-6pxv-c29g-cc5h",
+  "published": "2026-12-03T18:09:33Z"
+ },
+ {
+  "id": "GHSA-vfxr-r8f8-gfmp",
+  "cve": "CVE-2026-142636",
+  "severity": "medium",
+  "summary": "Laravel: Sanctum guard can resolve the lowest-ID user when evaluated inside an eager-loaded Eloquent relation definition",
+  "url": "https://github.com/advisories/GHSA-vfxr-r8f8-gfmp",
+  "published": "2026-12-03T18:08:58Z"
+ },
+ {
+  "id": "GHSA-qm7q-q8h9-jg8q",
+  "cve": "CVE-2026-140391",
+  "severity": "medium",
+  "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+  "url": "https://github.com/advisories/GHSA-qm7q-q8h9-jg8q",
+  "published": "2026-12-03T18:07:54Z"
+ },
+ {
+  "id": "GHSA-v5ch-g375-82r6",
+  "cve": "CVE-2026-142645",
+  "severity": "medium",
+  "summary": "Laravel: Temporary signed URL expiration bypass",
+  "url": "https://github.com/advisories/GHSA-v5ch-g375-82r6",
+  "published": "2026-12-03T18:06:34Z"
+ },
+ {
+  "id": "GHSA-6rv8-qj5v-p8ch",
+  "cve": "CVE-2026-142647",
+  "severity": "medium",
+  "summary": "Laravel: Temporary signed URL expiration bypass via unencoded numeric-keyed route parameters",
+  "url": "https://github.com/advisories/GHSA-6rv8-qj5v-p8ch",
+  "published": "2026-12-03T18:00:58Z"
+ },
+ {
+  "id": "GHSA-96p7-33vc-xgf2",
+  "cve": "CVE-2026-142652",
+  "severity": "high",
+  "summary": "Agenta: SQL injection in tracing full-text content filter",
+  "url": "https://github.com/advisories/GHSA-96p7-33vc-xgf2",
+  "published": "2026-12-03T17:59:37Z"
+ },
+ {
+  "id": "GHSA-2mwr-p8j5-rm33",
+  "cve": "CVE-2026-142651",
+  "severity": "high",
+  "summary": "WhoDB: Unauthenticated host file read through forged profile trust",
+  "url": "https://github.com/advisories/GHSA-2mwr-p8j5-rm33",
+  "published": "2026-12-03T17:52:26Z"
+ },
+ {
+  "id": "GHSA-8f3c-h6mw-83ch",
+  "cve": "CVE-2026-88991",
+  "severity": "high",
+  "summary": "silverstripe/userforms allows server-side template injection in email subjects",
+  "url": "https://github.com/advisories/GHSA-8f3c-h6mw-83ch",
+  "published": "2026-12-03T17:41:03Z"
+ },
+ {
+  "id": "GHSA-32cf-mp5x-gv7j",
+  "cve": "CVE-2026-88990",
+  "severity": "high",
+  "summary": "symbiote/silverstripe-advancedworkflow allows server-side code execution through Notify Users email templates",
+  "url": "https://github.com/advisories/GHSA-32cf-mp5x-gv7j",
+  "published": "2026-12-03T17:32:34Z"
+ }
+]

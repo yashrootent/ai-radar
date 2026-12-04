@@ -1,0 +1,237 @@
+[
+ {
+  "id": "Amazon-FMR/Ergo",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "likes": 2042,
+  "downloads": 10312,
+  "pipeline": "text-generation",
+  "trending": 1710
+ },
+ {
+  "id": "baidu/Unlimited-SVG",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "likes": 1610,
+  "downloads": 20060,
+  "pipeline": "image-text-to-text",
+  "trending": 1352
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "likes": 4044,
+  "downloads": 300528,
+  "pipeline": "image-text-to-text",
+  "trending": 837
+ },
+ {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "likes": 612,
+  "downloads": 12,
+  "pipeline": "image-text-to-text",
+  "trending": 591
+ },
+ {
+  "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "likes": 1178,
+  "downloads": 962541,
+  "pipeline": "text-generation",
+  "trending": 552
+ },
+ {
+  "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+  "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+  "likes": 662,
+  "downloads": 7870,
+  "pipeline": "image-to-image",
+  "trending": 458
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 13949,
+  "downloads": 3030400,
+  "pipeline": "image-to-video",
+  "trending": 367
+ },
+ {
+  "id": "ibm-granite/granite-docling-v2-2b",
+  "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+  "likes": 425,
+  "downloads": 6054,
+  "pipeline": "image-text-to-text",
+  "trending": 338
+ },
+ {
+  "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "likes": 514,
+  "downloads": 261617,
+  "pipeline": "text-generation",
+  "trending": 325
+ },
+ {
+  "id": "google/cellgemma-e4b",
+  "url": "https://huggingface.co/google/cellgemma-e4b",
+  "likes": 429,
+  "downloads": 6108,
+  "pipeline": "text-generation",
+  "trending": 323
+ },
+ {
+  "id": "SulphurAI/Sulphur-3",
+  "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+  "likes": 1395,
+  "downloads": 1189108,
+  "trending": 301
+ },
+ {
+  "id": "unsloth/Inkling-2-Mini-GGUF",
+  "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+  "likes": 1765,
+  "downloads": 5151924,
+  "pipeline": "image-text-to-text",
+  "trending": 287
+ },
+ {
+  "id": "openbmb/MiniCPM5-15B-A2.5B",
+  "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+  "likes": 357,
+  "downloads": 15,
+  "pipeline": "text-generation",
+  "trending": 277
+ },
+ {
+  "id": "mistralai/Mistral-Multimodal-Embed-1B",
+  "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+  "likes": 353,
+  "downloads": 5017,
+  "pipeline": "feature-extraction",
+  "trending": 274
+ },
+ {
+  "id": "poseljacob/Inkling-2-Mini-tweet-v5",
+  "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+  "likes": 331,
+  "downloads": 0,
+  "trending": 254
+ },
+ {
+  "id": "Qwen/Qwen3.8-27B",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+  "likes": 20910,
+  "downloads": 4634656,
+  "pipeline": "image-text-to-text",
+  "trending": 246
+ },
+ {
+  "id": "inclusionAI/Ming-Image-0.2-Design",
+  "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+  "likes": 374,
+  "downloads": 2443,
+  "pipeline": "text-to-image",
+  "trending": 222
+ },
+ {
+  "id": "LumineResearch/Lumine2",
+  "url": "https://huggingface.co/LumineResearch/Lumine2",
+  "likes": 301,
+  "downloads": 1208,
+  "pipeline": "image-text-to-text",
+  "trending": 219
+ },
+ {
+  "id": "facebook/sam-3d-body-dinov3",
+  "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+  "likes": 2292,
+  "downloads": 25805,
+  "trending": 206
+ },
+ {
+  "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+  "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+  "likes": 257,
+  "downloads": 0,
+  "trending": 193
+ },
+ {
+  "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+  "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+  "likes": 509,
+  "downloads": 3877,
+  "pipeline": "text-to-image",
+  "trending": 187
+ },
+ {
+  "id": "unsloth/Qwen4-35B-A3B-GGUF",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "likes": 170,
+  "downloads": 0,
+  "pipeline": "image-text-to-text",
+  "trending": 169
+ },
+ {
+  "id": "sliderforthewin/Looped-Qwen3.8-27B",
+  "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+  "likes": 226,
+  "downloads": 0,
+  "trending": 162
+ },
+ {
+  "id": "sand-ai/MAGI-2-preview",
+  "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+  "likes": 485,
+  "downloads": 0,
+  "pipeline": "image-text-to-video",
+  "trending": 161
+ },
+ {
+  "id": "caveman-so/caveling-2-mini",
+  "url": "https://huggingface.co/caveman-so/caveling-2-mini",
+  "likes": 211,
+  "downloads": 1409,
+  "pipeline": "image-text-to-text",
+  "trending": 157
+ },
+ {
+  "id": "harness-hub/Inkling-2-Mini-pi-adapted",
+  "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
+  "likes": 209,
+  "downloads": 814,
+  "pipeline": "image-text-to-text",
+  "trending": 148
+ },
+ {
+  "id": "pyannote/speaker-diarization-community-1",
+  "url": "https://huggingface.co/pyannote/speaker-diarization-community-1",
+  "likes": 5103,
+  "downloads": 4790745,
+  "pipeline": "automatic-speech-recognition",
+  "trending": 135
+ },
+ {
+  "id": "OpenUncensored/Ergo-Uncensored",
+  "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
+  "likes": 243,
+  "downloads": 1637,
+  "pipeline": "text-generation",
+  "trending": 117.6
+ },
+ {
+  "id": "google/medgemma-2-26B-A4B-it",
+  "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+  "likes": 126,
+  "downloads": 1,
+  "pipeline": "image-text-to-text",
+  "trending": 117
+ },
+ {
+  "id": "RecursiveSI/flint-v1.1",
+  "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+  "likes": 144,
+  "downloads": 693,
+  "pipeline": "text-generation",
+  "trending": 112
+ }
+]

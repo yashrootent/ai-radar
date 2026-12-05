@@ -1,0 +1,242 @@
+[
+ {
+  "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+  "url": "https://huggingface.co/papers/2612.04936",
+  "upvotes": 0,
+  "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and interv"
+ },
+ {
+  "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+  "url": "https://huggingface.co/papers/2610.10703",
+  "upvotes": 0,
+  "summary": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection co"
+ },
+ {
+  "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+  "url": "https://huggingface.co/papers/2612.02599",
+  "upvotes": 0,
+  "summary": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances. Our key contribution "
+ },
+ {
+  "title": "IPE: Inverse Physics Engine for Video",
+  "url": "https://huggingface.co/papers/2612.06280",
+  "upvotes": 1,
+  "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Acco"
+ },
+ {
+  "title": "Diffusion-Based View Synthesis Revisited",
+  "url": "https://huggingface.co/papers/2612.06207",
+  "upvotes": 5,
+  "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the backbone's native representations. In this work, we revisit how video diffusion models are adapted for NVS, guided by one principle: preserve what the frozen backbone already does well and train only what"
+ },
+ {
+  "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+  "url": "https://huggingface.co/papers/2612.04874",
+  "upvotes": 8,
+  "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute bec"
+ },
+ {
+  "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+  "url": "https://huggingface.co/papers/2612.02295",
+  "upvotes": 1,
+  "summary": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently. While parameter-efficient adaptation methods such as LoRA offer a practical way to internalize individual skills as lightweight parameter updates, these adapters are not necessarily composable---directly combining them often"
+ },
+ {
+  "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+  "url": "https://huggingface.co/papers/2611.33145",
+  "upvotes": 2,
+  "summary": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated. Existing benchmarks primarily assess spatial reasoning in static images or synthetic indoor environments, where semantic shortcuts often suffice, making it difficult to faithfully evaluate spatial reasoning capabilities in the wild. In light of th"
+ },
+ {
+  "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
+  "url": "https://huggingface.co/papers/2603.26738",
+  "upvotes": 1,
+  "summary": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nature of their predictions hinders clinical trust and adoption. Existing interpretability methods offer partial insight into model behavior, but their outputs still require expert reinterpretation and d"
+ },
+ {
+  "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+  "url": "https://huggingface.co/papers/2611.36740",
+  "upvotes": 0,
+  "summary": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI work is fragmented across datasets and modalities, making it difficult to determine robust scaling trends. Here, we systematically investigate the scaling laws of model-to-brain alignment across 8 neur"
+ },
+ {
+  "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+  "url": "https://huggingface.co/papers/2612.06161",
+  "upvotes": 3,
+  "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we present NetHack+, an upgraded game engine with 17 settings for varying game difficulty, 2.1x the throughp"
+ },
+ {
+  "title": "A possible path towards intelligence",
+  "url": "https://huggingface.co/papers/2612.02533",
+  "upvotes": 0,
+  "summary": "How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) architecture. We present a toy model of such a critical"
+ },
+ {
+  "title": "Variable-size Discovery and Representation of Atomic Propositions",
+  "url": "https://huggingface.co/papers/2612.04123",
+  "upvotes": 8,
+  "summary": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing part of the internal structure of the sentence in the process. To address this, we introduce Atomic Proposition Embeddings (APE) to dynamically discover and encode atomic propositions in sentences as "
+ },
+ {
+  "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
+  "url": "https://huggingface.co/papers/2612.03699",
+  "upvotes": 1,
+  "summary": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to changes in scene configuration, object pose, and contact state. A straightforward strategy is to compute consistency from learned depth or dense correspondence maps. However, because these are aggregated ov"
+ },
+ {
+  "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+  "url": "https://huggingface.co/papers/2612.05100",
+  "upvotes": 1,
+  "summary": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing approaches primarily optimize this allocation for the current interaction, leaving the value of a large-model intervention largely transient. We study whether past interventions can instead enable coll"
+ },
+ {
+  "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+  "url": "https://huggingface.co/papers/2612.06318",
+  "upvotes": 11,
+  "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this pr"
+ },
+ {
+  "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+  "url": "https://huggingface.co/papers/2612.04759",
+  "upvotes": 0,
+  "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return. We present Nostos, a view-aligned proje"
+ },
+ {
+  "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+  "url": "https://huggingface.co/papers/2612.04567",
+  "upvotes": 0,
+  "summary": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information. Private vector search must hide not only the query itself but also the data-dependent search path, while keeping retrieval accurate and affordable at scale. Existing private vector search methods either incur high server-side computation, requir"
+ },
+ {
+  "title": "Probabilistic Transformers for Generative Models",
+  "url": "https://huggingface.co/papers/2612.05810",
+  "upvotes": 11,
+  "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly represent and propagate token-level uncertainty without additional training. Each probabilistic token is modeled as a Gaussian centered at its original deterministic representation, with variance characte"
+ },
+ {
+  "title": "Towards Training Your Language Flow Model from Scratch",
+  "url": "https://huggingface.co/papers/2612.06003",
+  "upvotes": 5,
+  "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only. In a controlled comparison at 1B scale, with identi"
+ },
+ {
+  "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+  "url": "https://huggingface.co/papers/2612.04520",
+  "upvotes": 0,
+  "summary": "Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-Beacon Orthogonal Preemption, a closed-form, zero-gradient compilation method that embeds stateful deterministic and continuous programs exclusively inside calibration-cold experts while keeping every "
+ },
+ {
+  "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
+  "url": "https://huggingface.co/papers/2611.40308",
+  "upvotes": 1,
+  "summary": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers. Yet responses with the same final answer can differ in their reliance on visual evidence: some draw on the image, while others arrive at that answer primarily through language priors. Answer-consensus rewards do not distinguish between them. Our key in"
+ },
+ {
+  "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
+  "url": "https://huggingface.co/papers/2612.05462",
+  "upvotes": 0,
+  "summary": "Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid or post-quantum key exchange, but the scanners are rarely tested against servers whose behaviour is known. We present a small regression dataset: twelve lab endpoints (nginx with OpenSSL 3.5) whose behaviour labels were confirmed by two capture parsers and, where possible, two clie"
+ },
+ {
+  "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+  "url": "https://huggingface.co/papers/2612.05855",
+  "upvotes": 0,
+  "summary": "Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) identify the audiovisual evidence supporting their predictions. We introduce PunctumOmni, a dataset constructed entirely with open-weight models that provides explicit supervision for temporal evidence grounding and answer prediction, together with PunctumOmni-Bench, a human-reviewed benchmark that jointly"
+ },
+ {
+  "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+  "url": "https://huggingface.co/papers/2611.38866",
+  "upvotes": 11,
+  "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is right. A decision model instead scores every answer in one forward pass and acts on the best one, but today's decision models for grounding choo"
+ },
+ {
+  "title": "Rethinking Text Simplification Evaluation as Preference Learning",
+  "url": "https://huggingface.co/papers/2612.06254",
+  "upvotes": 5,
+  "summary": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality. We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score (SImplicity Metric via Preference LEarning), a reference-free"
+ },
+ {
+  "title": "A transductive framework for boosting zero-shot out-of-distribution detection",
+  "url": "https://huggingface.co/papers/2612.02323",
+  "upvotes": 1,
+  "summary": "Zero-shot image classification approaches based on vision-language models (VLMs) typically follow the inductive inference paradigm, treating test samples independently. To compensate for the lack of labeled data, a growing body of work instead leverages information from the entire unlabeled test set to improve predictive performance - this is known as transduction. However, existing zero-shot tran"
+ },
+ {
+  "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+  "url": "https://huggingface.co/papers/2612.06090",
+  "upvotes": 5,
+  "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \\ours models long visual history, multimodal embodied reasoning, and discrete actions in a shared token space, paired with a lightweight flow-matching decoder for low-latency co"
+ },
+ {
+  "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+  "url": "https://huggingface.co/papers/2612.03276",
+  "upvotes": 2,
+  "summary": "As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. Experiences are inherently interdependent: revising one can alter when and how others apply, calling for experiences and their relations to evolve together. We present EmbodiEvo, a self-improvement framework that uses execution fe"
+ },
+ {
+  "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+  "url": "https://huggingface.co/papers/2611.41408",
+  "upvotes": 12,
+  "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compressed memory banks or structured graphs and lose details that later questions need. We instead defer this decision to read ti"
+ },
+ {
+  "title": "ZoomLynx: Learning to Zoom In on What Matters",
+  "url": "https://huggingface.co/papers/2611.40816",
+  "upvotes": 10,
+  "summary": "Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe. Yet base vision-language models may repeat uninformative zoom calls without correcting localization or recognizing when to stop. Existing approaches compensate for localization errors through multi-round search, region refinement, and feedback verification, i"
+ },
+ {
+  "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+  "url": "https://huggingface.co/papers/2611.40817",
+  "upvotes": 21,
+  "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existin"
+ },
+ {
+  "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+  "url": "https://huggingface.co/papers/2612.02332",
+  "upvotes": 12,
+  "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute episodic history. Together with a custom serving engine, our Sliding-And-Sawtooth Hybrid (SASH) inference maintains this"
+ },
+ {
+  "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+  "url": "https://huggingface.co/papers/2612.05501",
+  "upvotes": 13,
+  "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be specified only through that sensor. In poor visibility, the camera carries too little of the scene to specify a safety-crit"
+ },
+ {
+  "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+  "url": "https://huggingface.co/papers/2612.02329",
+  "upvotes": 1,
+  "summary": "Video generation models synthesize visually plausible hand--object interactions, yet visual plausibility does not imply physical validity. How an object is manipulated by a hand depends on both the object's physical properties and the way the hand interacts with it. The same hand action can produce different object responses under different physical conditions. The challenge is therefore to genera"
+ },
+ {
+  "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+  "url": "https://huggingface.co/papers/2612.05986",
+  "upvotes": 21,
+  "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intellig"
+ },
+ {
+  "title": "Don't Test Where You Trained: Geographic Overlap Inflates End-to-End Driving Scores",
+  "url": "https://huggingface.co/papers/2611.28177",
+  "upvotes": 0,
+  "summary": "In NAVSIMv1, the standard benchmark for end-to-end driving, 89.6% of the test scenes lie within 4m of a training scene. We show that this geographic overlap inflates the reported scores. We propose a geographically disjoint split of NAVSIMv1 and an evaluation that compares models trained on either split on the same scenes, which neither has seen in training. All sensor-based models we test, Diffus"
+ },
+ {
+  "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+  "url": "https://huggingface.co/papers/2612.06310",
+  "upvotes": 29,
+  "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesize"
+ },
+ {
+  "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+  "url": "https://huggingface.co/papers/2612.06298",
+  "upvotes": 2,
+  "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structu"
+ },
+ {
+  "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+  "url": "https://huggingface.co/papers/2612.06137",
+  "upvotes": 34,
+  "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monoli"
+ }
+]

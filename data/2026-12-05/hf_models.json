@@ -1,0 +1,238 @@
+[
+ {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "likes": 4660,
+  "downloads": 33535,
+  "pipeline": "image-text-to-text",
+  "trending": 4202
+ },
+ {
+  "id": "Amazon-FMR/Ergo",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "likes": 2284,
+  "downloads": 17772,
+  "pipeline": "text-generation",
+  "trending": 1880
+ },
+ {
+  "id": "baidu/Unlimited-SVG",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "likes": 1852,
+  "downloads": 23118,
+  "pipeline": "image-text-to-text",
+  "trending": 1540
+ },
+ {
+  "id": "unsloth/Qwen4-35B-A3B-GGUF",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "likes": 1561,
+  "downloads": 3578373,
+  "pipeline": "image-text-to-text",
+  "trending": 1427
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "likes": 3955,
+  "downloads": 326255,
+  "pipeline": "image-text-to-text",
+  "trending": 755
+ },
+ {
+  "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "likes": 1251,
+  "downloads": 1053547,
+  "pipeline": "text-generation",
+  "trending": 482
+ },
+ {
+  "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+  "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+  "likes": 731,
+  "downloads": 8980,
+  "pipeline": "image-to-image",
+  "trending": 434
+ },
+ {
+  "id": "ibm-granite/granite-docling-v2-2b",
+  "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+  "likes": 517,
+  "downloads": 9540,
+  "pipeline": "image-text-to-text",
+  "trending": 400
+ },
+ {
+  "id": "google/cellgemma-e4b",
+  "url": "https://huggingface.co/google/cellgemma-e4b",
+  "likes": 530,
+  "downloads": 11348,
+  "pipeline": "text-generation",
+  "trending": 374
+ },
+ {
+  "id": "Qwen/Qwen4-35B-A3B-FP8",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+  "likes": 460,
+  "downloads": 18379,
+  "pipeline": "image-text-to-text",
+  "trending": 319
+ },
+ {
+  "id": "poseljacob/Inkling-2-Mini-tweet-v5",
+  "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+  "likes": 387,
+  "downloads": 0,
+  "trending": 278
+ },
+ {
+  "id": "google/medgemma-2-26B-A4B-it",
+  "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+  "likes": 299,
+  "downloads": 2280,
+  "pipeline": "image-text-to-text",
+  "trending": 238
+ },
+ {
+  "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "likes": 424,
+  "downloads": 63594,
+  "pipeline": "image-text-to-text",
+  "trending": 230.29999999999998
+ },
+ {
+  "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+  "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+  "likes": 310,
+  "downloads": 0,
+  "trending": 218
+ },
+ {
+  "id": "openbmb/MiniCPM5-15B-A2.5B",
+  "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+  "likes": 681,
+  "downloads": 3773,
+  "pipeline": "text-generation",
+  "trending": 189.5
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 14226,
+  "downloads": 3112413,
+  "pipeline": "image-to-video",
+  "trending": 178
+ },
+ {
+  "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "likes": 331,
+  "downloads": 81066,
+  "pipeline": "text-generation",
+  "trending": 173.6
+ },
+ {
+  "id": "mistralai/Mistral-Multimodal-Embed-1B",
+  "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+  "likes": 509,
+  "downloads": 6338,
+  "pipeline": "feature-extraction",
+  "trending": 150
+ },
+ {
+  "id": "google/medgemma-2-E4B-it",
+  "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+  "likes": 192,
+  "downloads": 1886,
+  "pipeline": "any-to-any",
+  "trending": 140
+ },
+ {
+  "id": "LumineResearch/Lumine2",
+  "url": "https://huggingface.co/LumineResearch/Lumine2",
+  "likes": 377,
+  "downloads": 2378,
+  "pipeline": "image-text-to-text",
+  "trending": 129
+ },
+ {
+  "id": "unsloth/Inkling-2-Mini-GGUF",
+  "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+  "likes": 1932,
+  "downloads": 5554777,
+  "pipeline": "image-text-to-text",
+  "trending": 125.5
+ },
+ {
+  "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+  "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+  "likes": 230,
+  "downloads": 1734,
+  "pipeline": "image-text-to-text",
+  "trending": 121.8
+ },
+ {
+  "id": "Qwen/Qwen3.8-27B",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+  "likes": 20994,
+  "downloads": 4375122,
+  "pipeline": "image-text-to-text",
+  "trending": 121.5
+ },
+ {
+  "id": "higurashi-ai/Haru-4B",
+  "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+  "likes": 1260,
+  "downloads": 15446,
+  "pipeline": "audio-to-audio",
+  "trending": 120.5
+ },
+ {
+  "id": "black-forest-labs/flung-8b",
+  "url": "https://huggingface.co/black-forest-labs/flung-8b",
+  "likes": 141,
+  "downloads": 223,
+  "pipeline": "text-generation",
+  "trending": 109
+ },
+ {
+  "id": "facebook/sam-3d-body-dinov3",
+  "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+  "likes": 2410,
+  "downloads": 26599,
+  "trending": 104.5
+ },
+ {
+  "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+  "likes": 572,
+  "downloads": 303708,
+  "pipeline": "text-generation",
+  "trending": 104.5
+ },
+ {
+  "id": "SulphurAI/Sulphur-3",
+  "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+  "likes": 1450,
+  "downloads": 1239801,
+  "trending": 100.5
+ },
+ {
+  "id": "PaddlePaddle/PaddleOCR-VL-1.8",
+  "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+  "likes": 431,
+  "downloads": 14489,
+  "pipeline": "image-text-to-text",
+  "trending": 94.5
+ },
+ {
+  "id": "OpenUncensored/Ergo-Uncensored",
+  "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
+  "likes": 310,
+  "downloads": 2568,
+  "pipeline": "text-generation",
+  "trending": 94.5
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-9239-v992-p74f",
+  "cve": "CVE-2026-140229",
+  "severity": "high",
+  "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+  "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
+  "published": "2026-12-05T00:16:01Z"
+ },
+ {
+  "id": "GHSA-jjv7-h974-mjch",
+  "cve": "CVE-2026-145366",
+  "severity": "high",
+  "summary": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
+  "url": "https://github.com/advisories/GHSA-jjv7-h974-mjch",
+  "published": "2026-12-04T23:01:14Z"
+ },
+ {
+  "id": "GHSA-2crx-44xc-8wq7",
+  "cve": "CVE-2026-145367",
+  "severity": "medium",
+  "summary": "Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
+  "url": "https://github.com/advisories/GHSA-2crx-44xc-8wq7",
+  "published": "2026-12-04T23:00:04Z"
+ },
+ {
+  "id": "GHSA-g435-phf9-7g5m",
+  "cve": "CVE-2026-145371",
+  "severity": "high",
+  "summary": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
+  "url": "https://github.com/advisories/GHSA-g435-phf9-7g5m",
+  "published": "2026-12-04T22:59:18Z"
+ },
+ {
+  "id": "GHSA-r567-vfff-9c27",
+  "cve": "CVE-2026-145368",
+  "severity": "high",
+  "summary": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
+  "url": "https://github.com/advisories/GHSA-r567-vfff-9c27",
+  "published": "2026-12-04T22:57:53Z"
+ },
+ {
+  "id": "GHSA-vwc3-94w5-r373",
+  "cve": "CVE-2026-145372",
+  "severity": "high",
+  "summary": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
+  "url": "https://github.com/advisories/GHSA-vwc3-94w5-r373",
+  "published": "2026-12-04T22:54:05Z"
+ },
+ {
+  "id": "GHSA-94hp-7c48-x2x3",
+  "cve": "CVE-2026-145369",
+  "severity": "medium",
+  "summary": "Istio Gateway can bypass strict gateway merging via internal annotations",
+  "url": "https://github.com/advisories/GHSA-94hp-7c48-x2x3",
+  "published": "2026-12-04T22:53:30Z"
+ },
+ {
+  "id": "GHSA-7vw6-2xxx-fch6",
+  "cve": "CVE-2026-145370",
+  "severity": "high",
+  "summary": "Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
+  "url": "https://github.com/advisories/GHSA-7vw6-2xxx-fch6",
+  "published": "2026-12-04T22:52:55Z"
+ },
+ {
+  "id": "GHSA-jcqr-c9r9-vgjh",
+  "cve": "CVE-2026-144342",
+  "severity": "low",
+  "summary": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+  "url": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
+  "published": "2026-12-04T22:52:20Z"
+ },
+ {
+  "id": "GHSA-5qxg-3g64-7g62",
+  "cve": "CVE-2026-144338",
+  "severity": "low",
+  "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+  "url": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
+  "published": "2026-12-04T22:51:58Z"
+ },
+ {
+  "id": "GHSA-fmp2-7mgr-gp5h",
+  "cve": "CVE-2026-144334",
+  "severity": "medium",
+  "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+  "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
+  "published": "2026-12-04T22:51:31Z"
+ },
+ {
+  "id": "GHSA-x9cq-qqfm-8972",
+  "cve": "CVE-2026-144341",
+  "severity": "low",
+  "summary": "filelock: Readable database oplock delays async cancellation on Windows",
+  "url": "https://github.com/advisories/GHSA-x9cq-qqfm-8972",
+  "published": "2026-12-04T22:51:01Z"
+ },
+ {
+  "id": "GHSA-7mx6-8qvh-pvc4",
+  "cve": "CVE-2026-144382",
+  "severity": "low",
+  "summary": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+  "url": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
+  "published": "2026-12-04T22:50:36Z"
+ },
+ {
+  "id": "GHSA-gqj6-5294-r46r",
+  "cve": "CVE-2026-144381",
+  "severity": "low",
+  "summary": "filelock: Strict soft lock can chmod unrelated directory",
+  "url": "https://github.com/advisories/GHSA-gqj6-5294-r46r",
+  "published": "2026-12-04T22:50:04Z"
+ },
+ {
+  "id": "GHSA-hjx8-83j4-9x3q",
+  "cve": "CVE-2026-144353",
+  "severity": "low",
+  "summary": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+  "url": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
+  "published": "2026-12-04T22:44:03Z"
+ },
+ {
+  "id": "GHSA-x3f4-g3q6-f985",
+  "cve": "CVE-2026-144386",
+  "severity": "low",
+  "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+  "url": "https://github.com/advisories/GHSA-x3f4-g3q6-f985",
+  "published": "2026-12-04T22:43:14Z"
+ },
+ {
+  "id": "GHSA-69rv-9gxw-r2jh",
+  "cve": "CVE-2026-144351",
+  "severity": "low",
+  "summary": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+  "url": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh",
+  "published": "2026-12-04T22:42:51Z"
+ },
+ {
+  "id": "GHSA-gvhc-qmqx-22pq",
+  "cve": "CVE-2026-144350",
+  "severity": "low",
+  "summary": "filelock: SoftFileLock recovery can admit two holders through a live break name",
+  "url": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq",
+  "published": "2026-12-04T22:42:12Z"
+ },
+ {
+  "id": "GHSA-vggp-mrgc-7g8j",
+  "cve": "CVE-2026-144385",
+  "severity": "low",
+  "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+  "url": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
+  "published": "2026-12-04T22:41:08Z"
+ },
+ {
+  "id": "GHSA-j77v-qg7h-37qr",
+  "cve": "CVE-2026-144387",
+  "severity": "low",
+  "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+  "url": "https://github.com/advisories/GHSA-j77v-qg7h-37qr",
+  "published": "2026-12-04T22:40:47Z"
+ },
+ {
+  "id": "GHSA-v72p-9mx4-gh3c",
+  "cve": "CVE-2026-144352",
+  "severity": "low",
+  "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+  "url": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
+  "published": "2026-12-04T22:40:23Z"
+ },
+ {
+  "id": "GHSA-h4mc-mqxc-5vrm",
+  "cve": "CVE-2026-144384",
+  "severity": "low",
+  "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+  "url": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
+  "published": "2026-12-04T22:39:17Z"
+ },
+ {
+  "id": "GHSA-6hxh-7x44-pwfg",
+  "cve": "CVE-2026-144389",
+  "severity": "low",
+  "summary": "filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+  "url": "https://github.com/advisories/GHSA-6hxh-7x44-pwfg",
+  "published": "2026-12-04T22:38:32Z"
+ },
+ {
+  "id": "GHSA-8f2v-28m2-26xx",
+  "cve": "CVE-2026-144388",
+  "severity": "low",
+  "summary": "filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+  "url": "https://github.com/advisories/GHSA-8f2v-28m2-26xx",
+  "published": "2026-12-04T22:22:32Z"
+ },
+ {
+  "id": "GHSA-f37p-fqrx-f498",
+  "cve": "CVE-2026-144392",
+  "severity": "low",
+  "summary": "filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+  "url": "https://github.com/advisories/GHSA-f37p-fqrx-f498",
+  "published": "2026-12-04T22:22:02Z"
+ },
+ {
+  "id": "GHSA-q5j8-xrw5-8mhf",
+  "cve": "CVE-2026-144391",
+  "severity": "low",
+  "summary": "filelock: Writable strict sentinel can admit a soft lock beside its holder",
+  "url": "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf",
+  "published": "2026-12-04T22:21:35Z"
+ },
+ {
+  "id": "GHSA-8gxc-gmm5-cjc4",
+  "cve": "CVE-2026-144383",
+  "severity": "low",
+  "summary": "filelock: Failed async release can unlock under a later holder",
+  "url": "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4",
+  "published": "2026-12-04T22:21:11Z"
+ },
+ {
+  "id": "GHSA-jw9g-h6rh-jp8v",
+  "cve": "CVE-2026-144393",
+  "severity": "low",
+  "summary": "filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+  "url": "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v",
+  "published": "2026-12-04T22:20:30Z"
+ },
+ {
+  "id": "GHSA-6w8w-m5rc-xhvp",
+  "cve": "CVE-2026-144403",
+  "severity": "low",
+  "summary": "filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+  "url": "https://github.com/advisories/GHSA-6w8w-m5rc-xhvp",
+  "published": "2026-12-04T22:20:00Z"
+ },
+ {
+  "id": "GHSA-fff3-xpx8-wvvv",
+  "cve": "CVE-2026-144394",
+  "severity": "low",
+  "summary": "filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+  "url": "https://github.com/advisories/GHSA-fff3-xpx8-wvvv",
+  "published": "2026-12-04T22:19:41Z"
+ },
+ {
+  "id": "GHSA-22wc-j8c9-7gxg",
+  "cve": "CVE-2026-144395",
+  "severity": "medium",
+  "summary": "filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+  "url": "https://github.com/advisories/GHSA-22wc-j8c9-7gxg",
+  "published": "2026-12-04T22:19:18Z"
+ },
+ {
+  "id": "GHSA-qhq2-c99f-cqjv",
+  "cve": "CVE-2026-144404",
+  "severity": "low",
+  "summary": "filelock: Read-only handles can strand strict lock claims on Windows",
+  "url": "https://github.com/advisories/GHSA-qhq2-c99f-cqjv",
+  "published": "2026-12-04T22:18:54Z"
+ },
+ {
+  "id": "GHSA-386w-3w6q-9c53",
+  "cve": "CVE-2026-144405",
+  "severity": "low",
+  "summary": "FileLock on Unix lets two processes hold one lock after another user removes the lock file",
+  "url": "https://github.com/advisories/GHSA-386w-3w6q-9c53",
+  "published": "2026-12-04T22:16:18Z"
+ },
+ {
+  "id": "GHSA-786j-gfwp-vhm5",
+  "cve": "CVE-2026-144406",
+  "severity": "medium",
+  "summary": "Vue I18n: escapeParameter sanitizer leaves elements open, so a translation can change how the rest of an SSR page is parsed",
+  "url": "https://github.com/advisories/GHSA-786j-gfwp-vhm5",
+  "published": "2026-12-04T22:15:28Z"
+ },
+ {
+  "id": "GHSA-9qc3-h48f-7h96",
+  "cve": "CVE-2026-144408",
+  "severity": "high",
+  "summary": "Vue I18n: sanitizeTranslatedHtml bypass via unterminated attribute values",
+  "url": "https://github.com/advisories/GHSA-9qc3-h48f-7h96",
+  "published": "2026-12-04T22:14:08Z"
+ },
+ {
+  "id": "GHSA-9gqj-583v-mpqp",
+  "cve": "CVE-2026-145239",
+  "severity": "medium",
+  "summary": "Istio: AuthorizationPolicy ipBlocks, notIpBlocks and source.ip not enforced on waypoints and sidecar HBONE inbound",
+  "url": "https://github.com/advisories/GHSA-9gqj-583v-mpqp",
+  "published": "2026-12-04T22:11:59Z"
+ },
+ {
+  "id": "GHSA-7m6f-j3gp-2r53",
+  "cve": "CVE-2026-145236",
+  "severity": "medium",
+  "summary": "Istio: AuthorizationPolicy conditions on request.headers[:authority] are bypassed by changing the host case",
+  "url": "https://github.com/advisories/GHSA-7m6f-j3gp-2r53",
+  "published": "2026-12-04T22:11:32Z"
+ },
+ {
+  "id": "GHSA-cxwg-46mx-q8hf",
+  "cve": "CVE-2026-145240",
+  "severity": "high",
+  "summary": "Istio: Sidecar TPROXY mode: mTLS/AuthorizationPolicy bypass via stale conntrack entry",
+  "url": "https://github.com/advisories/GHSA-cxwg-46mx-q8hf",
+  "published": "2026-12-04T22:10:42Z"
+ },
+ {
+  "id": "GHSA-635j-qv98-9275",
+  "cve": "CVE-2026-145238",
+  "severity": "high",
+  "summary": "Istio: istiod crash (DoS) via istio.io/debug XDS request with a malformed resource name",
+  "url": "https://github.com/advisories/GHSA-635j-qv98-9275",
+  "published": "2026-12-04T22:09:53Z"
+ },
+ {
+  "id": "GHSA-fc57-wfhg-7c2w",
+  "cve": "CVE-2026-144412",
+  "severity": "high",
+  "summary": "GotaTun: Oversized UDP datagram can stop default Windows Device reception",
+  "url": "https://github.com/advisories/GHSA-fc57-wfhg-7c2w",
+  "published": "2026-12-04T22:09:24Z"
+ }
+]

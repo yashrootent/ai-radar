@@ -1,0 +1,482 @@
+[
+ {
+  "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+  "url": "http://arxiv.org/abs/2612.07980v1",
+  "published": "2026-12-04T18:59:39Z",
+  "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predicti"
+ },
+ {
+  "title": "What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications",
+  "url": "http://arxiv.org/abs/2612.07974v1",
+  "published": "2026-12-04T18:58:17Z",
+  "summary": "Dating applications process highly sensitive personal data, including location, relationship intent, sexual orientation, and intimate communications, whose exposure can lead to documented real-world harms such as stalking, coercion, outing, and reputational damage. We present a measurement study of 127 Android dating applications, each with at least one million downloads, using an automated MobSF-"
+ },
+ {
+  "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+  "url": "http://arxiv.org/abs/2612.07943v1",
+  "published": "2026-12-04T18:41:24Z",
+  "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering"
+ },
+ {
+  "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+  "url": "http://arxiv.org/abs/2612.07941v1",
+  "published": "2026-12-04T18:41:07Z",
+  "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-orient"
+ },
+ {
+  "title": "Debiasing Functions of Multiple Private Statistics in Postprocessing",
+  "url": "http://arxiv.org/abs/2612.07928v1",
+  "published": "2026-12-04T18:31:55Z",
+  "summary": "Under differential privacy, it is natural to estimate a function $F$ of statistics $X_1,...,X_p$ by plugging noisy versions of these statistics into $F$. This plug-in estimator, however, can be severely biased. We show that an unbiased estimator can often be obtained by plugging the noisy statistics into a function $\\widehat{F}$ constructed by applying a sequence of univariate debiasing operators "
+ },
+ {
+  "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+  "url": "http://arxiv.org/abs/2612.07926v1",
+  "published": "2026-12-04T18:31:24Z",
+  "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on "
+ },
+ {
+  "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+  "url": "http://arxiv.org/abs/2612.07921v1",
+  "published": "2026-12-04T18:24:57Z",
+  "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, "
+ },
+ {
+  "title": "AI Agents Can Self-Govern",
+  "url": "http://arxiv.org/abs/2612.07908v1",
+  "published": "2026-12-04T18:11:45Z",
+  "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit "
+ },
+ {
+  "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+  "url": "http://arxiv.org/abs/2612.07896v1",
+  "published": "2026-12-04T18:02:32Z",
+  "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer,"
+ },
+ {
+  "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+  "url": "http://arxiv.org/abs/2612.07894v1",
+  "published": "2026-12-04T18:01:50Z",
+  "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive laten"
+ },
+ {
+  "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+  "url": "http://arxiv.org/abs/2612.07885v1",
+  "published": "2026-12-04T17:55:23Z",
+  "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-t"
+ },
+ {
+  "title": "General-purpose language models predict variant effects across molecular systems",
+  "url": "http://arxiv.org/abs/2612.07874v1",
+  "published": "2026-12-04T17:48:34Z",
+  "summary": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledg"
+ },
+ {
+  "title": "Nonlocal Sampling Games and Classical Verification of Quantum Sampling",
+  "url": "http://arxiv.org/abs/2612.07873v1",
+  "published": "2026-12-04T17:46:56Z",
+  "summary": "We introduce and study nonlocal sampling games, a variant of nonlocal games in which a classical verifier extracts a sample from a target distribution, rather than only an accept/reject bit. We define sampling self-tests, which certify that every sufficiently successful strategy induces an output distribution close in total variation distance to a prescribed target distribution. Our main result is"
+ },
+ {
+  "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+  "url": "http://arxiv.org/abs/2612.07869v1",
+  "published": "2026-12-04T17:43:30Z",
+  "summary": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morphology in visual question answering. We find that existing models often mislocalize relevant regions and "
+ },
+ {
+  "title": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
+  "url": "http://arxiv.org/abs/2612.07866v1",
+  "published": "2026-12-04T17:42:30Z",
+  "summary": "Research on gender inequality often relies on data that record names but not gender, which must then be inferred. The tools available are commercial services, open dictionaries of given names and large language models; each has limitations of cost, coverage, confidentiality or reproducibility, and their error is seldom documented in the detail that an analysis needs. We present gender-predict, an "
+ },
+ {
+  "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+  "url": "http://arxiv.org/abs/2612.07863v1",
+  "published": "2026-12-04T17:40:23Z",
+  "summary": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored. Leveraging GPT-4o, this work develops and evaluates an explan"
+ },
+ {
+  "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+  "url": "http://arxiv.org/abs/2612.07862v1",
+  "published": "2026-12-04T17:40:19Z",
+  "summary": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions, attitudes, and opinions. In this study, we conduct an explorato"
+ },
+ {
+  "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+  "url": "http://arxiv.org/abs/2612.07857v1",
+  "published": "2026-12-04T17:36:43Z",
+  "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet"
+ },
+ {
+  "title": "Unifying Reasoning and Planning through Energy Minimization",
+  "url": "http://arxiv.org/abs/2612.07853v1",
+  "published": "2026-12-04T17:32:43Z",
+  "summary": "Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models offer a natural approach to this challenge by learning objectives that can be optimized with additional computation. However, existing methods rely on specialized training and inference procedures, from differentiating through iterative optimization to an"
+ },
+ {
+  "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+  "url": "http://arxiv.org/abs/2612.07837v1",
+  "published": "2026-12-04T17:17:02Z",
+  "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or contr"
+ },
+ {
+  "title": "Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts",
+  "url": "http://arxiv.org/abs/2612.07830v1",
+  "published": "2026-12-04T17:13:16Z",
+  "summary": "We present Archaeo-NER-Greek, the first manually annotated Named Entity Recognition (NER) dataset and benchmark for archaeological texts in Modern Greek, intended to support information extraction and search over archaeological literature. The corpus comprises 1,464 sentences (5,126 entities) from 99 publications, reports, and catalogue descriptions, annotated with eight domain-specific categories"
+ },
+ {
+  "title": "Misconceptions in CS Students' Mental Models of AI Code Completion Tools",
+  "url": "http://arxiv.org/abs/2612.07827v1",
+  "published": "2026-12-04T17:12:05Z",
+  "summary": "AI code completion tools, such as GitHub Copilot, are rapidly becoming an industry standard. Computing students are often exposed to these tools by default in modern IDEs. To use such tools effectively, students need an accurate understanding of how they work. We surveyed 145 CS students across two programming courses at an R1 university to investigate their mental models of AI code completion too"
+ },
+ {
+  "title": "A Successor-Measure-Based Framework for Unsupervised RL",
+  "url": "http://arxiv.org/abs/2612.07822v1",
+  "published": "2026-12-04T17:10:24Z",
+  "summary": "In many sequential decision-making domains, the same underlying dynamics are used to solve a wide variety of tasks. Unsupervised reinforcement learning (URL) is a promising approach for developing such generalist agents. Rather than assuming a given reward function, URL algorithms leverage a pretraining stage that consists of using reward-free interactions to learn an abstraction of the environmen"
+ },
+ {
+  "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+  "url": "http://arxiv.org/abs/2612.07814v1",
+  "published": "2026-12-04T17:00:55Z",
+  "summary": "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks in one science transfer to other sciences and beyond remains unknown. We introduce Feynman-0 Flash, an agentic model for"
+ },
+ {
+  "title": "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers",
+  "url": "http://arxiv.org/abs/2612.07806v1",
+  "published": "2026-12-04T16:55:49Z",
+  "summary": "Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchases remain consistent with a delegated task or make its recorded history independently verifiable. This paper proposes a DLT-backed lifecycle that relates delegated intent, runtime-selected actions, payme"
+ },
+ {
+  "title": "VoXtream3: Efficient Streaming Multilingual TTS",
+  "url": "http://arxiv.org/abs/2612.07804v1",
+  "published": "2026-12-04T16:53:33Z",
+  "summary": "We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input and its audio output. It extends the full-stream VoXtream models in two ways. First, a hybrid head generates the 32 codebooks of the Mimi codec in four steps per frame, three autoregressive steps and one mixture-of-Gaussians step that predicts the continuous latent of the remaining"
+ },
+ {
+  "title": "Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments",
+  "url": "http://arxiv.org/abs/2612.07802v1",
+  "published": "2026-12-04T16:52:51Z",
+  "summary": "Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a reference-pool interval that resamples queries and draws its judge layer from a reference pool that can be kept apart from the test panel. Its target is the system difference under a stated judge pool, "
+ },
+ {
+  "title": "Cross-Source Disagreement in U.S. News Is Concentrated in a Minority of Matched Claims",
+  "url": "http://arxiv.org/abs/2612.07784v1",
+  "published": "2026-12-04T16:44:25Z",
+  "summary": "News sources covering the same events often diverge in the claims they report. Existing measures summarize this divergence with a single score per news source. In contrast, we present a claim-level statistical analysis of cross-source disagreement. Analyzing year-long corpora of sixteen mainstream U.S. news sources on climate change, abortion, and election fraud, we extract individual claims with "
+ },
+ {
+  "title": "EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation",
+  "url": "http://arxiv.org/abs/2612.07782v1",
+  "published": "2026-12-04T16:43:06Z",
+  "summary": "Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets that fail to capture the rich information of real-world multimodal media. To overcome these limitations, we introduce the Expressive Multimodal Graph (EMG) generation task. EMG extracts structured, hig"
+ },
+ {
+  "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+  "url": "http://arxiv.org/abs/2612.07780v1",
+  "published": "2026-12-04T16:41:37Z",
+  "summary": "Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader users navigating visually complex applications. We present a human-centered evaluation grounded in real-world interaction data"
+ },
+ {
+  "title": "Agent One Technical Report",
+  "url": "http://arxiv.org/abs/2612.07771v1",
+  "published": "2026-12-04T16:37:01Z",
+  "summary": "Agent One is an AI-native imaging platform that integrates a picture archiving and communication system (PACS), a radiology information system (RIS), and a DICOM viewer with embedded artificial intelligence (AI) tools. This technical report describes its three AI modules: Agent Mammo for digital screening mammography, Agent X-Ray for chest radiography, and Agent Neuro for volumetric brain MRI. Eac"
+ },
+ {
+  "title": "Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning",
+  "url": "http://arxiv.org/abs/2612.07766v1",
+  "published": "2026-12-04T16:32:18Z",
+  "summary": "A symbolic engine can apply a rule exactly and still reach the wrong decision if a language model misreads the evidence. We introduce AGER, a certificate-guided framework for evidence reinspection. Its certification engine, AskCert, evaluates Boolean rules over all completions of partial evidence. It returns a subset-minimal certificate for a decided outcome, or the decision-relevant unknowns for "
+ },
+ {
+  "title": "Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction",
+  "url": "http://arxiv.org/abs/2612.07765v1",
+  "published": "2026-12-04T16:32:18Z",
+  "summary": "Retention analysis of ferroelectric field-effect transistors (FeFETs) requires repeated, computationally expensive technology computer-aided design (TCAD) simulations. We develop a physics-informed neural operator (PINO) surrogate for ferroelectric NAND (FeNAND) with a gate stack of hafnium zirconium oxide (HZO)/Al$_2$O$_3$/HZO. PINO predicts trap occupancies and polarization fields after retentio"
+ },
+ {
+  "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+  "url": "http://arxiv.org/abs/2612.07734v1",
+  "published": "2026-12-04T16:10:25Z",
+  "summary": "Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is redundant and the controller only needs to map visual and proprioceptive observations to actions. We present LiteVA, a 9.54M-parameter task-conditione"
+ },
+ {
+  "title": "Beyond Synthetic Priors: Context-Aware Learning Curve Extrapolation for Data Collection",
+  "url": "http://arxiv.org/abs/2612.07730v1",
+  "published": "2026-12-04T16:06:12Z",
+  "summary": "Learning curves describe how a machine learning algorithm's performance changes with more training data. In applications where data collection or annotation is costly, learning curves can be extrapolated to estimate future data requirements and reduce labeling waste. However, extrapolation remains challenging when curve shapes vary substantially across learners and tasks. Existing Bayesian curve e"
+ },
+ {
+  "title": "ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time Series Generation",
+  "url": "http://arxiv.org/abs/2612.07725v1",
+  "published": "2026-12-04T16:05:15Z",
+  "summary": "Generating time series from textual descriptions requires a model to synthesize a realistic signal that follows an underspecified natural-language condition. Existing methods usually learn a direct text-conditioned mapping, which places semantic grounding, multimodal uncertainty, and waveform synthesis inside a single conditional generator. This design offers no explicit mechanism for localizing w"
+ },
+ {
+  "title": "Separating Rate from Signal in Per-Token Masking Schedules in Diffusion Language Models",
+  "url": "http://arxiv.org/abs/2612.07723v1",
+  "published": "2026-12-04T16:04:18Z",
+  "summary": "Masked diffusion language models corrupt text by replacing tokens with a mask symbol, and in the standard formulation every token is masked with the same probability. Several methods make that probability depend on a per-token weight derived from a signal such as corpus frequency. Such a schedule can change three things at once: the masking rate, the spread of the weights across tokens, and which "
+ },
+ {
+  "title": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
+  "url": "http://arxiv.org/abs/2612.07719v1",
+  "published": "2026-12-04T16:02:37Z",
+  "summary": "Machine learning models onboard Earth observation platforms increasingly perform critical tasks autonomously, yet incoming sensor data can be degraded by calibration drift, detector artifacts and noise. Such disturbances shift the distribution between calibration and inference data without changing scene semantics: covariate shift. To study such integrated sensor-AI systems we turn to conformal pr"
+ },
+ {
+  "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+  "url": "http://arxiv.org/abs/2612.07718v1",
+  "published": "2026-12-04T16:00:53Z",
+  "summary": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to extract the linguistic fingerprints of reasoning traces produced by seven thinking LLMs across three model families and four reasoning benchmarks, using morpho-syntactic, syntactic, and lexical featur"
+ },
+ {
+  "title": "When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation",
+  "url": "http://arxiv.org/abs/2612.07712v1",
+  "published": "2026-12-04T15:57:00Z",
+  "summary": "On-policy self-distillation uses privileged training-time information to guide agents on their own trajectories, yet the teacher must evaluate each action through reasoning already generated by the student. We identify reasoning-induced action lock-in: erroneous reasoning biases both the student's action selection and the teacher's judgment, limiting the corrective influence of that information. O"
+ },
+ {
+  "title": "Spiking neural network initialization for scale-invariant stabilization at any spike rate",
+  "url": "http://arxiv.org/abs/2612.07709v1",
+  "published": "2026-12-04T15:55:24Z",
+  "summary": "Parameter initialization shapes training dynamics, convergence, and performance in neural networks. In spiking neural networks (SNNs), analytical initialization is complicated by three additional mechanisms -- binary spike outputs, temporal recurrence (leak), and reset-induced drops in membrane potential -- which together suppress activity propagation known as spike-rate collapse: (1) over time, w"
+ },
+ {
+  "title": "STORM: Simplicial Topological Recurrent Models",
+  "url": "http://arxiv.org/abs/2612.07701v1",
+  "published": "2026-12-04T15:52:10Z",
+  "summary": "Many dynamical systems, from traffic networks to water infrastructure, involve signals and interactions across nodes, edges, and higher-order groups. Existing temporal models often ignore this structure or use it only as preprocessing, while graph-based approaches remain limited to pairwise relations. We introduce Simplicial Topological Recurrent Models (STORM), recurrent architectures on simplici"
+ },
+ {
+  "title": "Algebraic Modeling and Verification of Anomalous Machine-Code Execution",
+  "url": "http://arxiv.org/abs/2612.07699v1",
+  "published": "2026-12-04T15:51:38Z",
+  "summary": "Many security faults in native code surface as anomalous regimes of machine-code execution, which a trace of one run can record. Existing trace analyses give no verdicts proved on the observed path under stated assumptions and separate from unproved ones. The paper builds an algebraic model of AArch64 execution from the trace and gives each embedding of an anomalous-regime pattern one of four verd"
+ },
+ {
+  "title": "Short Signature-Free Transactions in Byzantine Consensus",
+  "url": "http://arxiv.org/abs/2612.07696v1",
+  "published": "2026-12-04T15:50:42Z",
+  "summary": "User signatures on transactions dominate the bandwidth of a post-quantum blockchain, as standardized signature schemes are over $10\\times$ larger than their elliptic-curve counterparts. We revisit an idea that dates back to PBFT, in which a user shares a symmetric key with every validator and authenticates a transaction with one message authentication code (MAC) per validator. We make two observat"
+ },
+ {
+  "title": "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers",
+  "url": "http://arxiv.org/abs/2612.07682v1",
+  "published": "2026-12-04T15:44:55Z",
+  "summary": "LLM-based retrievers still struggle with reasoning-intensive retrieval. Recent embedders address this by generating a few continuous thinking tokens before forming the embedding, laying the reasoning out along the sequence. Depth-recurrent, or looped, LLMs add computation in depth: they apply a shared block of layers several times, refining the hidden state of every token with each pass. We ask wh"
+ },
+ {
+  "title": "Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models",
+  "url": "http://arxiv.org/abs/2612.07680v1",
+  "published": "2026-12-04T15:44:26Z",
+  "summary": "Rollback-capable diffusion language models (DLMs) can retract and correct erroneous tokens. However, rolling back a single token can change hidden states at other positions. These changes make existing key-value (KV) caches difficult to reuse directly. Local corrections thus require full-sequence recomputation, substantially increasing inference costs. Efficient KV caching that supports rollback i"
+ },
+ {
+  "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+  "url": "http://arxiv.org/abs/2612.07676v1",
+  "published": "2026-12-04T15:41:47Z",
+  "summary": "Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervised self-training (ScafRSI) improves over 22 generations but slows as entropy contracts sharply. Removing external scaffolds yields MinRSI, which learns directly from the base mode"
+ },
+ {
+  "title": "Tokenization Renormalization Group",
+  "url": "http://arxiv.org/abs/2612.07659v1",
+  "published": "2026-12-04T15:32:59Z",
+  "summary": "Byte-pair encoding (BPE) is a lossless compression algorithm used to replace sequences of symbols, like character strings that spell out English sentences, with shorter sequences of multi-symbol ``tokens\", like words or subwords. In its encoding phase, BPE works by recursively merging the most frequently appearing adjacent token pair, or bigram, and replacing all instances of that bigram with a ne"
+ },
+ {
+  "title": "\"The Secret Is in the Sauce\": Partitioning Agent Skills to Protect Core Logic",
+  "url": "http://arxiv.org/abs/2612.07652v1",
+  "published": "2026-12-04T15:28:55Z",
+  "summary": "Agent Skills enable large language model (LLM) agents to reuse domain expertise, but distributing Skills exposes proprietary logic, while hosting entire Skills remotely increases seller-side computational costs. Our key insight is that a Skill's core functionalities directly realize its advertised capabilities and can be separated from auxiliary operations. We present SkillSplit, a framework that "
+ },
+ {
+  "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+  "url": "http://arxiv.org/abs/2612.07644v1",
+  "published": "2026-12-04T15:24:39Z",
+  "summary": "Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the language model itself contributes. We introduce a controlled evaluation protocol to measure how much usable scientific knowledge a zero-shot LLM brings beyond its tools. Every policy reads the same tool"
+ },
+ {
+  "title": "Logarithmic Interventions Suffice for Nonlinear Causal Representation Learning",
+  "url": "http://arxiv.org/abs/2612.07642v1",
+  "published": "2026-12-04T15:24:16Z",
+  "summary": "Causal representation learning aims to recover latent variables and their causal graph from nonlinear observations. However, existing identifiability results leave open full recovery under hidden multi-node intervention targets and replacement laws that vary across targets and environments. In this work, we show that same-unit factual-interventional pairs separate target identification from causal"
+ },
+ {
+  "title": "VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs",
+  "url": "http://arxiv.org/abs/2612.07641v1",
+  "published": "2026-12-04T15:23:48Z",
+  "summary": "Driven by recent advances in VLMs, dense video captions have evolved to be significantly more detailed, extending beyond salient visual entities to describe complex spatio-temporal interactions and associations. However, most existing caption metrics rely heavily on text similarity or matching of decomposed semantic units, which fall short of capturing these intricate relational dynamics and leave"
+ },
+ {
+  "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+  "url": "http://arxiv.org/abs/2612.07628v1",
+  "published": "2026-12-04T15:17:18Z",
+  "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annot"
+ },
+ {
+  "title": "SPEAR: Span-focused and Persona-Enhanced AI Text Detection",
+  "url": "http://arxiv.org/abs/2612.07623v1",
+  "published": "2026-12-04T15:15:28Z",
+  "summary": "The extensive use of large language models (LLMs) for writing assistance has blurred the boundary between human and AI-generated text, creating a growing challenge for robust and generalizable AI-text detection. Existing AI detection datasets include text generated by multiple LLMs using prompting strategies, yet they largely fail to reflect real-world scenarios of human-AI collaboration. To addre"
+ },
+ {
+  "title": "Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text",
+  "url": "http://arxiv.org/abs/2612.07618v1",
+  "published": "2026-12-04T15:10:08Z",
+  "summary": "Beyond surface-level comprehension, reliable multi-step reasoning over text is central to advanced language understanding: models must compose nonlocal evidence to derive conclusions. Yet models may exploit reasoning shortcuts, matching salient local patterns rather than selecting the entities, facts, rules, or propositions required by a query. Pretrained Transformer encoders preserve the natural-"
+ },
+ {
+  "title": "Simple Training Data Modifications Improve AI Backdoor Persistence",
+  "url": "http://arxiv.org/abs/2612.07614v1",
+  "published": "2026-12-04T15:06:59Z",
+  "summary": "AI backdoors could soon pose a significant threat to national security. If a cyber attacker plants hidden backdoors into models developed by a company like Anthropic or OpenAI, they could be used to compromise any organization those companies serve, such as government and military organizations. Fortunately, recent work suggests planting harmful backdoors like helpful-only backdoors (which overrid"
+ },
+ {
+  "title": "How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS",
+  "url": "http://arxiv.org/abs/2612.07608v1",
+  "published": "2026-12-04T15:00:56Z",
+  "summary": "Uzbek has open speech corpora, but little is known about how much single-speaker data a modern text-to-speech (TTS) system requires. Fine-tuning the pre-trained flow-matching model F5-TTS is compared with training VITS from scratch on nested 1-30-hour subsets of the FeruzaSpeech corpus under an identical update budget, with intelligibility measured by an Uzbek speech recognizer on 200 held-out sen"
+ },
+ {
+  "title": "Language-driven quantification of tumor-infiltrating lymphocytes in breast cancer whole-slide images",
+  "url": "http://arxiv.org/abs/2612.07604v1",
+  "published": "2026-12-04T14:58:07Z",
+  "summary": "Vision-language models enable image analysis through natural language prompts. Here, we developed a framework that converts digital pathology image-text similarity from a pretrained vision-language model into a continuous biomarker score using a small annotated development dataset to select natural language prompts and similarity thresholds, without fine-tuning the model or training a downstream p"
+ },
+ {
+  "title": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving",
+  "url": "http://arxiv.org/abs/2612.07603v1",
+  "published": "2026-12-04T14:57:40Z",
+  "summary": "Hybrid language models replace most attention layers with linear-attention or state-space layers that carry a fixed-size recurrent state. In serving, this state is the scarce resource: prefix caching needs copies of it, and engines either reserve several full-precision state slots per request, which caps concurrency while memory sits idle, or compress the running state, which costs up to 11 points"
+ },
+ {
+  "title": "RuleCast: Translating Language-Model Judgments of Real-World Rules into Time Series Foundation Models",
+  "url": "http://arxiv.org/abs/2612.07602v1",
+  "published": "2026-12-04T14:57:26Z",
+  "summary": "Reading a forecasting task, a language model can judge which real-world rules govern it: a closed store sells nothing, a running total never decreases, an electricity price moves with the published load forecast. Such judgments are often right and sometimes wrong, and a time series foundation model (TSFM) cannot be told them: it reads only numbers through a fixed interface. How can we check such j"
+ },
+ {
+  "title": "Solving Undiscounted Robust MDPs with General Uncertainty Sets",
+  "url": "http://arxiv.org/abs/2612.07599v1",
+  "published": "2026-12-04T14:55:50Z",
+  "summary": "Robust Markov decision processes (MDPs) model decision-making when the transition probabilities are known only to lie in uncertainty sets, such as KL-divergence or \\(L_p\\)-norm balls constructed from data. We study the undiscounted, indefinite-horizon setting, where the agent maximizes the worst-case expected total reward. Existing methods for this setting require uncertainty sets to be either pol"
+ },
+ {
+  "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
+  "url": "http://arxiv.org/abs/2612.07598v1",
+  "published": "2026-12-04T14:55:25Z",
+  "summary": "Models trained on millions of online chess games can predict which move a human player of a given rating will choose. Standard chess, however, rewards memorization of opening theory, making it unclear how well these models generalize beyond familiar openings. We study this question in Chess960, a variant that randomizes the starting position of the pieces behind the pawns, reducing the usefulness "
+ },
+ {
+  "title": "Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation",
+  "url": "http://arxiv.org/abs/2612.07594v1",
+  "published": "2026-12-04T14:53:33Z",
+  "summary": "Mental-health user simulation requires plausible responses that reflect the dialogue history, yet counseling datasets typically provide only one observed continuation. Treating this continuation as the unique target can favor incidental wording over alternative expressions of compatible affective and behavioral states. We propose Stable Factor Alignment (SFA), which discovers recurring response fa"
+ },
+ {
+  "title": "Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction",
+  "url": "http://arxiv.org/abs/2612.07587v1",
+  "published": "2026-12-04T14:51:25Z",
+  "summary": "Vision-language models hallucinate, emitting tokens whose semantics the image does not support. Existing decoding-time corrections rely on brittle contrastive signals and provide no explicit account of what the image contains. Such corrections require labeled data or an additional forward pass, leading to inefficiency, instability, and poor interpretability. We propose SaySee, a label-free single-"
+ },
+ {
+  "title": "Self-Adaptive Online Continual Learning with Certified Timeliness on Embedded GPUs",
+  "url": "http://arxiv.org/abs/2612.07583v1",
+  "published": "2026-12-04T14:50:31Z",
+  "summary": "Online continual learning (OCL) lets safety-critical autonomous embedded systems adapt to environments that shift faster than fleet-trained models or cloud round-trips can follow. Perception must meet hard sub-second deadlines on one embedded GPU shared with training, yet existing runtimes serialize or coarsely alternate the two, underusing the GPU with no inference-timing guarantee. We present AO"
+ },
+ {
+  "title": "Known in Latent, Lost in Decoding: The Representation--Execution Gap in Full-Duplex Speech",
+  "url": "http://arxiv.org/abs/2612.07578v1",
+  "published": "2026-12-04T14:45:29Z",
+  "summary": "Full-duplex spoken dialogue models must continuously coordinate speaking and listening, yet current systems suffer contradictory turn-taking failures across architectures and conversational phases. Probing frozen hidden states across four paradigms (MiniCPM-o~4.5, Freeze-Omni, Moshi, and 13B Lychee-FD), we uncover a universal Representation--Execution Gap: internal activations already cleanly sepa"
+ },
+ {
+  "title": "Contradictions Live in Cohomology",
+  "url": "http://arxiv.org/abs/2612.07574v1",
+  "published": "2026-12-04T14:43:15Z",
+  "summary": "Autoregressive Transformers and message-passing graph networks reason by unrolling a fixed number of layers and projecting terminal states onto a probability simplex via softmax. This suffers from path-length decay on out-of-distribution (OOD) horizons and forces confident predictions even when premises contain cyclic contradictions. We introduce the \\textbf{Harmonic Sheaf Reasoner (HSR)}, which r"
+ },
+ {
+  "title": "Dual Encoder Vision Language Model for Transductive Zero-shot Land Usage Classification",
+  "url": "http://arxiv.org/abs/2612.07564v1",
+  "published": "2026-12-04T14:39:25Z",
+  "summary": "Land use and land cover (LULC) maps describe the physical cover of the Earth's surface, such as forests, croplands, and water bodies, and how the land is used. Supervised classifiers perform well but need large annotated datasets that are costly to collect and transfer poorly across regions. Vision-language models (VLMs) such as CLIP avoid labels by matching each image to the closest textual class"
+ },
+ {
+  "title": "Learning an Independent Repair Agent from Counterfactual Rollouts",
+  "url": "http://arxiv.org/abs/2612.07560v1",
+  "published": "2026-12-04T14:34:52Z",
+  "summary": "Language model agents operating in long-horizon environments are prone to cascading errors, where a single flawed decision can derail an entire trajectory. Existing methods often retrain the executor to improve decisions, coupling task solving with error correction. Others use auxiliary critics and verifiers to guide decisions but leave the actual repair to the same executor. In this work, we argu"
+ },
+ {
+  "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+  "url": "http://arxiv.org/abs/2612.07555v1",
+  "published": "2026-12-04T14:31:28Z",
+  "summary": "People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together often reveal a fixed secret. Existing defenses, from sensitive-word removal to formal single-turn privacy mechanisms, treat each prompt in isolation and do not bound this seq"
+ },
+ {
+  "title": "When Can You Trust a Jev Probability? Typed Decision Models as Measurements",
+  "url": "http://arxiv.org/abs/2612.07552v1",
+  "published": "2026-12-04T14:30:03Z",
+  "summary": "Typed decision models such as Jev answer a question about an input with a probability for each declared answer instead of text. Asked of every record in a collection, such a question becomes a probabilistic semantic predicate whose mean estimates how often a concept holds, provided it is calibrated on that collection. Many of the current models obtain the probabilities by restricting the next-toke"
+ },
+ {
+  "title": "Exploring The Industry Transition To Post-Quantum Cryptography",
+  "url": "http://arxiv.org/abs/2612.07544v1",
+  "published": "2026-12-04T14:25:48Z",
+  "summary": "Millions of digital systems must transition from traditional public-key cryptography to post-quantum cryptography (PQC). Driven by the threat that data encrypted with traditional cryptography today can be harvested and decrypted once sufficiently powerful quantum computers exist, governments and standardization bodies have set hard deadlines for this shift, putting time pressure on the transition:"
+ },
+ {
+  "title": "Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64",
+  "url": "http://arxiv.org/abs/2612.07540v1",
+  "published": "2026-12-04T14:21:45Z",
+  "summary": "Cryptanalytic model extraction recovers the parameters of a neural network, up to its symmetries, from black-box queries alone. Since the paper of Carlini, Jagielski and Mironov at CRYPTO 2020, a line of work has made these attacks faster and able to reach deeper networks. This progress raises a practical question: can they be applied to models that are actually deployed? Two limitations stand in "
+ },
+ {
+  "title": "Secret-Key and Public-Key SHE with Unlimited Ciphertexts from Random Ideal Rank Metric Codes",
+  "url": "http://arxiv.org/abs/2612.07535v1",
+  "published": "2026-12-04T14:16:56Z",
+  "summary": "The secret-key somewhat homomorphic encryption (SHE) scheme of Aguilar Melchor, Dyseryn and Gaborit (DCC 2025) evaluates low-degree polynomials on ciphertexts built from random ideal codes in the rank metric. Its decryption is a fixed linear map, so all noise vectors share a support chosen at key generation: the scheme falls under Brakerski's barrier for linear decryption, and only a handful of ci"
+ },
+ {
+  "title": "VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling",
+  "url": "http://arxiv.org/abs/2612.07534v1",
+  "published": "2026-12-04T14:15:16Z",
+  "summary": "Multi-teacher on-policy distillation transfers complementary capabilities from domain-specialized large language model teachers into a single student. However, existing hard-routing methods supervise each trajectory with only one teacher, while exact teacher-pool aggregation requires inference cost that grows linearly with the pool size. We introduce VISTA, a routing-preserving importance-sampling"
+ },
+ {
+  "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+  "url": "http://arxiv.org/abs/2612.07530v1",
+  "published": "2026-12-04T14:13:15Z",
+  "summary": "Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. This leaves dynamic urban sensing, which requires jointly reasoning over locations, temporal evolution, visual perspectives, and socioeconomic signals, largely underexplored. We introduce \\textbf{Urban"
+ },
+ {
+  "title": "Can Humanized Multi-Agent Systems Simulate Online Political Discussion? Evidence from a Collective Turing Test",
+  "url": "http://arxiv.org/abs/2612.07527v1",
+  "published": "2026-12-04T14:11:53Z",
+  "summary": "Recent work asks whether people can tell humans from LLM-based agents on the basis of text alone, as in a Turing test. In one-on-one exchanges these agents increasingly pass undetected, but in the Collective Turing Test, which extends the paradigm to multi-party discussions, participants have generally been able to identify them. Those simulated discussions, however, were formal and stylistically "
+ },
+ {
+  "title": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
+  "url": "http://arxiv.org/abs/2612.07510v1",
+  "published": "2026-12-04T13:57:53Z",
+  "summary": "Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level workspace $W=(G,Z)$. A dependency graph binds variable identity and computation order, each node stores an explicit value, and an edit re-executes only the descendants of the edited node. Values come f"
+ },
+ {
+  "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+  "url": "http://arxiv.org/abs/2612.07503v1",
+  "published": "2026-12-04T13:55:13Z",
+  "summary": "Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-capability-recoverable collective memory (TCRM), which evaluates memory placement by the survival of sufficient evidence paths under storage budgets and"
+ },
+ {
+  "title": "Three Types of Cost-Aware LLM Routing",
+  "url": "http://arxiv.org/abs/2612.07500v1",
+  "published": "2026-12-04T13:54:47Z",
+  "summary": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way to pursue this goal through dynamic model selection, exploiting heterogeneity in model capabilities and inference costs without modifying model parameters. However, existing cost-aware routing metho"
+ }
+]

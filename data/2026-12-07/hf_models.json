@@ -1,0 +1,239 @@
+[
+ {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "likes": 6114,
+  "downloads": 102783,
+  "pipeline": "image-text-to-text",
+  "trending": 5310
+ },
+ {
+  "id": "Amazon-FMR/Ergo",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "likes": 2588,
+  "downloads": 22534,
+  "pipeline": "text-generation",
+  "trending": 2038
+ },
+ {
+  "id": "unsloth/Qwen4-35B-A3B-GGUF",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "likes": 2264,
+  "downloads": 11246009,
+  "pipeline": "image-text-to-text",
+  "trending": 1989
+ },
+ {
+  "id": "baidu/Unlimited-SVG",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "likes": 2611,
+  "downloads": 25432,
+  "pipeline": "image-text-to-text",
+  "trending": 1798
+ },
+ {
+  "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "likes": 1249,
+  "downloads": 1876298,
+  "pipeline": "image-text-to-text",
+  "trending": 638.4
+ },
+ {
+  "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "likes": 700,
+  "downloads": 0,
+  "pipeline": "text-generation",
+  "trending": 521
+ },
+ {
+  "id": "google/cellgemma-e4b",
+  "url": "https://huggingface.co/google/cellgemma-e4b",
+  "likes": 676,
+  "downloads": 14517,
+  "pipeline": "text-generation",
+  "trending": 438
+ },
+ {
+  "id": "Qwen/Qwen4-35B-A3B-FP8",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+  "likes": 611,
+  "downloads": 62978,
+  "pipeline": "image-text-to-text",
+  "trending": 400
+ },
+ {
+  "id": "google/medgemma-2-26B-A4B-it",
+  "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+  "likes": 516,
+  "downloads": 5446,
+  "pipeline": "image-text-to-text",
+  "trending": 312
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "likes": 4542,
+  "downloads": 350195,
+  "pipeline": "image-text-to-text",
+  "trending": 304.5
+ },
+ {
+  "id": "openbmb/MiniCPM5-15B-A2.5B",
+  "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+  "likes": 934,
+  "downloads": 11332,
+  "pipeline": "text-generation",
+  "trending": 245.5
+ },
+ {
+  "id": "ibm-granite/granite-docling-v2-2b",
+  "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+  "likes": 733,
+  "downloads": 12872,
+  "pipeline": "image-text-to-text",
+  "trending": 227
+ },
+ {
+  "id": "sliderforthewin/Looped-Qwen4-35B-A3B",
+  "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+  "likes": 283,
+  "downloads": 0,
+  "trending": 219
+ },
+ {
+  "id": "black-forest-labs/flung-8b",
+  "url": "https://huggingface.co/black-forest-labs/flung-8b",
+  "likes": 313,
+  "downloads": 1456,
+  "pipeline": "text-generation",
+  "trending": 214
+ },
+ {
+  "id": "google/medgemma-2-E4B-it",
+  "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+  "likes": 372,
+  "downloads": 4575,
+  "pipeline": "any-to-any",
+  "trending": 210
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 14547,
+  "downloads": 3151674,
+  "pipeline": "image-to-video",
+  "trending": 187.5
+ },
+ {
+  "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "likes": 796,
+  "downloads": 228587,
+  "pipeline": "text-generation",
+  "trending": 186
+ },
+ {
+  "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+  "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+  "likes": 418,
+  "downloads": 4712,
+  "pipeline": "image-text-to-text",
+  "trending": 185.5
+ },
+ {
+  "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "likes": 1372,
+  "downloads": 1163594,
+  "pipeline": "text-generation",
+  "trending": 169
+ },
+ {
+  "id": "LumineResearch/Lumine2",
+  "url": "https://huggingface.co/LumineResearch/Lumine2",
+  "likes": 529,
+  "downloads": 3086,
+  "pipeline": "image-text-to-text",
+  "trending": 165
+ },
+ {
+  "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+  "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+  "likes": 1188,
+  "downloads": 10023,
+  "pipeline": "image-to-image",
+  "trending": 163
+ },
+ {
+  "id": "mistralai/Mistral-Multimodal-Embed-1B",
+  "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+  "likes": 757,
+  "downloads": 7498,
+  "pipeline": "feature-extraction",
+  "trending": 161.5
+ },
+ {
+  "id": "poseljacob/Inkling-2-Mini-tweet-v5",
+  "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+  "likes": 584,
+  "downloads": 0,
+  "trending": 147.5
+ },
+ {
+  "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "likes": 389,
+  "downloads": 88533,
+  "pipeline": "image-text-to-text",
+  "trending": 146.29999999999998
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "likes": 311,
+  "downloads": 777324,
+  "pipeline": "image-text-to-text",
+  "trending": 140
+ },
+ {
+  "id": "strata-engine/Qwen4-35B-A3B-Strata",
+  "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+  "likes": 443,
+  "downloads": 593545,
+  "pipeline": "text-generation",
+  "trending": 131.5
+ },
+ {
+  "id": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+  "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+  "likes": 399,
+  "downloads": 0,
+  "trending": 117
+ },
+ {
+  "id": "PaddlePaddle/PaddleOCR-VL-1.8",
+  "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+  "likes": 538,
+  "downloads": 19160,
+  "pipeline": "image-text-to-text",
+  "trending": 115.5
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata",
+  "likes": 245,
+  "downloads": 165048,
+  "pipeline": "image-text-to-text",
+  "trending": 115.49999999999999
+ },
+ {
+  "id": "Qwen/Qwen3.8-27B",
+  "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+  "likes": 21122,
+  "downloads": 4305162,
+  "pipeline": "image-text-to-text",
+  "trending": 107
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+  "url": "https://huggingface.co/papers/2612.05699",
+  "upvotes": 16,
+  "summary": "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors learned by vision-language models (VLMs) during pretraining, giving rise to the vision-language-action (VLA) paradigm. This raises two questions: Does stronger VLM performance correlate with better VLA pe"
+ },
+ {
+  "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+  "url": "https://huggingface.co/papers/2612.04855",
+  "upvotes": 1,
+  "summary": "Generating 3D assets from text, images, or multiple views requires reconciling semantic understanding with geometric precision. Yet existing 3D generators largely specialize in individual input modalities, and it remains unclear how to unify them without sacrificing generation quality. We introduce BLIP-3D, a unified model for text-to-3D, image-to-3D, and multi-view-to-3D generation. BLIP-3D condi"
+ },
+ {
+  "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+  "url": "https://huggingface.co/papers/2611.39249",
+  "upvotes": 1,
+  "summary": "Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination. Often the policy can produce the needed motion but does not choose it. Steering adjusts a policy toward a desired outcome at test time, interactively or autonomously, but earlier methods act on the initial noise of the "
+ },
+ {
+  "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
+  "url": "https://huggingface.co/papers/2611.33165",
+  "upvotes": 4,
+  "summary": "AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to a formal library. Existing evaluations often provide isolated theorem statements in settings where much of this supporting theor"
+ },
+ {
+  "title": "Motion-Language Alignment Without Paired Motion-Text Supervision",
+  "url": "https://huggingface.co/papers/2612.06960",
+  "upvotes": 1,
+  "summary": "Learning motion--language embeddings typically requires costly paired annotations that limit scalability and generalization. We propose a method that transfers knowledge from a frozen video--language model through automatically constructed motion--video pairs, without paired motion--text annotations. Our Kinematic-to-Language Grounding (KLG) complements this transfer with supervision derived from "
+ },
+ {
+  "title": "EventWorld: Forecasting Future Geometry from Events Alone",
+  "url": "https://huggingface.co/papers/2612.03691",
+  "upvotes": 0,
+  "summary": "Recent geometry world models accurately forecast future geometry from RGB videos. However, forecasting depends on scene motion, which RGB frames capture poorly under fast motion and extreme illumination. Event cameras instead respond directly to motion with microsecond temporal resolution and high dynamic range. In this paper, we propose EventWorld, a novel framework that exploits this property to"
+ },
+ {
+  "title": "One2multi Learning",
+  "url": "https://huggingface.co/papers/2611.35696",
+  "upvotes": 0,
+  "summary": "Training models to perform visual tasks typically requires task-specific annotations, which become increasingly costly to collect as scene complexity grows. Inspired by humans' ability to acquire visual knowledge from a few single-object examples, we introduce one2multi learning: learning from single-object images with category labels to perform multiple visual tasks in multi-object scenes. To eva"
+ },
+ {
+  "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes",
+  "url": "https://huggingface.co/papers/2611.36923",
+  "upvotes": 5,
+  "summary": "Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate where the scene is unresolved but not how each region can be resolved, estimating the gains of viewing and pushing only through costly lookahead or hand-tuned heuristics. We propose DiVE (Decomposed "
+ },
+ {
+  "title": "Synthetic Triangulation Matting for Translucent Color-Key Assets",
+  "url": "https://huggingface.co/papers/2612.02063",
+  "upvotes": 2,
+  "summary": "Translucent structures such as veils, glassware, and thin fabrics cannot be uniquely separated from a single uniform screen because three RGB channels must specify both foreground color and alpha. Classical triangulation resolves this ambiguity by photographing the subject against two known backgrounds, yet pre-generated illustration assets exist on one screen and cannot be reshot. We propose Synt"
+ },
+ {
+  "title": "WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents",
+  "url": "https://huggingface.co/papers/2612.02298",
+  "upvotes": 11,
+  "summary": "Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric knowledge rather than page content, thus producing plausible yet unsupported results. Furthermore, answer-only grading misses such failures in the execution process. Therefore, we address this with Web"
+ },
+ {
+  "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+  "url": "https://huggingface.co/papers/2611.40739",
+  "upvotes": 12,
+  "summary": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity. Compared with gripper-based manipulation, dexte"
+ },
+ {
+  "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+  "url": "https://huggingface.co/papers/2612.07080",
+  "upvotes": 0,
+  "summary": "The strongest entries on robot manipulation benchmarks spend their compute at inference, calling a large model at every step. We spend it at development time instead: coding agents write the robot controllers, and we scale per-task effort by forking parallel agent sessions. Under our protocol, Sprout-and-Graft, each task is owned by a long-running trunk session; when it stalls, fresh agents (sprou"
+ },
+ {
+  "title": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation",
+  "url": "https://huggingface.co/papers/2612.05610",
+  "upvotes": 5,
+  "summary": "Dense correspondence between non-rigid 3D shapes remains challenging under large changes in pose and geometry, irregular sampling, and topological noise. In this work, we show that the spatiotemporal prior of a pretrained video model can be repurposed for this task. Our key insight is that a plausible visual transition must preserve the identity of parts as one shape morphs into the other, allowin"
+ },
+ {
+  "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
+  "url": "https://huggingface.co/papers/2611.38708",
+  "upvotes": 10,
+  "summary": "Despite their strong general capabilities, vision-language models (VLMs) struggle to accurately predict directional relations such as left of, right of, above, below, in front of, and behind. Steering offers a lightweight way to improve model behavior at inference time without expensive weight optimization by shifting internal activations of selected model components (e.g., attention heads). Its e"
+ },
+ {
+  "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+  "url": "https://huggingface.co/papers/2612.07941",
+  "upvotes": 12,
+  "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-orient"
+ },
+ {
+  "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
+  "url": "https://huggingface.co/papers/2612.07087",
+  "upvotes": 1,
+  "summary": "World-action models (WAMs) seek to improve robot policies by generating future observations, but visual generative modeling is computationally costly and targets flow velocities along denoising trajectories rather than environmental changes relevant to robot actions. We therefore argue for directly learning visual latent dynamics (VLD), defined as feature differences across video frames in visual "
+ },
+ {
+  "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+  "url": "https://huggingface.co/papers/2612.06392",
+  "upvotes": 16,
+  "summary": "Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as extracting video clips and cropping frames, preventing them from obtaining the visual evidence nee"
+ },
+ {
+  "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+  "url": "https://huggingface.co/papers/2612.04464",
+  "upvotes": 67,
+  "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We intr"
+ },
+ {
+  "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+  "url": "https://huggingface.co/papers/2612.05000",
+  "upvotes": 21,
+  "summary": "Although existing streaming avatar methods support continuous audio-visual generation, they still face challenges in applications such as e-commerce advertising. These applications require avatars to switch between reference subjects and faithfully reproduce them when revisited, while maintaining avatar and background consistency. However, reference subject information may be lost as temporal cont"
+ },
+ {
+  "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
+  "url": "https://huggingface.co/papers/2612.04093",
+  "upvotes": 1,
+  "summary": "Domain-specific models often make repeated prediction errors on certain inputs -- mistakes that are hard to fix when data and technical support are limited. Can large language models (LLMs) repair these models by editing their weights directly? To test this, we introduce Bench-DoReMi, a benchmark of 65 faulty models across seven domains and three modalities. By varying tool access and information "
+ },
+ {
+  "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+  "url": "https://huggingface.co/papers/2612.01730",
+  "upvotes": 5,
+  "summary": "Visual diversity is essential for learning robot policies from limited demonstrations, but language-controlled editing must preserve fine details and consistency across robot cameras. We present Xiaomi-Robotics-U1, a 34B-parameter autoregressive model for embodied multi-view editing. To our knowledge, U1 is the first general embodied editor to support shape-preserving transfer, replacement, additi"
+ },
+ {
+  "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+  "url": "https://huggingface.co/papers/2612.03336",
+  "upvotes": 8,
+  "summary": "Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain scarce. We introduce ProgramGen, a scalable and efficient pipeline that turns real repositories into such environments, where coding agents learn forward and reverse engineering. In forward mode, the ag"
+ },
+ {
+  "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+  "url": "https://huggingface.co/papers/2611.35062",
+  "upvotes": 27,
+  "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward "
+ },
+ {
+  "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+  "url": "https://huggingface.co/papers/2612.07628",
+  "upvotes": 25,
+  "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annot"
+ },
+ {
+  "title": "Robots Should Not Start Over",
+  "url": "https://huggingface.co/papers/2612.05284",
+  "upvotes": 17,
+  "summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before, instead of starting over. We present SnowBall, a framework that turns past robot executions into reusable experience for"
+ },
+ {
+  "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+  "url": "https://huggingface.co/papers/2612.06455",
+  "upvotes": 11,
+  "summary": "LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so its load grows with the team and its failure halts it. Animal groups coordinate without one. Here we measure the limit of central coordination in LLM multi-agent systems and show when mechanisms from leaderless animal groups do better. In three test beds with up to 1,024 agents ("
+ },
+ {
+  "title": "CodeV: Taming Video Generation via Agentic Coding",
+  "url": "https://huggingface.co/papers/2612.07890",
+  "upvotes": 32,
+  "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address th"
+ },
+ {
+  "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+  "url": "https://huggingface.co/papers/2612.05783",
+  "upvotes": 13,
+  "summary": "Diffusion post-training typically relies on teacher scores or intermediate predictions, which are inaccessible for black-box generators and constrain the student to the teacher's distribution. Direct fine-tuning supervises forward-noised data, leaving the model's sampling states unsupervised. We propose Data-aligned Rollout Distribution Matching (DaRo), with supervision signals derived solely from"
+ },
+ {
+  "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+  "url": "https://huggingface.co/papers/2612.07271",
+  "upvotes": 15,
+  "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover o"
+ },
+ {
+  "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+  "url": "https://huggingface.co/papers/2612.07395",
+  "upvotes": 40,
+  "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), "
+ },
+ {
+  "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+  "url": "https://huggingface.co/papers/2611.31397",
+  "upvotes": 12,
+  "summary": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise. With 383M parameters trained on CC12M and no pretrained language model, tex"
+ },
+ {
+  "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+  "url": "https://huggingface.co/papers/2611.38624",
+  "upvotes": 14,
+  "summary": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion it describes, yet many motion datasets caption entire clips without marking where each action begins and ends. We present GC-Motion, a streaming text-to-motion framework that learns from annotations "
+ },
+ {
+  "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+  "url": "https://huggingface.co/papers/2611.38824",
+  "upvotes": 14,
+  "summary": "Interactive co-speech motion generation requires responding to both participants' speech and the preceding exchange while maintaining coherent motion as speech arrives. However, conditioning on separately encoded speech limits joint speech-motion context modeling, while training only on reference motion histories leaves generators unprepared for their own prediction errors. We present InterMo, a s"
+ },
+ {
+  "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+  "url": "https://huggingface.co/papers/2611.38651",
+  "upvotes": 12,
+  "summary": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliable robot execution. Recent post-hoc fine-tuning with simulation-based tracking feedback treats recovery fidelity and executability as separate objectives, although human motion and robot action descri"
+ },
+ {
+  "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+  "url": "https://huggingface.co/papers/2612.03822",
+  "upvotes": 24,
+  "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which errors often pass silently. To make effect generation executable and learnable, we cast it as an inve"
+ },
+ {
+  "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation",
+  "url": "https://huggingface.co/papers/2611.34292",
+  "upvotes": 2,
+  "summary": "Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page routing and stateful widget transitions. Examining existing training pipelines reveals two bottlenecks: (1) in forward data synthesis (X -> Y), writing the specification X before code execution leaves unimplem"
+ },
+ {
+  "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation",
+  "url": "https://huggingface.co/papers/2612.00794",
+  "upvotes": 1,
+  "summary": "We propose ProxyCam, a proxy-conditioned framework for video reshooting under extreme viewpoint changes. This requires accurately inferring how scene content appears from a new viewpoint and synthesizing previously unseen regions while preserving consistency with the source video. Existing camera-conditioned methods struggle to infer target-view structure from ambiguous geometric cues, while recon"
+ },
+ {
+  "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+  "url": "https://huggingface.co/papers/2612.04936",
+  "upvotes": 26,
+  "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and interv"
+ },
+ {
+  "title": "Seeing Through the Glare: A Multi-Source Benchmark and Ocular-Adaptive Pixel MeanFlow for Eyeglass Reflection Removal",
+  "url": "https://huggingface.co/papers/2610.10703",
+  "upvotes": 0,
+  "summary": "Eyeglass reflection removal is important across smartphone imaging, video conferencing, and other face-centric visual applications. The task is challenging because reflections range from mild photometric contamination to severe ocular occlusion, requiring selective correction and plausible reconstruction without altering identity or natural appearance. Existing datasets cover limited reflection co"
+ },
+ {
+  "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+  "url": "https://huggingface.co/papers/2612.02599",
+  "upvotes": 1,
+  "summary": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances. Our key contribution "
+ }
+]

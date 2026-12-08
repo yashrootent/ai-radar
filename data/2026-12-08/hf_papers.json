@@ -1,0 +1,242 @@
+[
+ {
+  "title": "Scaling Enables Generalist Brain MRI Foundation Models",
+  "url": "https://huggingface.co/papers/2612.07385",
+  "upvotes": 4,
+  "summary": "Foundation models have emerged as generalists in vision and language, yet brain MRI foundation models typically excel at either classification or segmentation, but not both. Here we show that scale overcomes this trade-off. We introduce BIG-FOMO, a family of 3D vision transformers with up to 1B parameters, pretrained on 2.8M scans from 981 public sources at native resolution. Across 30 tasks, BIG-"
+ },
+ {
+  "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+  "url": "https://huggingface.co/papers/2612.10884",
+  "upvotes": 5,
+  "summary": "We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. We evaluate two forms of experience transfer: continual learning across streams of related tasks that process 6--35M new tokens per run (far exceeding a"
+ },
+ {
+  "title": "Three Types of Cost-Aware LLM Routing",
+  "url": "https://huggingface.co/papers/2612.07500",
+  "upvotes": 9,
+  "summary": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way to pursue this goal through dynamic model selection, exploiting heterogeneity in model capabilities and inference costs without modifying model parameters. However, existing cost-aware routing metho"
+ },
+ {
+  "title": "Fault Limits of Key-Bound Masked Publication for ML-DSA-44: Cross-ISA Counterexamples, Key Recovery, and a Hardened Release Decision",
+  "url": "https://huggingface.co/papers/2612.08803",
+  "upvotes": 0,
+  "summary": "ML-DSA-44 implementations can write a candidate signature to a caller-visible buffer before local verification finishes. We compare direct publication, private staging and key-bound masked publication on emulated RV32IMC and Cortex-M3 binaries. A signature can pass public verification while its response is inconsistent with the signer's mask. Under predictable-seed faults in hedged signing, full r"
+ },
+ {
+  "title": "PaperAvocado: Text-to-SVG Generation for Academic Illustrations",
+  "url": "https://huggingface.co/papers/2612.11037",
+  "upvotes": 0,
+  "summary": "Academic methodology diagrams are widely used to illustrate model architectures and algorithmic workflows. However, existing generation methods often rely on raster images and iterative visual refinement, limiting editability and increasing inference costs. Although autoregressive models can generate SVG code directly, predicting graphical elements in a flat coordinate space often leads to overlap"
+ },
+ {
+  "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+  "url": "https://huggingface.co/papers/2612.09775",
+  "upvotes": 11,
+  "summary": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the 'FFN-as-memory' view have achieved promising results on single-hop factual editing. However, their edited knowledge often fails to generalize to downstream reasoning scenarios, particularly mult"
+ },
+ {
+  "title": "VSurf: Feed-forward Visual Surface Learning with Structured Scene States",
+  "url": "https://huggingface.co/papers/2612.10398",
+  "upvotes": 5,
+  "summary": "Recovering coherent 3D surfaces from multi-view images is a fundamental task in computer vision. Existing visual geometry transformers produce redundant and potentially inconsistent per-view pointmaps, while methods based on spatially unstructured global states struggle to preserve fine-grained geometric details. In this work, we introduce VSurf, a feed-forward framework that reconstructs coherent"
+ },
+ {
+  "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+  "url": "https://huggingface.co/papers/2612.11071",
+  "upvotes": 7,
+  "summary": "Long-form audiovisual video production requires both narrative planning and fine-grained visual-acoustic synthesis, which neither standalone language models nor diffusion transformers achieve alone. We introduce LynnReal-Omni 2.0, an agentic multimodal video framework for native 1080p film production and world interaction. For planning, Omni-Agent adapts a community post-trained Qwen3.8-27B checkp"
+ },
+ {
+  "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+  "url": "https://huggingface.co/papers/2612.11709",
+  "upvotes": 12,
+  "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or co"
+ },
+ {
+  "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+  "url": "https://huggingface.co/papers/2612.02290",
+  "upvotes": 27,
+  "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-"
+ },
+ {
+  "title": "MemCWM: Memory for Revisits in Code World Models",
+  "url": "https://huggingface.co/papers/2612.06486",
+  "upvotes": 0,
+  "summary": "A code world model keeps its world as code and renders it with a video model through a proxy of depth and semantic classes. Structure persists in the code, but appearance exists only in the frames the renderer generated, and the renderer sees only a few seconds of them: when the camera returns to a facade, the proxy says where it is, but not what it looked like. A code world model needs no estimat"
+ },
+ {
+  "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams",
+  "url": "https://huggingface.co/papers/2612.11602",
+  "upvotes": 3,
+  "summary": "A streaming video assistant must decide when to speak proactively, and remember what it has seen in the past in a memory-efficient manner. Learning when to speak or remain silent requires dense and fine-grained temporal annotation. To this end, we propose two complementary synthetic data generation pipelines which enable proactive behaviour when used as pre-finetuning: MIRAPIX turns existing image"
+ },
+ {
+  "title": "What Learned KV-Cache Compensation Actually Repairs",
+  "url": "https://huggingface.co/papers/2612.11620",
+  "upvotes": 1,
+  "summary": "Methods that compress the key-value (KV) cache of a pretrained Transformer keep some past tokens and discard the rest, and many add a compact compensation for the discarded tokens, such as their mean key and value. Training-free compensations help little, and the learned ones we designed help only if all compressed layers are calibrated together against the full model's predictions; fitted layer b"
+ },
+ {
+  "title": "TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs",
+  "url": "https://huggingface.co/papers/2612.10823",
+  "upvotes": 1,
+  "summary": "Diffusion Transformers (DiTs) have strong generative capabilities, but their large parameter counts limit deployment efficiency. Existing depth-pruning approaches reduce model size by removing redundant Transformer blocks directly, often at the cost of degraded generation quality. We propose TinyLoop, a parameter-efficient framework that combines structured depth pruning with selective, weight-sha"
+ },
+ {
+  "title": "Unified Continuous Diffusion for Multimodal Modeling",
+  "url": "https://huggingface.co/papers/2612.06732",
+  "upvotes": 24,
+  "summary": "Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous diffusion language models have recently made it practical to generate text much like images, by denoising continuous tex"
+ },
+ {
+  "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+  "url": "https://huggingface.co/papers/2612.07980",
+  "upvotes": 3,
+  "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predicti"
+ },
+ {
+  "title": "CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation",
+  "url": "https://huggingface.co/papers/2612.03308",
+  "upvotes": 1,
+  "summary": "In this paper, we present CHARM, a Compressible Hilbert Order AutoRegressive Model that jointly considers spatial locality and inference efficiency in generation-order design. CHARM adopts the Hilbert order, a recursively constructed traversal that keeps contiguous intervals in the generation sequence spatially concentrated. By introducing the notion of β-Hölder locality, we prove that the Hilbert"
+ },
+ {
+  "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+  "url": "https://huggingface.co/papers/2612.11702",
+  "upvotes": 1,
+  "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, exis"
+ },
+ {
+  "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
+  "url": "https://huggingface.co/papers/2612.10944",
+  "upvotes": 3,
+  "summary": "World action models (WAMs) provide temporal supervision for robot control by predicting how observations evolve in demonstrations. Existing approaches, however, commonly predict targets in a fixed visual representation space, or rely on costly sampling-based planning over visual goals rather than direct language-guided control. We introduce JAM, a Joint-Embedding Predictive Action Model for multi-"
+ },
+ {
+  "title": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
+  "url": "https://huggingface.co/papers/2612.10041",
+  "upvotes": 7,
+  "summary": "We present Bielik 11B v3.2, a multilingual post-training iteration of the Bielik 11B v3 series. It delivers improvements in language understanding, reasoning, instruction following, tool use, and agentic capabilities without increasing the model size. It is built on the depth-upscaled 11B architecture and a multilingual continual pre-training stage shared with v3.1. We describe the training pipeli"
+ },
+ {
+  "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+  "url": "https://huggingface.co/papers/2612.11533",
+  "upvotes": 23,
+  "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by "
+ },
+ {
+  "title": "ManyUp: Multi-View Any Feature Upsampling",
+  "url": "https://huggingface.co/papers/2612.10935",
+  "upvotes": 40,
+  "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framewo"
+ },
+ {
+  "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+  "url": "https://huggingface.co/papers/2612.11007",
+  "upvotes": 30,
+  "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and its usability across embodiments. We present ReEmbody, a framework for zero-shot cross-embodiment data"
+ },
+ {
+  "title": "CarryQ: Temporal Error Compensation for Robot Action Tokenization",
+  "url": "https://huggingface.co/papers/2611.35389",
+  "upvotes": 1,
+  "summary": "Accurately reconstructing individual robot actions does not necessarily preserve the motion commanded by their sequence. In fine manipulation, small quantization errors can reinforce across successive movements, producing substantial cumulative discrepancies that pointwise accuracy fails to capture. We investigate this temporal error structure in robot action tokenization and introduce CarryQ, a r"
+ },
+ {
+  "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
+  "url": "https://huggingface.co/papers/2611.40377",
+  "upvotes": 4,
+  "summary": "Chain-of-thought (CoT) reasons one token at a time, and latent methods that skip the tokens think in a fixed number of slots, so neither can simply think longer when a problem is deeper than anything seen in training. We introduce StepJEPA, which makes one logical step the unit of latent reasoning. A single causal transformer trained with a Joint-Embedding Predictive Architecture (JEPA) objective "
+ },
+ {
+  "title": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News",
+  "url": "https://huggingface.co/papers/2612.10880",
+  "upvotes": 1,
+  "summary": "As large language models (LLMs) become embedded across news production and distribution, including writing, editing, agentic journalism, and recommendation systems, they increasingly shape the emotional framing through which news influences public perception and interpretation. We introduce PATHOS, which evaluates emotional narrative in long-form LLM-generated news by combining a controlled, event"
+ },
+ {
+  "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+  "url": "https://huggingface.co/papers/2612.11222",
+  "upvotes": 92,
+  "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that "
+ },
+ {
+  "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
+  "url": "https://huggingface.co/papers/2612.11034",
+  "upvotes": 8,
+  "summary": "Compositional 3D scene reconstruction from a single-view image faces a fundamental dilemma: prioritizing visual alignment induces severe physical interpenetration and instability, while enforcing physical constraints in isolation distorts appearance. To resolve this, we present VibeShaping, a new framework that achieves both visual fidelity and physical plausibility through in-scene geometric shap"
+ },
+ {
+  "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+  "url": "https://huggingface.co/papers/2612.10531",
+  "upvotes": 21,
+  "summary": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generated by Wan2.2-I2V-A14B take a median of 1.60,s to fall half of the real drop, against 0.23,s in the real videos. Five open-source models show three further failures: Inertia, ignoring opposite prompts;"
+ },
+ {
+  "title": "SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning",
+  "url": "https://huggingface.co/papers/2612.09018",
+  "upvotes": 5,
+  "summary": "As vision-language models (VLMs) become increasingly capable of using tools, VLM-based agents can solve spatial reasoning problems by invoking 3D reconstruction systems, perception models, and other tools. Most existing agents, however, interleave planning and execution within one long chain of tool calls, leaving intermediate results undeclared and unchecked and allowing early errors to propagate"
+ },
+ {
+  "title": "Omni-H3-Image: Constrained Foundation Priors Usher in a New Era of All-in-One Blind Image Restoration",
+  "url": "https://huggingface.co/papers/2611.28836",
+  "upvotes": 2,
+  "summary": "Off-the-shelf unified image models such as 33B MiniMax-H3-Image, FLUX.1-Kontext, and Qwen-Image-Edit-2511 synthesize crisp textures yet collapse to 11.33-16.74 dB PSNR across 429 degraded public restoration scenes due to spatial drift, chromatic hallucination, and semantic fabrication. We present Omni-H3-Image (Omni-H3), an approximate three-stage constrained posterior projection framework over un"
+ },
+ {
+  "title": "Omni-H3-AV: Scaling Universal Audio-Video Restoration to Infinite Horizons",
+  "url": "https://huggingface.co/papers/2612.10365",
+  "upvotes": 4,
+  "summary": "Unified audio-video restoration faces conflicting failure modes: modern multi-degradation footage suffers blurred typography and over-warmed whites, whereas century-old archival cinema suffers chunk-boundary color flashes and speech enhancers that erase musical accompaniment. Naive unification breaks because text classifier-free guidance drifts chromatically, long bidirectional attention exhausts "
+ },
+ {
+  "title": "MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation",
+  "url": "https://huggingface.co/papers/2612.10066",
+  "upvotes": 1,
+  "summary": "Controllable video generation methods typically specify motion through references aligned to the output video, coupling articulation to the placement, scale and viewpoint of the reference. This complicates reusing a performance for different characters or composing independently sourced motions in one scene. To address this, we present MoTIF, a multi-subject video generation framework that decoupl"
+ },
+ {
+  "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+  "url": "https://huggingface.co/papers/2612.10424",
+  "upvotes": 11,
+  "summary": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant observations. Although video agents inspired by \"thinking with images\" introduce interactive visual tools, many still rely on coarse initial frame scans to localize candidate regions, which has challe"
+ },
+ {
+  "title": "Nanolize Code with Agents",
+  "url": "https://huggingface.co/papers/2612.10354",
+  "upvotes": 14,
+  "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites "
+ },
+ {
+  "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+  "url": "https://huggingface.co/papers/2612.00957",
+  "upvotes": 7,
+  "summary": "Simulation is a proving ground for robot learning and evaluation, yet building high-fidelity simulated worlds still demands costly manual effort. Despite rapid gains in coding agents, it remains unclear whether they can turn real observations into physically valid environments where robots can reliably act. To address this gap, we introduce RoboSimReady, a benchmark for Simulation-Ready Real2Sim, "
+ },
+ {
+  "title": "JELLO: Learning to Loop Diffusion Transformers for Reward Alignment",
+  "url": "https://huggingface.co/papers/2612.09015",
+  "upvotes": 1,
+  "summary": "Diffusion transformers (DiTs) generate images and videos by spending test-time compute on iterative denoising, yet execute each transformer block only once per denoising step. Recent work loops DiT blocks to increase effective depth without adding parameters, but relies on hand-crafted loop schedules at inference or requires training from scratch with fixed loops. Learning to loop a pretrained DiT"
+ },
+ {
+  "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+  "url": "https://huggingface.co/papers/2612.08340",
+  "upvotes": 24,
+  "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we "
+ },
+ {
+  "title": "Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection",
+  "url": "https://huggingface.co/papers/2612.05684",
+  "upvotes": 16,
+  "summary": "AI generated video detection aims to distinguish synthetic content from real videos. Dense readout aggregates features from pretrained visual encoders into video level representations. However, processing the full token grid mixes subtle temporal cues with redundant scene content, increasing downstream costs and diluting discriminative evidence. To address these challenges, we introduce Punctum, a"
+ },
+ {
+  "title": "Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists",
+  "url": "https://huggingface.co/papers/2611.34397",
+  "upvotes": 13,
+  "summary": "Multi-teacher on-policy distillation (MOPD) integrates separately trained domain specialists into a single unified model. Existing methods focus on refining the distillation procedure while initializing the student from a base model or a multi-domain SFT checkpoint, which leaves capability integration largely to distillation itself. Instead, we treat the starting point as a design variable and pro"
+ }
+]

@@ -1,0 +1,546 @@
+[
+ {
+  "name": "affaan-m/ECC",
+  "url": "https://github.com/affaan-m/ECC",
+  "stars": 319020,
+  "created": "2026-01-18T00:51:51Z",
+  "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "stars": 269164,
+  "created": "2025-07-22T22:22:28Z",
+  "description": "The agent that grows with you",
+  "language": "Python"
+ },
+ {
+  "name": "firecrawl/firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "stars": 218225,
+  "created": "2024-04-15T21:02:29Z",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "langgenius/dify",
+  "url": "https://github.com/langgenius/dify",
+  "stars": 162643,
+  "created": "2023-04-12T07:40:24Z",
+  "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+  "language": "Python"
+ },
+ {
+  "name": "langchain-ai/langchain",
+  "url": "https://github.com/langchain-ai/langchain",
+  "stars": 150520,
+  "created": "2022-10-17T02:58:36Z",
+  "description": "The agent engineering platform.",
+  "language": "Python"
+ },
+ {
+  "name": "Shubhamsaboo/awesome-llm-apps",
+  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "stars": 147210,
+  "created": "2024-04-29T05:30:25Z",
+  "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+  "language": "Python"
+ },
+ {
+  "name": "earendil-works/pi",
+  "url": "https://github.com/earendil-works/pi",
+  "stars": 126194,
+  "created": "2025-08-09T14:03:50Z",
+  "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "language": "TypeScript"
+ },
+ {
+  "name": "TauricResearch/TradingAgents",
+  "url": "https://github.com/TauricResearch/TradingAgents",
+  "stars": 125780,
+  "created": "2024-12-28T03:31:08Z",
+  "description": "TradingAgents: Towards Agentic Finance Research",
+  "language": "TypeScript"
+ },
+ {
+  "name": "JuliusBrussee/caveman",
+  "url": "https://github.com/JuliusBrussee/caveman",
+  "stars": 125548,
+  "created": "2026-04-04T10:03:00Z",
+  "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+  "language": "Go"
+ },
+ {
+  "name": "browser-use/browser-use",
+  "url": "https://github.com/browser-use/browser-use",
+  "stars": 123032,
+  "created": "2024-10-31T16:00:56Z",
+  "description": "Browser Use: open source browser agent infrastructure",
+  "language": "Python"
+ },
+ {
+  "name": "paperclipai/paperclip",
+  "url": "https://github.com/paperclipai/paperclip",
+  "stars": 120384,
+  "created": "2026-03-02T15:01:51Z",
+  "description": "The open-source app everyone uses to manage agents at work",
+  "language": "TypeScript"
+ },
+ {
+  "name": "tt-a1i/archify",
+  "url": "https://github.com/tt-a1i/archify",
+  "stars": 106137,
+  "created": "2026-04-15T05:27:37Z",
+  "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "OpenHands/OpenHands",
+  "url": "https://github.com/OpenHands/OpenHands",
+  "stars": 95138,
+  "created": "2024-03-13T03:33:31Z",
+  "description": "🙌 OpenHands: AI-Driven Development",
+  "language": "TypeScript"
+ },
+ {
+  "name": "datawhalechina/hello-agents",
+  "url": "https://github.com/datawhalechina/hello-agents",
+  "stars": 89387,
+  "created": "2025-09-07T09:50:24Z",
+  "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+  "language": "Python"
+ },
+ {
+  "name": "bytedance/deer-flow",
+  "url": "https://github.com/bytedance/deer-flow",
+  "stars": 86259,
+  "created": "2025-05-07T02:50:19Z",
+  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+  "language": "Python"
+ },
+ {
+  "name": "opendatalab/MinerU",
+  "url": "https://github.com/opendatalab/MinerU",
+  "stars": 84880,
+  "created": "2024-02-29T08:52:34Z",
+  "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+  "language": "Python"
+ },
+ {
+  "name": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "stars": 82374,
+  "created": "2023-11-29T16:50:09Z",
+  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "language": "Python"
+ },
+ {
+  "name": "headroomlabs-ai/headroom",
+  "url": "https://github.com/headroomlabs-ai/headroom",
+  "stars": 81719,
+  "created": "2026-01-07T19:58:51Z",
+  "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+  "language": "Python"
+ },
+ {
+  "name": "hiyouga/LlamaFactory",
+  "url": "https://github.com/hiyouga/LlamaFactory",
+  "stars": 76452,
+  "created": "2023-05-28T10:09:12Z",
+  "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+  "language": "Python"
+ },
+ {
+  "name": "mem0ai/mem0",
+  "url": "https://github.com/mem0ai/mem0",
+  "stars": 70214,
+  "created": "2023-06-20T08:58:36Z",
+  "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+  "language": "Python"
+ },
+ {
+  "name": "wrong-nebula/sculta",
+  "url": "https://github.com/wrong-nebula/sculta",
+  "stars": 13465,
+  "created": "2026-12-02T18:09:07Z",
+  "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+  "language": "Rust"
+ },
+ {
+  "name": "HKUDS/Game-Anything",
+  "url": "https://github.com/HKUDS/Game-Anything",
+  "stars": 3245,
+  "created": "2026-12-06T05:12:35Z",
+  "description": "Game-Anything: Play Games. Learn Anything",
+  "language": "JavaScript"
+ },
+ {
+  "name": "EL4CTEO/rust-blender-mcp",
+  "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "stars": 910,
+  "created": "2026-12-03T19:33:16Z",
+  "description": "Blender MCP, in Rust. 20x faster tool calls.",
+  "language": "Rust"
+ },
+ {
+  "name": "sarvarbekabdupattoyev/dictator-win",
+  "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+  "stars": 818,
+  "created": "2026-12-03T11:33:09Z",
+  "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+  "language": "Python"
+ },
+ {
+  "name": "liebridunin1973/meshmuse",
+  "url": "https://github.com/liebridunin1973/meshmuse",
+  "stars": 724,
+  "created": "2026-12-07T01:16:07Z",
+  "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+  "language": null
+ },
+ {
+  "name": "aporiafox/AI-Xue",
+  "url": "https://github.com/aporiafox/AI-Xue",
+  "stars": 631,
+  "created": "2026-12-04T04:57:01Z",
+  "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+  "language": "Typst"
+ },
+ {
+  "name": "matheusmongarde/zapflow",
+  "url": "https://github.com/matheusmongarde/zapflow",
+  "stars": 447,
+  "created": "2026-12-02T01:45:35Z",
+  "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "mrnote-ai/MRNote",
+  "url": "https://github.com/mrnote-ai/MRNote",
+  "stars": 343,
+  "created": "2026-12-02T12:46:30Z",
+  "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+  "language": "TypeScript"
+ },
+ {
+  "name": "NVlabs/nanolize",
+  "url": "https://github.com/NVlabs/nanolize",
+  "stars": 334,
+  "created": "2026-12-04T16:03:58Z",
+  "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+  "language": "Python"
+ },
+ {
+  "name": "d3xvn/pawn",
+  "url": "https://github.com/d3xvn/pawn",
+  "stars": 317,
+  "created": "2026-12-06T10:39:07Z",
+  "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+  "language": "Python"
+ },
+ {
+  "name": "boracomet/go-anything",
+  "url": "https://github.com/boracomet/go-anything",
+  "stars": 280,
+  "created": "2026-12-02T15:53:40Z",
+  "description": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+  "language": "Go"
+ },
+ {
+  "name": "ethanplusai/designtaste",
+  "url": "https://github.com/ethanplusai/designtaste",
+  "stars": 226,
+  "created": "2026-12-03T08:39:35Z",
+  "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "nazribenla/jastxmarket",
+  "url": "https://github.com/nazribenla/jastxmarket",
+  "stars": 220,
+  "created": "2026-12-05T05:08:53Z",
+  "description": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "ForceCarpenterHearth/freellmapi-hub",
+  "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+  "stars": 212,
+  "created": "2026-12-04T00:15:51Z",
+  "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+  "language": null
+ },
+ {
+  "name": "scarletdonorhovel/kiri-agent-extended",
+  "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+  "stars": 206,
+  "created": "2026-12-04T00:15:53Z",
+  "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+  "language": null
+ },
+ {
+  "name": "synvia-corp/Open-Higgsfield",
+  "url": "https://github.com/synvia-corp/Open-Higgsfield",
+  "stars": 194,
+  "created": "2026-12-04T00:36:38Z",
+  "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "kuraneko1/gemini-desktop-commander-mcp",
+  "url": "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
+  "stars": 183,
+  "created": "2026-12-05T00:51:42Z",
+  "description": "Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーション・承認ワンクリック化）",
+  "language": "Python"
+ },
+ {
+  "name": "NandhaKishorM/sthiti",
+  "url": "https://github.com/NandhaKishorM/sthiti",
+  "stars": 165,
+  "created": "2026-12-02T07:32:31Z",
+  "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+  "language": "Python"
+ },
+ {
+  "name": "Eas00000n/persona-loop",
+  "url": "https://github.com/Eas00000n/persona-loop",
+  "stars": 148,
+  "created": "2026-12-06T09:39:11Z",
+  "description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
+  "language": "Python"
+ },
+ {
+  "name": "machina-exm/machinas-ugc-studio",
+  "url": "https://github.com/machina-exm/machinas-ugc-studio",
+  "stars": 142,
+  "created": "2026-12-07T16:15:18Z",
+  "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
+  "language": "TypeScript"
+ },
+ {
+  "name": "pddamq/ReelFlow",
+  "url": "https://github.com/pddamq/ReelFlow",
+  "stars": 124,
+  "created": "2026-12-04T02:52:50Z",
+  "description": "Official douyin-open-cli GUI & Local AI Short-Video Factory + 11 MCP Tools | 抖音官方 CLI 可视化工作台：抖音/小红书/B站/快手/TikTok/视频号多平台发布、官方提逐字稿、AI 爆款拆解、直播 9:16 高光切片与 Claude/Cursor MCP",
+  "language": "Python"
+ },
+ {
+  "name": "michaelrubloff/splat-walkthrough",
+  "url": "https://github.com/michaelrubloff/splat-walkthrough",
+  "stars": 118,
+  "created": "2026-12-03T17:30:47Z",
+  "description": "Turn a Gaussian splat into video that looks filmed on a phone. A free skill for Claude Code and other AI coding agents, rendering with Remotion, HyperFrames or PlayCanvas.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "sungkue/FormFrame",
+  "url": "https://github.com/sungkue/FormFrame",
+  "stars": 93,
+  "created": "2026-12-03T20:28:56Z",
+  "description": "Zero-dependency pure-Rust 37-op headless 3D CLI (CPU 0% GPU default + optional 5.5x OpenGL GPU): Forma modeling, auto-rig, NPR ink wash, silhouette mocap, cinematic camera & AI motion QA.",
+  "language": "Rust"
+ },
+ {
+  "name": "yoorrard/hangeul-gosu",
+  "url": "https://github.com/yoorrard/hangeul-gosu",
+  "stars": 93,
+  "created": "2026-12-06T13:43:54Z",
+  "description": "한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다. Claude 스킬, ChatGPT·Gemini·MCP 지원",
+  "language": "Python"
+ },
+ {
+  "name": "jwuthri-cloud/QuireAi",
+  "url": "https://github.com/jwuthri-cloud/QuireAi",
+  "stars": 92,
+  "created": "2026-12-03T20:01:52Z",
+  "description": "An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run cells, and try approaches in parallel. Plus a step debugger, variables explorer, Git with diffs, terminal, rich outputs, widgets, find and replace, and export. Local, plain .ipynb.",
+  "language": "Python"
+ },
+ {
+  "name": "846652073ab-eng/agent-event-hooks",
+  "url": "https://github.com/846652073ab-eng/agent-event-hooks",
+  "stars": 91,
+  "created": "2026-12-02T13:22:59Z",
+  "description": "Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding",
+  "language": "JavaScript"
+ },
+ {
+  "name": "dominikmaye5/gh-star-audit",
+  "url": "https://github.com/dominikmaye5/gh-star-audit",
+  "stars": 80,
+  "created": "2026-12-06T23:01:10Z",
+  "description": "Open-source GitHub star credibility, fork-to-star skew, and velocity anomaly auditor (CLI, GitHub Action, Go module, and stdio MCP server)",
+  "language": "TypeScript"
+ },
+ {
+  "name": "441777523/gemini-local-master-hub",
+  "url": "https://github.com/441777523/gemini-local-master-hub",
+  "stars": 76,
+  "created": "2026-12-02T05:28:51Z",
+  "description": "Cross-platform (Win/macOS/Linux) MCP hub (48 tools): Tailscale Funnel & Cloudflare Tunnel, SecretPath (1-click rotate) / OAuth 2.1 + PIN, Secret Shield, loopback Admin UI (:28791), pluggable multi-agent dispatch, dual-stack browser, WinRT OCR & fuzzy edits.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "Luban-Agents/Luban",
+  "url": "https://github.com/Luban-Agents/Luban",
+  "stars": 74,
+  "created": "2026-12-07T17:26:25Z",
+  "description": "Luban · 具身智能体框架 / Composable embodied agents with observable closed-loop execution.",
+  "language": "Python"
+ },
+ {
+  "name": "felipebossolani/roadmap-engenharia-ia",
+  "url": "https://github.com/felipebossolani/roadmap-engenharia-ia",
+  "stars": 71,
+  "created": "2026-12-07T02:56:34Z",
+  "description": "Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa",
+  "language": null
+ },
+ {
+  "name": "vittoriocompagno/antigravity-kit",
+  "url": "https://github.com/vittoriocompagno/antigravity-kit",
+  "stars": 70,
+  "created": "2026-12-07T07:33:37Z",
+  "description": "Lifecycle hooks, shell guardrails, local output compression, and optional T3 Code compaction/sync for Antigravity",
+  "language": "Python"
+ },
+ {
+  "name": "mingzi206-gh/GemBridge",
+  "url": "https://github.com/mingzi206-gh/GemBridge",
+  "stars": 69,
+  "created": "2026-12-06T10:15:39Z",
+  "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+  "language": "Python"
+ },
+ {
+  "name": "jdjwi/personal-agent",
+  "url": "https://github.com/jdjwi/personal-agent",
+  "stars": 68,
+  "created": "2026-12-03T08:34:19Z",
+  "description": "Self-hosted personal/team AI agent for chat apps (KakaoTalk first), built on Claude",
+  "language": "TypeScript"
+ },
+ {
+  "name": "keirioriawy1989/freelane",
+  "url": "https://github.com/keirioriawy1989/freelane",
+  "stars": 67,
+  "created": "2026-12-06T22:05:56Z",
+  "description": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every model in one command.",
+  "language": null
+ },
+ {
+  "name": "uni-medical/Sage-Med-Harness",
+  "url": "https://github.com/uni-medical/Sage-Med-Harness",
+  "stars": 65,
+  "created": "2026-12-02T07:37:50Z",
+  "description": "An open component ecosystem for medical AI agents: discover capabilities, build agents, improve through task feedback.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "Halley-Lab/hee",
+  "url": "https://github.com/Halley-Lab/hee",
+  "stars": 62,
+  "created": "2026-12-02T08:07:53Z",
+  "description": "Humanity's Endless Exam: A Co-Evolving Benchmark for Proposing and Solving Open Problems. Humans and AI agents propose and solve problems in Lean or Python. Original problems still open after five days qualify for review. Accepted problems form the open benchmark and move to the dataset when solved.",
+  "language": "Python"
+ },
+ {
+  "name": "0xBreadguy/dolly",
+  "url": "https://github.com/0xBreadguy/dolly",
+  "stars": 62,
+  "created": "2026-12-06T00:07:14Z",
+  "description": "Local 3D UI cinema stage & deterministic 4K renderer",
+  "language": "Zig"
+ },
+ {
+  "name": "neumyor/OpenSwarm",
+  "url": "https://github.com/neumyor/OpenSwarm",
+  "stars": 61,
+  "created": "2026-12-03T14:39:59Z",
+  "description": "Turn any coding agent into a team. Swarm mode for Claude Code, Codex, DeepSeek Harness, Cursor, Gemini CLI and every MCP client.",
+  "language": "Python"
+ },
+ {
+  "name": "SyntaxDiffusion/ComfySwarm",
+  "url": "https://github.com/SyntaxDiffusion/ComfySwarm",
+  "stars": 57,
+  "created": "2026-12-06T19:56:51Z",
+  "description": "A swarm of Claude agents that build ComfyUI workflows live on your canvas, each with its own cursor.",
+  "language": "Python"
+ },
+ {
+  "name": "Hytam-Tech/orca-scribe",
+  "url": "https://github.com/Hytam-Tech/orca-scribe",
+  "stars": 53,
+  "created": "2026-12-04T17:15:41Z",
+  "description": "Academic research & writing skills for any Agent Skills CLI. Plan, write, paraphrase, verify citations, audit, and export.",
+  "language": "Python"
+ },
+ {
+  "name": "yanstd888/9routerx-vscode",
+  "url": "https://github.com/yanstd888/9routerx-vscode",
+  "stars": 52,
+  "created": "2026-12-05T03:13:45Z",
+  "description": "9RouterX VS Code extension - model picker, status bar, dashboard link",
+  "language": "TypeScript"
+ },
+ {
+  "name": "svetlovtech/capsa",
+  "url": "https://github.com/svetlovtech/capsa",
+  "stars": 46,
+  "created": "2026-12-02T21:16:18Z",
+  "description": "Memory and knowledge base for AI agents: OKF markdown bundles on one HelixDB server, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. Self-hosted: one binary, one server, plaintext, Apache-2.0.",
+  "language": "Go"
+ },
+ {
+  "name": "Morrowmake/fitq",
+  "url": "https://github.com/Morrowmake/fitq",
+  "stars": 45,
+  "created": "2026-12-02T03:52:01Z",
+  "description": "FITQ (Fewest-Instruction Trellis Quantization) — open weight-compression format, GPU quantizer, self-calibration CLI, eval suite, and spec",
+  "language": "Python"
+ },
+ {
+  "name": "eduardo-de-bastiani/slideshow-skill",
+  "url": "https://github.com/eduardo-de-bastiani/slideshow-skill",
+  "stars": 44,
+  "created": "2026-12-02T18:56:02Z",
+  "description": "An agent skill for building and revising self-contained HTML slide decks for offline presentation.",
+  "language": "HTML"
+ },
+ {
+  "name": "caTTo1in/EchoMind",
+  "url": "https://github.com/caTTo1in/EchoMind",
+  "stars": 42,
+  "created": "2026-12-02T11:25:21Z",
+  "description": "Open-source real-time speech-to-text, live lecture notes, and translucent Liquid-Glass interview copilot desktop app (Free offline SenseVoice ASR + DeepSeek/OpenAI/Ollama). 面向课堂学习与面试备考的开源实时听写总结与透明悬浮桌面助手。",
+  "language": "TypeScript"
+ },
+ {
+  "name": "zjmdong/studypal",
+  "url": "https://github.com/zjmdong/studypal",
+  "stars": 41,
+  "created": "2026-12-04T12:06:24Z",
+  "description": "👆 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal AI tutor · 会看纸面的无感多模态AI 学习伙伴",
+  "language": "JavaScript"
+ },
+ {
+  "name": "RimEgretPeace/google-gemini-ultra",
+  "url": "https://github.com/RimEgretPeace/google-gemini-ultra",
+  "stars": 41,
+  "created": "2026-12-06T15:25:01Z",
+  "description": "Google Gemini Ultra is an artificial intelligence assistant and multimodal productivity platform designed for advanced reasoning, coding, and processing complex text, image, and video inputs. Developers, researchers, and creators use this service to analyze large datasets, generate media, and automate intricate workflows.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "0xTaoZ/brain-recall",
+  "url": "https://github.com/0xTaoZ/brain-recall",
+  "stars": 39,
+  "created": "2026-12-04T22:14:52Z",
+  "description": "Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of them: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Any past answer in <1 ms with ~2k tokens instead of 56k; 17 → 28 of 29 past-work questions. CLI + MCP server, local, zero LLM calls: a lightweight alternative to Mem0 and claude-mem.",
+  "language": "Python"
+ }
+]

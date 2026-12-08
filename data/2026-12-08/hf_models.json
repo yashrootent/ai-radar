@@ -1,0 +1,241 @@
+[
+ {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "likes": 6695,
+  "downloads": 155467,
+  "pipeline": "image-text-to-text",
+  "trending": 5729
+ },
+ {
+  "id": "unsloth/Qwen4-35B-A3B-GGUF",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "likes": 2561,
+  "downloads": 17046819,
+  "pipeline": "image-text-to-text",
+  "trending": 2197
+ },
+ {
+  "id": "Amazon-FMR/Ergo",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "likes": 2668,
+  "downloads": 31798,
+  "pipeline": "text-generation",
+  "trending": 2089
+ },
+ {
+  "id": "baidu/Unlimited-SVG",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "likes": 2747,
+  "downloads": 30993,
+  "pipeline": "image-text-to-text",
+  "trending": 757.5
+ },
+ {
+  "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "likes": 1520,
+  "downloads": 4287411,
+  "pipeline": "image-text-to-text",
+  "trending": 746.1999999999999
+ },
+ {
+  "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "likes": 913,
+  "downloads": 951905,
+  "pipeline": "image-text-to-text",
+  "trending": 718
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "likes": 4067,
+  "downloads": 382728,
+  "pipeline": "image-text-to-text",
+  "trending": 485
+ },
+ {
+  "id": "google/cellgemma-e4b",
+  "url": "https://huggingface.co/google/cellgemma-e4b",
+  "likes": 699,
+  "downloads": 18170,
+  "pipeline": "text-generation",
+  "trending": 462
+ },
+ {
+  "id": "CohereLabs/cohere-transcribe-2.0",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+  "likes": 352,
+  "downloads": 3334,
+  "pipeline": "automatic-speech-recognition",
+  "trending": 314
+ },
+ {
+  "id": "openbmb/MiniCPM5-15B-A2.5B",
+  "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+  "likes": 981,
+  "downloads": 22164,
+  "pipeline": "text-generation",
+  "trending": 261.5
+ },
+ {
+  "id": "google/medgemma-2-E4B-it",
+  "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+  "likes": 424,
+  "downloads": 6873,
+  "pipeline": "any-to-any",
+  "trending": 246
+ },
+ {
+  "id": "black-forest-labs/flung-8b",
+  "url": "https://huggingface.co/black-forest-labs/flung-8b",
+  "likes": 332,
+  "downloads": 2890,
+  "pipeline": "text-generation",
+  "trending": 240
+ },
+ {
+  "id": "sliderforthewin/Looped-Qwen4-35B-A3B",
+  "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+  "likes": 307,
+  "downloads": 0,
+  "trending": 236
+ },
+ {
+  "id": "Qwen/Qwen4-35B-A3B-FP8",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+  "likes": 650,
+  "downloads": 118308,
+  "pipeline": "image-text-to-text",
+  "trending": 214.5
+ },
+ {
+  "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "likes": 886,
+  "downloads": 277656,
+  "pipeline": "text-generation",
+  "trending": 206
+ },
+ {
+  "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+  "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+  "likes": 456,
+  "downloads": 7888,
+  "pipeline": "image-text-to-text",
+  "trending": 199.5
+ },
+ {
+  "id": "LumineResearch/Lumine2",
+  "url": "https://huggingface.co/LumineResearch/Lumine2",
+  "likes": 595,
+  "downloads": 5097,
+  "pipeline": "image-text-to-text",
+  "trending": 193.5
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 14669,
+  "downloads": 3132479,
+  "pipeline": "image-to-video",
+  "trending": 184
+ },
+ {
+  "id": "GensPI/Vidu-S3",
+  "url": "https://huggingface.co/GensPI/Vidu-S3",
+  "likes": 207,
+  "downloads": 0,
+  "pipeline": "image-to-video",
+  "trending": 178
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "likes": 374,
+  "downloads": 2251329,
+  "pipeline": "image-text-to-text",
+  "trending": 172.89999999999998
+ },
+ {
+  "id": "google/medgemma-2-26B-A4B-it",
+  "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+  "likes": 557,
+  "downloads": 7729,
+  "pipeline": "image-text-to-text",
+  "trending": 172.5
+ },
+ {
+  "id": "ibm-granite/granite-docling-v2-2b",
+  "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+  "likes": 761,
+  "downloads": 17648,
+  "pipeline": "image-text-to-text",
+  "trending": 156
+ },
+ {
+  "id": "strata-engine/Qwen4-35B-A3B-Strata",
+  "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+  "likes": 556,
+  "downloads": 1024642,
+  "pipeline": "text-generation",
+  "trending": 156
+ },
+ {
+  "id": "Cactus-Compute/mirage",
+  "url": "https://huggingface.co/Cactus-Compute/mirage",
+  "likes": 557,
+  "downloads": 121549,
+  "pipeline": "image-text-to-text",
+  "trending": 135
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-Strata",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata",
+  "likes": 288,
+  "downloads": 331329,
+  "pipeline": "image-text-to-text",
+  "trending": 134.39999999999998
+ },
+ {
+  "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "likes": 458,
+  "downloads": 147799,
+  "pipeline": "image-text-to-text",
+  "trending": 133
+ },
+ {
+  "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+  "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+  "likes": 1208,
+  "downloads": 11062,
+  "pipeline": "image-to-image",
+  "trending": 131.5
+ },
+ {
+  "id": "CohereLabs/cohere-transcribe-2.0-nano",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+  "likes": 159,
+  "downloads": 2871,
+  "pipeline": "automatic-speech-recognition",
+  "trending": 130
+ },
+ {
+  "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+  "likes": 1382,
+  "downloads": 1237445,
+  "pipeline": "text-generation",
+  "trending": 128.5
+ },
+ {
+  "id": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+  "url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+  "likes": 160,
+  "downloads": 7874,
+  "pipeline": "image-text-to-text",
+  "trending": 125
+ }
+]

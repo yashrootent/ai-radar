@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-m823-94r5-rmmj",
+  "cve": "CVE-2026-97379",
+  "severity": "medium",
+  "summary": "Dragonfly: Content-Disposition CRLF Header Injection",
+  "url": "https://github.com/advisories/GHSA-m823-94r5-rmmj",
+  "published": "2026-12-07T23:00:49Z"
+ },
+ {
+  "id": "GHSA-647v-fx48-f595",
+  "cve": "CVE-2026-84991",
+  "severity": "high",
+  "summary": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+  "url": "https://github.com/advisories/GHSA-647v-fx48-f595",
+  "published": "2026-12-07T22:59:37Z"
+ },
+ {
+  "id": "GHSA-5r4m-2pw8-7gvw",
+  "cve": "CVE-2026-85281",
+  "severity": "high",
+  "summary": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
+  "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw",
+  "published": "2026-12-07T22:58:45Z"
+ },
+ {
+  "id": "GHSA-4h7c-rcfg-mqmw",
+  "cve": "CVE-2026-81492",
+  "severity": "medium",
+  "summary": "phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
+  "url": "https://github.com/advisories/GHSA-4h7c-rcfg-mqmw",
+  "published": "2026-12-07T22:57:50Z"
+ },
+ {
+  "id": "GHSA-374v-j3m9-frpm",
+  "cve": "CVE-2026-81193",
+  "severity": "high",
+  "summary": "phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
+  "url": "https://github.com/advisories/GHSA-374v-j3m9-frpm",
+  "published": "2026-12-07T22:56:46Z"
+ },
+ {
+  "id": "GHSA-c57w-9q2x-54pc",
+  "cve": "CVE-2026-77284",
+  "severity": "high",
+  "summary": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+  "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc",
+  "published": "2026-12-07T22:55:38Z"
+ },
+ {
+  "id": "GHSA-9cxw-hp3c-637x",
+  "cve": "CVE-2026-63008",
+  "severity": "medium",
+  "summary": "Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
+  "url": "https://github.com/advisories/GHSA-9cxw-hp3c-637x",
+  "published": "2026-12-07T22:55:11Z"
+ },
+ {
+  "id": "GHSA-x88r-fhx7-52h6",
+  "cve": "CVE-2026-62970",
+  "severity": "high",
+  "summary": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+  "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
+  "published": "2026-12-07T22:54:18Z"
+ },
+ {
+  "id": "GHSA-h9jm-vfr6-ppcp",
+  "cve": "CVE-2026-64854",
+  "severity": "critical",
+  "summary": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
+  "url": "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp",
+  "published": "2026-12-07T22:48:48Z"
+ },
+ {
+  "id": "GHSA-4j3m-92w4-89g3",
+  "cve": "CVE-2026-64853",
+  "severity": "high",
+  "summary": "Versity Gateway: CopyObject/UploadPartCopy object-key path traversal",
+  "url": "https://github.com/advisories/GHSA-4j3m-92w4-89g3",
+  "published": "2026-12-07T22:42:44Z"
+ },
+ {
+  "id": "GHSA-q4wx-wj4j-4657",
+  "cve": "CVE-2026-62375",
+  "severity": "high",
+  "summary": "OpenDJ Unbounded VLV offset array allocation → memory-exhaustion DoS",
+  "url": "https://github.com/advisories/GHSA-q4wx-wj4j-4657",
+  "published": "2026-12-07T22:41:50Z"
+ },
+ {
+  "id": "GHSA-qj63-3vrg-vcfx",
+  "cve": "CVE-2026-62373",
+  "severity": "medium",
+  "summary": "OpenDJ: OpenAM JMX MBean-argument deserialization without a serial filter",
+  "url": "https://github.com/advisories/GHSA-qj63-3vrg-vcfx",
+  "published": "2026-12-07T22:41:25Z"
+ },
+ {
+  "id": "GHSA-fpxw-qr53-pxfp",
+  "cve": "CVE-2026-77304",
+  "severity": "medium",
+  "summary": "LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",
+  "url": "https://github.com/advisories/GHSA-fpxw-qr53-pxfp",
+  "published": "2026-12-07T22:40:50Z"
+ },
+ {
+  "id": "GHSA-2756-j7rr-9464",
+  "cve": "CVE-2026-59972",
+  "severity": "high",
+  "summary": "unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+  "url": "https://github.com/advisories/GHSA-2756-j7rr-9464",
+  "published": "2026-12-07T22:12:24Z"
+ },
+ {
+  "id": "GHSA-grm3-hcqf-hm28",
+  "cve": "CVE-2026-115875",
+  "severity": "high",
+  "summary": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+  "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
+  "published": "2026-12-07T20:17:25Z"
+ },
+ {
+  "id": "GHSA-rh46-vc3j-w2w3",
+  "cve": "CVE-2026-104088",
+  "severity": "critical",
+  "summary": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+  "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3",
+  "published": "2026-12-07T20:15:04Z"
+ },
+ {
+  "id": "GHSA-5qxq-cgm8-6j7r",
+  "cve": "CVE-2026-140119",
+  "severity": "high",
+  "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+  "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r",
+  "published": "2026-12-07T15:34:40Z"
+ },
+ {
+  "id": "GHSA-343g-5v7x-x325",
+  "cve": "CVE-2026-140118",
+  "severity": "high",
+  "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+  "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
+  "published": "2026-12-07T15:34:18Z"
+ },
+ {
+  "id": "GHSA-9239-v992-p74f",
+  "cve": "CVE-2026-140229",
+  "severity": "high",
+  "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+  "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
+  "published": "2026-12-05T00:16:01Z"
+ },
+ {
+  "id": "GHSA-jjv7-h974-mjch",
+  "cve": "CVE-2026-145366",
+  "severity": "high",
+  "summary": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
+  "url": "https://github.com/advisories/GHSA-jjv7-h974-mjch",
+  "published": "2026-12-04T23:01:14Z"
+ },
+ {
+  "id": "GHSA-2crx-44xc-8wq7",
+  "cve": "CVE-2026-145367",
+  "severity": "medium",
+  "summary": "Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
+  "url": "https://github.com/advisories/GHSA-2crx-44xc-8wq7",
+  "published": "2026-12-04T23:00:04Z"
+ },
+ {
+  "id": "GHSA-g435-phf9-7g5m",
+  "cve": "CVE-2026-145371",
+  "severity": "high",
+  "summary": "Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
+  "url": "https://github.com/advisories/GHSA-g435-phf9-7g5m",
+  "published": "2026-12-04T22:59:18Z"
+ },
+ {
+  "id": "GHSA-r567-vfff-9c27",
+  "cve": "CVE-2026-145368",
+  "severity": "high",
+  "summary": "Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
+  "url": "https://github.com/advisories/GHSA-r567-vfff-9c27",
+  "published": "2026-12-04T22:57:53Z"
+ },
+ {
+  "id": "GHSA-vwc3-94w5-r373",
+  "cve": "CVE-2026-145372",
+  "severity": "high",
+  "summary": "istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
+  "url": "https://github.com/advisories/GHSA-vwc3-94w5-r373",
+  "published": "2026-12-04T22:54:05Z"
+ },
+ {
+  "id": "GHSA-94hp-7c48-x2x3",
+  "cve": "CVE-2026-145369",
+  "severity": "medium",
+  "summary": "Istio Gateway can bypass strict gateway merging via internal annotations",
+  "url": "https://github.com/advisories/GHSA-94hp-7c48-x2x3",
+  "published": "2026-12-04T22:53:30Z"
+ },
+ {
+  "id": "GHSA-7vw6-2xxx-fch6",
+  "cve": "CVE-2026-145370",
+  "severity": "high",
+  "summary": "Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
+  "url": "https://github.com/advisories/GHSA-7vw6-2xxx-fch6",
+  "published": "2026-12-04T22:52:55Z"
+ },
+ {
+  "id": "GHSA-jcqr-c9r9-vgjh",
+  "cve": "CVE-2026-144342",
+  "severity": "low",
+  "summary": "filelock: Read-only local account can stall strict lock acquisition on Windows",
+  "url": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
+  "published": "2026-12-04T22:52:20Z"
+ },
+ {
+  "id": "GHSA-5qxg-3g64-7g62",
+  "cve": "CVE-2026-144338",
+  "severity": "low",
+  "summary": "filelock: Shared-directory entries delay read-write locks beyond timeout",
+  "url": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
+  "published": "2026-12-04T22:51:58Z"
+ },
+ {
+  "id": "GHSA-fmp2-7mgr-gp5h",
+  "cve": "CVE-2026-144334",
+  "severity": "medium",
+  "summary": "filelock: Planted Windows path prevents private soft-lock recovery",
+  "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
+  "published": "2026-12-04T22:51:31Z"
+ },
+ {
+  "id": "GHSA-x9cq-qqfm-8972",
+  "cve": "CVE-2026-144341",
+  "severity": "low",
+  "summary": "filelock: Readable database oplock delays async cancellation on Windows",
+  "url": "https://github.com/advisories/GHSA-x9cq-qqfm-8972",
+  "published": "2026-12-04T22:51:01Z"
+ },
+ {
+  "id": "GHSA-7mx6-8qvh-pvc4",
+  "cve": "CVE-2026-144382",
+  "severity": "low",
+  "summary": "filelock: Linux overflow UID can admit attacker-owned lock trees",
+  "url": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
+  "published": "2026-12-04T22:50:36Z"
+ },
+ {
+  "id": "GHSA-gqj6-5294-r46r",
+  "cve": "CVE-2026-144381",
+  "severity": "low",
+  "summary": "filelock: Strict soft lock can chmod unrelated directory",
+  "url": "https://github.com/advisories/GHSA-gqj6-5294-r46r",
+  "published": "2026-12-04T22:50:04Z"
+ },
+ {
+  "id": "GHSA-hjx8-83j4-9x3q",
+  "cve": "CVE-2026-144353",
+  "severity": "low",
+  "summary": "filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+  "url": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
+  "published": "2026-12-04T22:44:03Z"
+ },
+ {
+  "id": "GHSA-x3f4-g3q6-f985",
+  "cve": "CVE-2026-144386",
+  "severity": "low",
+  "summary": "filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+  "url": "https://github.com/advisories/GHSA-x3f4-g3q6-f985",
+  "published": "2026-12-04T22:43:14Z"
+ },
+ {
+  "id": "GHSA-69rv-9gxw-r2jh",
+  "cve": "CVE-2026-144351",
+  "severity": "low",
+  "summary": "filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+  "url": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh",
+  "published": "2026-12-04T22:42:51Z"
+ },
+ {
+  "id": "GHSA-gvhc-qmqx-22pq",
+  "cve": "CVE-2026-144350",
+  "severity": "low",
+  "summary": "filelock: SoftFileLock recovery can admit two holders through a live break name",
+  "url": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq",
+  "published": "2026-12-04T22:42:12Z"
+ },
+ {
+  "id": "GHSA-vggp-mrgc-7g8j",
+  "cve": "CVE-2026-144385",
+  "severity": "low",
+  "summary": "filelock: ReadWriteLock write holds overlap after WAL header race",
+  "url": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
+  "published": "2026-12-04T22:41:08Z"
+ },
+ {
+  "id": "GHSA-j77v-qg7h-37qr",
+  "cve": "CVE-2026-144387",
+  "severity": "low",
+  "summary": "filelock: SoftReadWriteLock timeout overrun on growing generation log",
+  "url": "https://github.com/advisories/GHSA-j77v-qg7h-37qr",
+  "published": "2026-12-04T22:40:47Z"
+ },
+ {
+  "id": "GHSA-v72p-9mx4-gh3c",
+  "cve": "CVE-2026-144352",
+  "severity": "low",
+  "summary": "filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+  "url": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
+  "published": "2026-12-04T22:40:23Z"
+ },
+ {
+  "id": "GHSA-h4mc-mqxc-5vrm",
+  "cve": "CVE-2026-144384",
+  "severity": "low",
+  "summary": "filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+  "url": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
+  "published": "2026-12-04T22:39:17Z"
+ }
+]

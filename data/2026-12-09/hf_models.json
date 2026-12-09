@@ -1,0 +1,240 @@
+[
+ {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "likes": 7310,
+  "downloads": 185717,
+  "pipeline": "image-text-to-text",
+  "trending": 6103
+ },
+ {
+  "id": "unsloth/Qwen4-35B-A3B-GGUF",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "likes": 2861,
+  "downloads": 19657794,
+  "pipeline": "image-text-to-text",
+  "trending": 2394
+ },
+ {
+  "id": "Amazon-FMR/Ergo",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "likes": 2811,
+  "downloads": 35188,
+  "pipeline": "text-generation",
+  "trending": 995
+ },
+ {
+  "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "likes": 1927,
+  "downloads": 5282855,
+  "pipeline": "image-text-to-text",
+  "trending": 907.1999999999999
+ },
+ {
+  "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "likes": 1173,
+  "downloads": 1597387,
+  "pipeline": "image-text-to-text",
+  "trending": 871
+ },
+ {
+  "id": "baidu/Unlimited-SVG",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "likes": 2901,
+  "downloads": 33180,
+  "pipeline": "image-text-to-text",
+  "trending": 488.5
+ },
+ {
+  "id": "CohereLabs/cohere-transcribe-2.0",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+  "likes": 583,
+  "downloads": 10709,
+  "pipeline": "automatic-speech-recognition",
+  "trending": 461
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "likes": 4184,
+  "downloads": 399778,
+  "pipeline": "image-text-to-text",
+  "trending": 376
+ },
+ {
+  "id": "openbmb/MiniCPM5-15B-A2.5B",
+  "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+  "likes": 1101,
+  "downloads": 28078,
+  "pipeline": "text-generation",
+  "trending": 276
+ },
+ {
+  "id": "google/medgemma-2-E4B-it",
+  "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+  "likes": 547,
+  "downloads": 8424,
+  "pipeline": "any-to-any",
+  "trending": 275
+ },
+ {
+  "id": "black-forest-labs/flung-8b",
+  "url": "https://huggingface.co/black-forest-labs/flung-8b",
+  "likes": 431,
+  "downloads": 3656,
+  "pipeline": "text-generation",
+  "trending": 275
+ },
+ {
+  "id": "GensPI/Vidu-S3",
+  "url": "https://huggingface.co/GensPI/Vidu-S3",
+  "likes": 390,
+  "downloads": 0,
+  "pipeline": "image-to-video",
+  "trending": 269
+ },
+ {
+  "id": "sliderforthewin/Looped-Qwen4-35B-A3B",
+  "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+  "likes": 384,
+  "downloads": 0,
+  "trending": 243
+ },
+ {
+  "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "likes": 1081,
+  "downloads": 298712,
+  "pipeline": "text-generation",
+  "trending": 237
+ },
+ {
+  "id": "Qwen/Qwen4-35B-A3B-FP8",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+  "likes": 773,
+  "downloads": 141511,
+  "pipeline": "image-text-to-text",
+  "trending": 229
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "likes": 548,
+  "downloads": 2935089,
+  "pipeline": "image-text-to-text",
+  "trending": 217.7
+ },
+ {
+  "id": "google/medgemma-2-26B-A4B-it",
+  "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+  "likes": 658,
+  "downloads": 9070,
+  "pipeline": "image-text-to-text",
+  "trending": 183.5
+ },
+ {
+  "id": "CohereLabs/cohere-transcribe-2.0-nano",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+  "likes": 292,
+  "downloads": 8873,
+  "pipeline": "automatic-speech-recognition",
+  "trending": 179
+ },
+ {
+  "id": "strata-engine/Qwen4-35B-A3B-Strata",
+  "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+  "likes": 671,
+  "downloads": 1178393,
+  "pipeline": "text-generation",
+  "trending": 175
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 14863,
+  "downloads": 3158044,
+  "pipeline": "image-to-video",
+  "trending": 172
+ },
+ {
+  "id": "LumineResearch/Lumine2",
+  "url": "https://huggingface.co/LumineResearch/Lumine2",
+  "likes": 685,
+  "downloads": 7469,
+  "pipeline": "image-text-to-text",
+  "trending": 163
+ },
+ {
+  "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+  "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+  "likes": 570,
+  "downloads": 9613,
+  "pipeline": "image-text-to-text",
+  "trending": 159.5
+ },
+ {
+  "id": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+  "likes": 565,
+  "downloads": 214930,
+  "pipeline": "image-text-to-text",
+  "trending": 147.5
+ },
+ {
+  "id": "google/cellgemma-e4b",
+  "url": "https://huggingface.co/google/cellgemma-e4b",
+  "likes": 773,
+  "downloads": 20024,
+  "pipeline": "text-generation",
+  "trending": 131.5
+ },
+ {
+  "id": "ibm-granite/granite-docling-v2-2b",
+  "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+  "likes": 944,
+  "downloads": 20747,
+  "pipeline": "image-text-to-text",
+  "trending": 119.5
+ },
+ {
+  "id": "PaddlePaddle/PaddleOCR-VL-1.8",
+  "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+  "likes": 638,
+  "downloads": 41537,
+  "pipeline": "image-text-to-text",
+  "trending": 117.5
+ },
+ {
+  "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+  "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+  "likes": 143,
+  "downloads": 59929,
+  "pipeline": "image-text-to-text",
+  "trending": 114
+ },
+ {
+  "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+  "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+  "likes": 1293,
+  "downloads": 11756,
+  "pipeline": "image-to-image",
+  "trending": 110.5
+ },
+ {
+  "id": "SyzygyResearch/Majorana-1",
+  "url": "https://huggingface.co/SyzygyResearch/Majorana-1",
+  "likes": 177,
+  "downloads": 901,
+  "pipeline": "image-text-to-text",
+  "trending": 108
+ },
+ {
+  "id": "jesdga/Qwen4-35B-A3B-Basalt",
+  "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+  "likes": 417,
+  "downloads": 2638902,
+  "trending": 107
+ }
+]

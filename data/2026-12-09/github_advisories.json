@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-vwcw-r26r-22cc",
+  "cve": null,
+  "severity": "high",
+  "summary": "Delegated django CMS administrators can take over superuser accounts",
+  "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
+  "published": "2026-12-09T00:46:30Z"
+ },
+ {
+  "id": "GHSA-8rrx-5c4m-whxc",
+  "cve": null,
+  "severity": "medium",
+  "summary": "django-cms missing authorization exposes non-PageContent plugin content",
+  "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc",
+  "published": "2026-12-09T00:43:27Z"
+ },
+ {
+  "id": "GHSA-cx9c-3cc5-gg94",
+  "cve": null,
+  "severity": "medium",
+  "summary": "django-cms privilege escalation via global page permissions",
+  "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
+  "published": "2026-12-09T00:41:22Z"
+ },
+ {
+  "id": "GHSA-g52p-phr3-hvx9",
+  "cve": null,
+  "severity": "medium",
+  "summary": "Django-cms page-add authorization bypass",
+  "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9",
+  "published": "2026-12-09T00:36:50Z"
+ },
+ {
+  "id": "GHSA-79vf-xh44-8cpm",
+  "cve": null,
+  "severity": "high",
+  "summary": "django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+  "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
+  "published": "2026-12-09T00:34:22Z"
+ },
+ {
+  "id": "GHSA-ppqv-h89f-6q9p",
+  "cve": null,
+  "severity": "medium",
+  "summary": "Django CMS wizard permits cross-site page creation through an unvalidated parent",
+  "url": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p",
+  "published": "2026-12-08T23:48:56Z"
+ },
+ {
+  "id": "GHSA-976q-w6ch-6w82",
+  "cve": null,
+  "severity": "medium",
+  "summary": "Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
+  "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82",
+  "published": "2026-12-08T23:45:22Z"
+ },
+ {
+  "id": "GHSA-7fqg-chmv-c89g",
+  "cve": null,
+  "severity": "low",
+  "summary": "django CMS page creation can disclose cross-site or restricted page-type content",
+  "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g",
+  "published": "2026-12-08T23:39:59Z"
+ },
+ {
+  "id": "GHSA-m7hp-ffpv-6jhv",
+  "cve": null,
+  "severity": "medium",
+  "summary": "django-cms permission cache exposes other sites' page-tree metadata",
+  "url": "https://github.com/advisories/GHSA-m7hp-ffpv-6jhv",
+  "published": "2026-12-08T23:33:23Z"
+ },
+ {
+  "id": "GHSA-qmhq-mh7j-xr7c",
+  "cve": "CVE-2026-126837",
+  "severity": "critical",
+  "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+  "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
+  "published": "2026-12-08T23:20:41Z"
+ },
+ {
+  "id": "GHSA-77w5-j825-v4qm",
+  "cve": "CVE-2026-119179",
+  "severity": "high",
+  "summary": "MongoDB Node.js driver timeout can expose other users’ database replies",
+  "url": "https://github.com/advisories/GHSA-77w5-j825-v4qm",
+  "published": "2026-12-08T23:19:11Z"
+ },
+ {
+  "id": "GHSA-783c-g97w-mq7q",
+  "cve": null,
+  "severity": "high",
+  "summary": "d9 webhook flow error responses can expose sensitive data",
+  "url": "https://github.com/advisories/GHSA-783c-g97w-mq7q",
+  "published": "2026-12-08T23:16:34Z"
+ },
+ {
+  "id": "GHSA-f35j-rhxv-rf2j",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9 exposes query-string access tokens in raw logs",
+  "url": "https://github.com/advisories/GHSA-f35j-rhxv-rf2j",
+  "published": "2026-12-08T23:13:55Z"
+ },
+ {
+  "id": "GHSA-qgpj-xrc4-vf62",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9 exposes GraphQL schema metadata when introspection is disabled",
+  "url": "https://github.com/advisories/GHSA-qgpj-xrc4-vf62",
+  "published": "2026-12-08T23:03:43Z"
+ },
+ {
+  "id": "GHSA-3j9g-mpfq-47pc",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9 exposes sensitive hash fields in item revision history",
+  "url": "https://github.com/advisories/GHSA-3j9g-mpfq-47pc",
+  "published": "2026-12-08T23:00:10Z"
+ },
+ {
+  "id": "GHSA-68x5-h4fj-7x4j",
+  "cve": "CVE-2026-97388",
+  "severity": "high",
+  "summary": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
+  "url": "https://github.com/advisories/GHSA-68x5-h4fj-7x4j",
+  "published": "2026-12-08T21:19:35Z"
+ },
+ {
+  "id": "GHSA-2cjj-h43h-m6xj",
+  "cve": "CVE-2026-102355",
+  "severity": "high",
+  "summary": "dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
+  "url": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj",
+  "published": "2026-12-08T21:19:00Z"
+ },
+ {
+  "id": "GHSA-qchr-fph4-5x9f",
+  "cve": "CVE-2026-64673",
+  "severity": "medium",
+  "summary": "Terragrunt: Engine ZIP archive extraction has no size or file-count limits, enabling decompression bomb DoS",
+  "url": "https://github.com/advisories/GHSA-qchr-fph4-5x9f",
+  "published": "2026-12-08T21:17:40Z"
+ },
+ {
+  "id": "GHSA-h8wf-g76c-wjwg",
+  "cve": "CVE-2026-67534",
+  "severity": "high",
+  "summary": "frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
+  "url": "https://github.com/advisories/GHSA-h8wf-g76c-wjwg",
+  "published": "2026-12-08T21:16:40Z"
+ },
+ {
+  "id": "GHSA-34rq-ghfm-r98r",
+  "cve": "CVE-2026-104205",
+  "severity": "medium",
+  "summary": "HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
+  "url": "https://github.com/advisories/GHSA-34rq-ghfm-r98r",
+  "published": "2026-12-08T21:16:09Z"
+ },
+ {
+  "id": "GHSA-f5mx-f697-fcp9",
+  "cve": "CVE-2026-110781",
+  "severity": "high",
+  "summary": "ESPHome: XSS via malformed SSID in the captive portal",
+  "url": "https://github.com/advisories/GHSA-f5mx-f697-fcp9",
+  "published": "2026-12-08T20:34:22Z"
+ },
+ {
+  "id": "GHSA-x6qc-fv74-f8r2",
+  "cve": "CVE-2026-137007",
+  "severity": "medium",
+  "summary": "django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
+  "url": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2",
+  "published": "2026-12-08T20:24:29Z"
+ },
+ {
+  "id": "GHSA-2grc-qr7q-6m36",
+  "cve": "CVE-2026-82401",
+  "severity": "critical",
+  "summary": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+  "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36",
+  "published": "2026-12-08T19:30:28Z"
+ },
+ {
+  "id": "GHSA-mxrh-2rxr-6mqc",
+  "cve": "CVE-2026-84362",
+  "severity": "medium",
+  "summary": "Gogs repository API revision argument injection exposes internal details to logs",
+  "url": "https://github.com/advisories/GHSA-mxrh-2rxr-6mqc",
+  "published": "2026-12-08T19:26:05Z"
+ },
+ {
+  "id": "GHSA-hc48-gfrw-vp96",
+  "cve": "CVE-2026-86006",
+  "severity": "medium",
+  "summary": "Apollo ConfigService v1 /notifications endpoint outside ClientAuthenticationFilter allows unauthenticated change-detection oracl",
+  "url": "https://github.com/advisories/GHSA-hc48-gfrw-vp96",
+  "published": "2026-12-08T19:16:41Z"
+ },
+ {
+  "id": "GHSA-xgxf-49p8-rqqp",
+  "cve": "CVE-2026-102644",
+  "severity": "medium",
+  "summary": "Portainer: Authorization Bypass in Docker Dashboard Endpoint",
+  "url": "https://github.com/advisories/GHSA-xgxf-49p8-rqqp",
+  "published": "2026-12-08T19:03:05Z"
+ },
+ {
+  "id": "GHSA-mgh6-c957-m897",
+  "cve": "CVE-2026-104193",
+  "severity": "high",
+  "summary": "Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
+  "url": "https://github.com/advisories/GHSA-mgh6-c957-m897",
+  "published": "2026-12-08T19:00:52Z"
+ },
+ {
+  "id": "GHSA-6x95-wq6m-qwpf",
+  "cve": "CVE-2026-77576",
+  "severity": "high",
+  "summary": "pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
+  "url": "https://github.com/advisories/GHSA-6x95-wq6m-qwpf",
+  "published": "2026-12-08T18:34:59Z"
+ },
+ {
+  "id": "GHSA-8w7m-q6hg-mfqm",
+  "cve": "CVE-2026-115582",
+  "severity": "high",
+  "summary": "imgproxy source-address guard permits CGNAT addresses",
+  "url": "https://github.com/advisories/GHSA-8w7m-q6hg-mfqm",
+  "published": "2026-12-08T18:20:05Z"
+ },
+ {
+  "id": "GHSA-776f-wxg7-434f",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
+  "url": "https://github.com/advisories/GHSA-776f-wxg7-434f",
+  "published": "2026-12-08T18:11:00Z"
+ },
+ {
+  "id": "GHSA-636h-q6wh-5978",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Directus' insufficient permission checks can enable unauthenticated users to manually trigger Flows",
+  "url": "https://github.com/advisories/GHSA-636h-q6wh-5978",
+  "published": "2026-12-08T18:10:03Z"
+ },
+ {
+  "id": "GHSA-3xcw-6mj4-4c25",
+  "cve": null,
+  "severity": "high",
+  "summary": "d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
+  "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25",
+  "published": "2026-12-08T18:09:00Z"
+ },
+ {
+  "id": "GHSA-wc4h-jrwv-c2rx",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Directus' conceal fields are searchable if read permissions enabled",
+  "url": "https://github.com/advisories/GHSA-wc4h-jrwv-c2rx",
+  "published": "2026-12-08T18:06:11Z"
+ },
+ {
+  "id": "GHSA-xvm9-4w4p-2x45",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Directus' exact version number is exposed by the OpenAPI Spec",
+  "url": "https://github.com/advisories/GHSA-xvm9-4w4p-2x45",
+  "published": "2026-12-08T18:05:47Z"
+ },
+ {
+  "id": "GHSA-8f7q-f7xm-6c38",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Directus Has Improper Permission Handling on Deleted Fields",
+  "url": "https://github.com/advisories/GHSA-8f7q-f7xm-6c38",
+  "published": "2026-12-08T17:54:48Z"
+ },
+ {
+  "id": "GHSA-hcvx-6gpv-2x44",
+  "cve": "CVE-2026-115761",
+  "severity": "low",
+  "summary": "Terragrunt: Provider-cache server /downloads route bypasses bearer-token auth and injects registry credentials into attacker-directed requests (confused deputy / SSRF)",
+  "url": "https://github.com/advisories/GHSA-hcvx-6gpv-2x44",
+  "published": "2026-12-08T17:15:57Z"
+ },
+ {
+  "id": "GHSA-pmhq-qp9h-4gr9",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Directus incorrectly handles `_in` filter",
+  "url": "https://github.com/advisories/GHSA-pmhq-qp9h-4gr9",
+  "published": "2026-12-08T16:48:32Z"
+ },
+ {
+  "id": "GHSA-qmqf-6vxq-c7f4",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Unauthenticated open redirect via unvalidated SAML `RelayState` in the ACS endpoint",
+  "url": "https://github.com/advisories/GHSA-qmqf-6vxq-c7f4",
+  "published": "2026-12-08T16:41:59Z"
+ },
+ {
+  "id": "GHSA-7fcv-4hr6-54fw",
+  "cve": "CVE-2026-108391",
+  "severity": "high",
+  "summary": "Mobile Next: HTTP server mode is reachable from the network without authentication",
+  "url": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw",
+  "published": "2026-12-08T16:32:18Z"
+ },
+ {
+  "id": "GHSA-xhgj-x4mj-6c93",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9 SSRF via file import: default deny list does not cover private/IPv6 ranges; redirects are unbounded and not re-validated per hop",
+  "url": "https://github.com/advisories/GHSA-xhgj-x4mj-6c93",
+  "published": "2026-12-08T16:31:50Z"
+ }
+]

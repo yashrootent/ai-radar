@@ -1,0 +1,242 @@
+[
+ {
+  "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+  "url": "https://huggingface.co/papers/2612.11879",
+  "upvotes": 4,
+  "summary": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly when many checkpoints are considered. We study task vector reuse as a lower cost alternative, transferring the task vector from an anchor chec"
+ },
+ {
+  "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+  "url": "https://huggingface.co/papers/2612.11416",
+  "upvotes": 9,
+  "summary": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Deci"
+ },
+ {
+  "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+  "url": "https://huggingface.co/papers/2612.13358",
+  "upvotes": 1,
+  "summary": "Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model. In video editing, however, such full bidirectional attention poses two challenges: target video frames depend on future video frames, preventing streaming, and attention cost grow"
+ },
+ {
+  "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+  "url": "https://huggingface.co/papers/2612.13564",
+  "upvotes": 4,
+  "summary": "Earth observation archives hold decades of imagery, yet finding where and when a described change occurred remains an open problem. We formulate open-vocabulary change localization: given a change query in natural language, find where it happened in an archive of image sequences, when, and both. We contribute two datasets annotated from scratch: FCEarth, 1,529 satellite sequences from around the w"
+ },
+ {
+  "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+  "url": "https://huggingface.co/papers/2612.11873",
+  "upvotes": 0,
+  "summary": "Policy optimization is a central problem in reinforcement learning (RL) for which many approaches have been developed to address convergence, stability, and sample efficiency. Expectation-Maximization (EM) brings a probabilistic perspective on policy optimization, viewing it as maximum-likelihood estimation in a latent-variable model, spanning continuous control and robotics, offline RL, preferenc"
+ },
+ {
+  "title": "MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices",
+  "url": "https://huggingface.co/papers/2610.37599",
+  "upvotes": 0,
+  "summary": "Developing on-device image models requires considering practical user needs, task types and device resource constraints. However, existing benchmarks provide limited guidance on identifying capability gaps between on-device models and server-side models. We introduce MoI-Bench, a benchmark grounded in mobile user needs, comprising 64 subtasks and 1150 samples. It defines 16 operations, such as rem"
+ },
+ {
+  "title": "Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions",
+  "url": "https://huggingface.co/papers/2612.13496",
+  "upvotes": 1,
+  "summary": "Feed-forward 3D Gaussian Splatting (3DGS) reconstructs a scene from a few input images in a single pass, but its novel-view renders often lack fine details that the nearby input views clearly capture. Many render enhancers rely on generative priors that are prone to hallucinations, and those that use the input views locate details by image matching or near a single depth per pixel, which can be un"
+ },
+ {
+  "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+  "url": "https://huggingface.co/papers/2612.13444",
+  "upvotes": 1,
+  "summary": "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization. Each model is a single mixture-of-experts encoder with two output views: a mean-pooled single vector for classification, clustering and similarity, and 128-dimensional per-token vectors scored with MaxSim (late interaction) for search. Training has two"
+ },
+ {
+  "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+  "url": "https://huggingface.co/papers/2612.10395",
+  "upvotes": 2,
+  "summary": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow. Unlike evaluations that rely heavily on fixed baselines, our suite includes four from-scratch tasks and one with PPO starter code, preserving each framework's native workflow. The benchmark reports final-artifact scores, trajectories fr"
+ },
+ {
+  "title": "GroundTeX: From Tagged PDF Compilation to Faithful Training Data for Document Parsing",
+  "url": "https://huggingface.co/papers/2612.07483",
+  "upvotes": 0,
+  "summary": "Many document parsing models are trained on vast amounts of arXiv papers, yet they still tend to drop content, scramble the reading order, and garble formulas and tables when parsing scientific documents. We show that many of these errors are already present in the annotations that prior pipelines derive from the LaTeX sources, and that models fine-tuned on these annotations reproduce them. We the"
+ },
+ {
+  "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
+  "url": "https://huggingface.co/papers/2612.06757",
+  "upvotes": 8,
+  "summary": "On-policy post-training adapts learning to a model's current behavior, while adaptive curriculum learning adjusts task selection to its evolving competence. Yet adapting responses and selecting from existing tasks still leaves a critical gap: persistent failures reveal capability deficits but do not by themselves create the new practice needed to overcome them. To address this gap, we propose CASE"
+ },
+ {
+  "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+  "url": "https://huggingface.co/papers/2612.11322",
+  "upvotes": 13,
+  "summary": "On-policy distillation (OPD) offers a compute-efficient method for transferring capabilities from reinforcement learning (RL) teachers. However, it remains unclear whether a student can represent its teacher's output distributions. From a statistical manifold perspective, a teacher is unreachable when its output distributions lie off the student's manifold, which is the set of distributions the st"
+ },
+ {
+  "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+  "url": "https://huggingface.co/papers/2612.11698",
+  "upvotes": 16,
+  "summary": "Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tokens: pasting only these tokens into the input latent preserves the edit and leaves everything else intact. Inspired by this, we present Revelio, which edits only the tokens that should change. A map p"
+ },
+ {
+  "title": "Off-Policy Hindsight Distillation",
+  "url": "https://huggingface.co/papers/2612.08251",
+  "upvotes": 4,
+  "summary": "Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak learning signal on long, multi-turn agentic tasks. On-policy distillation (OPD) supplies a dense, per-token signal from a teacher's log-probabilities. However, it requires a teacher trained in a separate run and a second set of student r"
+ },
+ {
+  "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+  "url": "https://huggingface.co/papers/2612.09310",
+  "upvotes": 75,
+  "summary": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some run"
+ },
+ {
+  "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+  "url": "https://huggingface.co/papers/2612.06285",
+  "upvotes": 15,
+  "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workar"
+ },
+ {
+  "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
+  "url": "https://huggingface.co/papers/2612.12298",
+  "upvotes": 0,
+  "summary": "Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information through their speech encoding and motion decoding. A bidirectional encoder, such as HuBERT, run over the whole window, gives every frame access to later speech despite a causal mask, and a symmetric mot"
+ },
+ {
+  "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+  "url": "https://huggingface.co/papers/2612.13205",
+  "upvotes": 5,
+  "summary": "Video world models must preserve scene content throughout camera exploration and revisits. Existing methods retain selected historical frames or compress history with a separate encoder. Frame selection relies on predefined rules that may omit information needed for subsequent generation, while separate encoders require aligning their outputs with the generator's feature space. In contrast to thes"
+ },
+ {
+  "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+  "url": "https://huggingface.co/papers/2612.12225",
+  "upvotes": 18,
+  "summary": "Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging. We introduce DreamLite2, a compact Diffusion Transformer (DiT) that unifies text-to-image generation with instruction-guided single- and multi-image editing on mobile devices. DreamLite2 features a 0.39B-parameter hybrid DiT backbone that"
+ },
+ {
+  "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+  "url": "https://huggingface.co/papers/2612.11651",
+  "upvotes": 0,
+  "summary": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary. From pretrained TinyLlama to SFT, classifiers fitted to frozen representations improved from 0.8605 to 0.9298 macro F1 for news and from 0.7066 to 0.7988 for "
+ },
+ {
+  "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
+  "url": "https://huggingface.co/papers/2612.13303",
+  "upvotes": 1,
+  "summary": "Levent Alpoge's Lean proof of the Riemann Hypothesis, written with Claude, is a breakthrough that a computer has checked, yet no person can read it: about 71k lines of code and 30k declarations. We want mathematicians to grasp how it proves the Riemann Hypothesis, its key ideas and how they fit together, while still being able to follow any step correctly when they need to. Our starting point is t"
+ },
+ {
+  "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+  "url": "https://huggingface.co/papers/2612.11792",
+  "upvotes": 1,
+  "summary": "Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate. Existing evidence for this expectation is confounded: most methods fine-tune instruct models, build their traces by distilling from a stronger teacher or synthesizing from annotations, and evaluate on a few cat"
+ },
+ {
+  "title": "What Memory Do World Models Need?",
+  "url": "https://huggingface.co/papers/2612.13504",
+  "upvotes": 16,
+  "summary": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observ"
+ },
+ {
+  "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
+  "url": "https://huggingface.co/papers/2612.11172",
+  "upvotes": 7,
+  "summary": "LLMs are highly capable, yet they may still be imperfect with respect to a variety of success criteria, such as safety, contextual faithfulness, or reasoning. Given such a criterion, we seek to take a capable, trained LLM and tune it to increase its rate of successful responses. Raising this rate requires changing the responses that would fail. Changing a response that would succeed is, in contras"
+ },
+ {
+  "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+  "url": "https://huggingface.co/papers/2612.13428",
+  "upvotes": 5,
+  "summary": "Hybrid attention bounds the growing key-value cache in autoregressive video generation, yet adapting pretrained models without training from scratch hinges on two challenges: (i) aligning compact memory updates with chunk-wise generation, and (ii) selecting which layers to replace without compounding errors across depth. We propose Video Hybrid Attention (VHA), which pairs an overlapping local sof"
+ },
+ {
+  "title": "AmodalMate: Amodal 3D Completion for Assembly via Mating-Guided Interface Repair",
+  "url": "https://huggingface.co/papers/2612.10420",
+  "upvotes": 2,
+  "summary": "Amodal 3D completion aims to recover the complete 3D geometry of a partially occluded object from a single image. For parts in an assembly, visual plausibility alone is insufficient: when the hidden region contains the mating interface, even small geometric errors can prevent two parts from fitting together. We formulate amodal 3D completion for assembly, where the completed part must both match t"
+ },
+ {
+  "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+  "url": "https://huggingface.co/papers/2612.09934",
+  "upvotes": 9,
+  "summary": "We propose Ascend-H3, a full-stack acceleration framework for MiniMax-H3 on NPU, involving sparse kernel designs, generation pipelines, parallelism strategies, etc. First, Video Sparse Attention (VSA) accelerates attention on GPU through dynamic block selection, but its GPU-oriented tiling yields scattered KV accesses and fragmented tiles on Ascend NPUs, limiting Cube utilization. To address these"
+ },
+ {
+  "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+  "url": "https://huggingface.co/papers/2612.13005",
+  "upvotes": 40,
+  "summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from spars"
+ },
+ {
+  "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+  "url": "https://huggingface.co/papers/2612.13675",
+  "upvotes": 20,
+  "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of"
+ },
+ {
+  "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
+  "url": "https://huggingface.co/papers/2612.09674",
+  "upvotes": 15,
+  "summary": "Unified multimodal models aim to understand, generate, and edit visual content within a single network, so that the same visual knowledge can support perception, reasoning, and synthesis. In practice, however, understanding and generation place different demands on a shared backbone: understanding emphasizes high-level semantics, whereas generation requires fine-grained spatial detail. In our grad"
+ },
+ {
+  "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+  "url": "https://huggingface.co/papers/2612.13637",
+  "upvotes": 6,
+  "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operational compliance remain under-evaluated by current benchmarks. To bridge this gap, we introduce FORGE-Be"
+ },
+ {
+  "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+  "url": "https://huggingface.co/papers/2612.12434",
+  "upvotes": 16,
+  "summary": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared Transformer layers, enabling greater computational depth without additional parameters while allowi"
+ },
+ {
+  "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+  "url": "https://huggingface.co/papers/2612.09718",
+  "upvotes": 25,
+  "summary": "Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but are often noisy and suboptimal for dexterous robot learning. To address this issue, we develop an efficient data curation pipeline that transfo"
+ },
+ {
+  "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+  "url": "https://huggingface.co/papers/2612.07734",
+  "upvotes": 27,
+  "summary": "Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is redundant and the controller only needs to map visual and proprioceptive observations to actions. We present LiteVA, a 9.54M-parameter task-conditione"
+ },
+ {
+  "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+  "url": "https://huggingface.co/papers/2612.13700",
+  "upvotes": 23,
+  "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training tripl"
+ },
+ {
+  "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+  "url": "https://huggingface.co/papers/2612.05657",
+  "upvotes": 63,
+  "summary": "Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and examine where the harness adds cost and when it changes what a model can solve. We evaluate eight models "
+ },
+ {
+  "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+  "url": "https://huggingface.co/papers/2612.11567",
+  "upvotes": 67,
+  "summary": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursi"
+ },
+ {
+  "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+  "url": "https://huggingface.co/papers/2612.13684",
+  "upvotes": 12,
+  "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models "
+ },
+ {
+  "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+  "url": "https://huggingface.co/papers/2612.12838",
+  "upvotes": 50,
+  "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can comple"
+ },
+ {
+  "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost",
+  "url": "https://huggingface.co/papers/2612.08857",
+  "upvotes": 2,
+  "summary": "Majority voting, or self-consistency, samples N rollouts per question and returns the most frequent answer. The budget N is fixed in advance and paid in full on every question, including the many questions where the model returns the same answer again and again. We study first-to-repeat sampling (F2R): draw rollouts one at a time and stop the moment some answer appears twice, then return that answ"
+ }
+]

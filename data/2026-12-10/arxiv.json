@@ -1,0 +1,482 @@
+[
+ {
+  "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+  "url": "http://arxiv.org/abs/2612.15491v1",
+  "published": "2026-12-09T18:59:52Z",
+  "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propo"
+ },
+ {
+  "title": "On the science of autonomous research and discovery I",
+  "url": "http://arxiv.org/abs/2612.15488v1",
+  "published": "2026-12-09T18:59:03Z",
+  "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoreti"
+ },
+ {
+  "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+  "url": "http://arxiv.org/abs/2612.15487v1",
+  "published": "2026-12-09T18:58:34Z",
+  "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In"
+ },
+ {
+  "title": "Quasipolynomial-size Private Simultaneous Messages, Improved PIR and LDC",
+  "url": "http://arxiv.org/abs/2612.15483v1",
+  "published": "2026-12-09T18:57:30Z",
+  "summary": "We prove that every function $f:\\{0,1\\}^n\\to\\{0,1\\}$ admits a multiparty private simultaneous messages (PSM) protocol in which each party holds a single input bit, with communication and randomness $n^{O(\\log n)}$. Such protocols are also known as decomposable randomized encodings (DRE) or information-theoretic garbling schemes (Ishai and Kushilevitz, 2002; Applebaum, 2017). The previous general b"
+ },
+ {
+  "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+  "url": "http://arxiv.org/abs/2612.15475v1",
+  "published": "2026-12-09T18:54:52Z",
+  "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Te"
+ },
+ {
+  "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+  "url": "http://arxiv.org/abs/2612.15466v1",
+  "published": "2026-12-09T18:50:10Z",
+  "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the diffe"
+ },
+ {
+  "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+  "url": "http://arxiv.org/abs/2612.15448v1",
+  "published": "2026-12-09T18:42:44Z",
+  "summary": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remain largely limited to specific search mechanisms. A key challenge in learning generalizable search st"
+ },
+ {
+  "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+  "url": "http://arxiv.org/abs/2612.15445v1",
+  "published": "2026-12-09T18:40:59Z",
+  "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to "
+ },
+ {
+  "title": "Cybersecurity Resilience and Inclusive Growth in Women-Led SMEs: The Roles of AI Adoption and Digital Social Innovation",
+  "url": "http://arxiv.org/abs/2612.15436v1",
+  "published": "2026-12-09T18:34:00Z",
+  "summary": "This study examines how women-led small and medium-sized enterprises (SMEs) translate digital investments into inclusive firm performance, focusing on cybersecurity resilience and the moderating roles of institutional support and digital culture. Drawing on dynamic capabilities theory, the study proposes a moderated-mediation framework linking artificial intelligence (AI) adoption and digital soci"
+ },
+ {
+  "title": "Can Language Models Learn from Failures Alone at Test Time?",
+  "url": "http://arxiv.org/abs/2612.15433v1",
+  "published": "2026-12-09T18:33:24Z",
+  "summary": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward. This paper asks: how far can test-time training go when learning only "
+ },
+ {
+  "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+  "url": "http://arxiv.org/abs/2612.15423v1",
+  "published": "2026-12-09T18:23:06Z",
+  "summary": "We analyze the feature matrix of a two-layer network in the proportional regime after one gradient step with weight decay, under both NTK and mean-field scaling, for Gaussian inputs whose covariance has an anisotropic, possibly ill-conditioned bulk plus a rank-one spike. Replacing the activation by a fixed-degree generalized Hermite truncation, we use Wick products to decompose the trained feature"
+ },
+ {
+  "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+  "url": "http://arxiv.org/abs/2612.15419v1",
+  "published": "2026-12-09T18:22:03Z",
+  "summary": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar in every language; the instruction's friend cue may contribute. Judge-derived sensitivity does not de"
+ },
+ {
+  "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+  "url": "http://arxiv.org/abs/2612.15411v1",
+  "published": "2026-12-09T18:15:47Z",
+  "summary": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from historical correlations: a promotion timed around a holiday can look more effective than it really was. We pre"
+ },
+ {
+  "title": "Bluetooth Low Energy in the Crosshairs: An Open Advertising-Layer Dataset and Lessons Learned from Spam Attack Analysis",
+  "url": "http://arxiv.org/abs/2612.15408v1",
+  "published": "2026-12-09T18:14:44Z",
+  "summary": "Bluetooth Low Energy (BLE) advertising enables billions of phones, wearable, and Internet of Things (IoT) devices to send out announcements without pairing, yet nothing in these advertisements is authenticated. Low-cost tools such as the Flipper Zero have turned this feature into a practical attack surface. Forged advertisements can flood the advertising channels and trigger unsolicited pairing po"
+ },
+ {
+  "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+  "url": "http://arxiv.org/abs/2612.15402v1",
+  "published": "2026-12-09T18:11:18Z",
+  "summary": "Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and differences in middle-layer representations. Common alignment objectives, such as distance-based and cont"
+ },
+ {
+  "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+  "url": "http://arxiv.org/abs/2612.15396v1",
+  "published": "2026-12-09T18:06:55Z",
+  "summary": "Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start model in which the reasoning language is a per-request controllable parameter at inference time. We show th"
+ },
+ {
+  "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+  "url": "http://arxiv.org/abs/2612.15395v1",
+  "published": "2026-12-09T18:06:25Z",
+  "summary": "Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gemma, about 1B parameters) stop answering ten of the hundred invented facts it was trained on, using a li"
+ },
+ {
+  "title": "Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
+  "url": "http://arxiv.org/abs/2612.15391v1",
+  "published": "2026-12-09T18:00:19Z",
+  "summary": "Prototypical networks classify a query by its distance to class prototypes, the mean embeddings of a few support examples. Because the embedding is updated after every training episode, each prototype traces a trajectory through the embedding space, and we observe that these trajectories wander rather than settle: projected onto their principal components they form long, looping and jagged paths, "
+ },
+ {
+  "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+  "url": "http://arxiv.org/abs/2612.15388v1",
+  "published": "2026-12-09T17:57:29Z",
+  "summary": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI address these failures by pairing LLMs with explicit representations and symbolic reasoning, and ha"
+ },
+ {
+  "title": "How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition",
+  "url": "http://arxiv.org/abs/2612.15384v1",
+  "published": "2026-12-09T17:54:42Z",
+  "summary": "Partial spoof detection is harder than full-utterance detection because only a small part of the signal is manipulated. At the same time, the rest stays bonafide, so a detector needs to decide both whether an utterance is manipulated and where it happens. Existing systems do well on PartialSpoof, but newer datasets use more realistic attacks (LLM-guided word replacement, modern multilingual TTS, n"
+ },
+ {
+  "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+  "url": "http://arxiv.org/abs/2612.15379v1",
+  "published": "2026-12-09T17:52:40Z",
+  "summary": "The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability. Low-precision quantization, particularly 4-bit floating-point (FP4) formats, has emerged as an effective approach for reducing memory and computational costs while maintaining high model accuracy. However, the fault resilience of F"
+ },
+ {
+  "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+  "url": "http://arxiv.org/abs/2612.15369v1",
+  "published": "2026-12-09T17:46:54Z",
+  "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a"
+ },
+ {
+  "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+  "url": "http://arxiv.org/abs/2612.15368v1",
+  "published": "2026-12-09T17:46:31Z",
+  "summary": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files. We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index"
+ },
+ {
+  "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+  "url": "http://arxiv.org/abs/2612.15367v1",
+  "published": "2026-12-09T17:45:27Z",
+  "summary": "Long-horizon agents must decide what to retain before they know which parts of an evolving trajectory will matter. Existing long-context and memory evaluations often reveal the query during evidence selection or score only the final outcome, making it difficult to distinguish state unavailability, failed readout, and incorrect state-to-action execution. We introduce CATCH (Counterfactual Assessmen"
+ },
+ {
+  "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+  "url": "http://arxiv.org/abs/2612.15364v1",
+  "published": "2026-12-09T17:44:29Z",
+  "summary": "Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Existing security studies often evaluate isolated attack techniques, rely on rigid binary metrics, or assume unrealistic privileges such as access to model weights or pipeline code. To address these limita"
+ },
+ {
+  "title": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
+  "url": "http://arxiv.org/abs/2612.15362v1",
+  "published": "2026-12-09T17:44:03Z",
+  "summary": "Diffusion models have emerged as an alternative for generating quantum-state ensembles and synthetic images. They rely on progressively corrupting the data and training a neural-network denoiser to guide the reverse process. We propose a denoiser based on quantum reservoir computing, in which a fixed reservoir extracts features from the noisy input and the diffusion time step, and a trained classi"
+ },
+ {
+  "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+  "url": "http://arxiv.org/abs/2612.15352v1",
+  "published": "2026-12-09T17:36:59Z",
+  "summary": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workd"
+ },
+ {
+  "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+  "url": "http://arxiv.org/abs/2612.15347v1",
+  "published": "2026-12-09T17:32:16Z",
+  "summary": "Natural-language hints can guide language-model agent training, but their usefulness depends on the agent's current policy and can change as learning progresses. A central challenge is therefore to adapt hints to the evolving agent using feedback from task outcomes. We introduce EvoHint, a framework that jointly trains an agent and a dedicated generator of reflective hints: guidance conditioned on"
+ },
+ {
+  "title": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
+  "url": "http://arxiv.org/abs/2612.15338v1",
+  "published": "2026-12-09T17:24:47Z",
+  "summary": "Self-evolution has become an effective post-training scheme for vision-language models (VLMs) due to its requirement of minimal external supervision. Current self-evolving frameworks typically rely on Proposer-Solver self-play to escalate task difficulty, yet may not reliably identify the specific topical knowledge gaps where the solver struggles, leading to training bottlenecks. To this end, we p"
+ },
+ {
+  "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+  "url": "http://arxiv.org/abs/2612.15336v1",
+  "published": "2026-12-09T17:23:17Z",
+  "summary": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the first systematic study of this overlooked"
+ },
+ {
+  "title": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
+  "url": "http://arxiv.org/abs/2612.15333v1",
+  "published": "2026-12-09T17:19:37Z",
+  "summary": "LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lost count of their tests and reported noise (multiplicity amnesia), while some prompted to be rigorous over-corrected and reported almost nothing (multiplicity paralysis). We compare a statistician prompt, stratified statistics, and SignalGuard, a"
+ },
+ {
+  "title": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
+  "url": "http://arxiv.org/abs/2612.15332v1",
+  "published": "2026-12-09T17:19:04Z",
+  "summary": "Accurate minute-scale forecasting of AI data-center power demand is important for cooling-system operation and grid coordination. Using GPU-level telemetry from the MIT Supercloud dataset, we show that 88% of the squared five-minute changes in aggregate GPU power arise from fluctuations within running jobs, motivating a bottom-up forecasting approach. We propose a bottom-up predictor-corrector (BU"
+ },
+ {
+  "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+  "url": "http://arxiv.org/abs/2612.15329v1",
+  "published": "2026-12-09T17:17:39Z",
+  "summary": "Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose them? We estimate a game in which firms choose among twelve pricing algorithms, four deployments and e"
+ },
+ {
+  "title": "AI as an epistemic enhancer and its role in scientific understanding",
+  "url": "http://arxiv.org/abs/2612.15328v1",
+  "published": "2026-12-09T17:17:13Z",
+  "summary": "This short essay overviews the history of using AI in physical sciences pre-deep learning and compares AI tools to other epistemic enhancers. It then discusses the difference between scientific discovery and understanding and the participation of human scientists."
+ },
+ {
+  "title": "LeanASP: An Executable and Cross-Checked Formalisation of the Stable-Model Semantics in Lean 4",
+  "url": "http://arxiv.org/abs/2612.15324v1",
+  "published": "2026-12-09T17:14:21Z",
+  "summary": "We present LeanASP, a self-contained formalisation of the stable-model semantics of Answer Set Programming in Lean 4, using only standard library and containing no sorry. Every definition in the is executable, and every semantics in the chain -- reduct, completion, formulas, here-and-there, extensions -- is proved to agree with the Gelfond-Lifschitz in minimality form, Fages' tightness theorem, Li"
+ },
+ {
+  "title": "Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes",
+  "url": "http://arxiv.org/abs/2612.15320v1",
+  "published": "2026-12-09T17:13:17Z",
+  "summary": "Detecting malicious API requests is difficult because legitimate changes, such as newly deployed endpoints, can be as rare as previously unseen attacks. A detector based on rarity alone therefore produces excessive false positives or misses novel threats. We present an unsupervised detection framework for general API request logs that combines Factorized Naive Bayes with lexical n-gram analysis an"
+ },
+ {
+  "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+  "url": "http://arxiv.org/abs/2612.15307v1",
+  "published": "2026-12-09T17:04:13Z",
+  "summary": "Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state. We introduce WorldScape 3.0, a reality-grounded agentic world modeling framework built upon an executable, versioned, and extensible white-box scene representation, off"
+ },
+ {
+  "title": "Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?",
+  "url": "http://arxiv.org/abs/2612.15303v1",
+  "published": "2026-12-09T16:59:34Z",
+  "summary": "Recent research revealed signs of a global workspace within Claude. Global workspace theory says this is where information enters consciousness. In humans, it judges consciousness from brain activity, and experiments test these judgments using reports. Imagine part of the brain changes, but the reports do not. Once the judgment flips, it treats two people indistinguishable under any test different"
+ },
+ {
+  "title": "Shared roots, national divides: Mapping the commercial data supply network for large language models",
+  "url": "http://arxiv.org/abs/2612.15301v1",
+  "published": "2026-12-09T16:58:57Z",
+  "summary": "The structure of data supply chains for large language model (LLM) developers has not been analysed, limiting our understanding of critical dependencies in LLM supply chains. We reconstructed the commercial supply network from multiple public sources to assess risks from shared dependence and trace cross-border sourcing patterns. In our framework, research agents actively traced supply ties from b"
+ },
+ {
+  "title": "Predictive Initialization of Finite-State Controllers for POMDPs",
+  "url": "http://arxiv.org/abs/2612.15300v1",
+  "published": "2026-12-09T16:58:38Z",
+  "summary": "In partially observable Markov decision processes (POMDPs), optimal planning requires information from past observations and actions. To avoid the prohibitive cost of planning over all possible histories, finite-state controllers compress the history into a small number of memory states, with the memory-update and action policies optimized jointly. However, optimizing these policies through policy"
+ },
+ {
+  "title": "Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening",
+  "url": "http://arxiv.org/abs/2612.15285v1",
+  "published": "2026-12-09T16:48:58Z",
+  "summary": "Learning and communication disorders affect approximately 5% and 8-9% of children worldwide, respectively, yet many remain unidentified due to limited access to developmental and allied health specialists. In the Philippines, 61% of students with disabilities in the public education system lack formal diagnoses, two out of three teachers report insufficient training to screen students, and practic"
+ },
+ {
+  "title": "AI agents write the fastest GPU molecular dynamics engine",
+  "url": "http://arxiv.org/abs/2612.15283v1",
+  "published": "2026-12-09T16:48:21Z",
+  "summary": "AI coding agents can write a molecular dynamics (MD) engine that is faster than the fastest GPU code that we know of when their only constraint is to respect the physics: starting from the source of the 2009 ACEMD code, groups of up to 20 agents working in parallel wrote a GPU engine, acemd-engine, in about 49 hours of elapsed time, free to change any algorithm. A verifier that they could not modi"
+ },
+ {
+  "title": "How blind is blind review? Evaluating techniques for deanonymizing reviews",
+  "url": "http://arxiv.org/abs/2612.15282v1",
+  "published": "2026-12-09T16:47:37Z",
+  "summary": "In this work, we perform authorship attribution on a dataset of paper reviews to reveal reviewer identities. We use a combination of analyzing citations in the review, review embeddings, and LLM queries in order to identify the true reviewer from a list of over 9,000 candidate reviewers in the NLP space. We are able to correctly identify the reviewer for up to 19.76% of reviews. Most steps of our "
+ },
+ {
+  "title": "What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation",
+  "url": "http://arxiv.org/abs/2612.15280v1",
+  "published": "2026-12-09T16:44:42Z",
+  "summary": "Token-based Sign Language Generation (SLG) translates text into discrete codes of 3D sign motion with a language model, so the tokens bound what it can sign. Detailed tokens keep the handshapes and facial expressions that carry meaning but are hard to predict from text, whereas coarse tokens are easy to predict but lose this detail. We argue that a good sign token is not the one that reconstructs "
+ },
+ {
+  "title": "Authorizing Agent Tool Calls on Clean Model State",
+  "url": "http://arxiv.org/abs/2612.15274v1",
+  "published": "2026-12-09T16:39:27Z",
+  "summary": "Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user's authority. Instructions hidden in that content, known as indirect prompt injection, can turn these tool calls against the user. Defenses built into agent frameworks add the framework to the trusted computing base, and th"
+ },
+ {
+  "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+  "url": "http://arxiv.org/abs/2612.15271v1",
+  "published": "2026-12-09T16:37:57Z",
+  "summary": "An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle its tools. This work is done with other people, and that is the hard part: asking the colleague who knows, waiting for th"
+ },
+ {
+  "title": "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
+  "url": "http://arxiv.org/abs/2612.15265v1",
+  "published": "2026-12-09T16:35:22Z",
+  "summary": "Planning red-team operations requires choosing actions from incomplete and changing observations. We present SPELL, an agentic software system for supporting authorized cyber assessments, and study its planning and operational-memory subsystem. A Colored Petri Net plan-space graph declares capability requirements and possible outcomes; a schema-driven property graph records target knowledge. Typed"
+ },
+ {
+  "title": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
+  "url": "http://arxiv.org/abs/2612.15254v1",
+  "published": "2026-12-09T16:31:07Z",
+  "summary": "Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations directly remains underexplored. We benchmark six general-purpose MLLMs across six "
+ },
+ {
+  "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+  "url": "http://arxiv.org/abs/2612.15249v1",
+  "published": "2026-12-09T16:27:07Z",
+  "summary": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose "
+ },
+ {
+  "title": "CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures",
+  "url": "http://arxiv.org/abs/2612.15236v1",
+  "published": "2026-12-09T16:20:10Z",
+  "summary": "Contact centers play a role in connecting organizations with their customers and the introduction of LLM-driven Virtual Agents offers substantial commercial potential. However, customer service is fundamentally a complex multi-objective task: Virtual Agents must not only resolve customer requests but also adhere to established Standard Operating Procedures (SOPs). Existing benchmarks primarily foc"
+ },
+ {
+  "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+  "url": "http://arxiv.org/abs/2612.15230v1",
+  "published": "2026-12-09T16:17:22Z",
+  "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering c"
+ },
+ {
+  "title": "DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models",
+  "url": "http://arxiv.org/abs/2612.15221v1",
+  "published": "2026-12-09T16:09:29Z",
+  "summary": "Fine-tuning large language models (LLMs) with backpropa?gation incurs prohibitive memory cost, limiting its deploy?ment on resource-constrained edge devices. Zeroth-order (ZO) optimization has emerged as a memory-efficient alter?native, as it avoids storing activations and estimates gradi?ents only through forward computation. However, existing ZO methods typically treat all perturbation direction"
+ },
+ {
+  "title": "Diffo: Differential Auditing of Formalizations of Code",
+  "url": "http://arxiv.org/abs/2612.15219v1",
+  "published": "2026-12-09T16:06:50Z",
+  "summary": "Developers and coding agents increasingly label existing software \"verified in Lean\" after writing a formal verification model in a proof assistant and proving theorems about the model. Yet \"verified in Lean\" does not mean the program is correct: Lean checks only the model, and without evidence that theorems transfer, valid proofs routinely coexist with bugs in both the model and the original prog"
+ },
+ {
+  "title": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
+  "url": "http://arxiv.org/abs/2612.15218v1",
+  "published": "2026-12-09T16:06:03Z",
+  "summary": "Irregular Multivariate Time Series (IMTS) forecasting is critical yet challenging due to irregular missing patterns induced by extensive missing values. Such irregularity breaks the temporal uniformity of the manifold trajectory and distorts its underlying geometry, a phenomenon we formally define as Series-Level Manifold Distortion. Existing approaches predominantly rely on Temporal Representatio"
+ },
+ {
+  "title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+  "url": "http://arxiv.org/abs/2612.15217v1",
+  "published": "2026-12-09T16:05:04Z",
+  "summary": "Before LLM-based agents can safely operate and configure operational technology (OT) devices, we need to measure their baseline knowledge about those devices from their training data alone. Existing benchmarks use closely related methodology or apply to a similar domain, but none of those reviewed combine closed-book recall of actionable OT device facts (settings, commands, point maps) with an ora"
+ },
+ {
+  "title": "Bernhard Riemann, the Imprecise Probabilist",
+  "url": "http://arxiv.org/abs/2612.15215v1",
+  "published": "2026-12-09T16:03:37Z",
+  "summary": "In the spirit of Broughan's work, we establish a new equivalent formulation of the Riemann Hypothesis within the theory of imprecise probabilities. We construct a statistical experiment in which the aim is to estimate the probability of success under a different input distribution from the one used to collect the observations, given a convex set of plausible population distributions, called a cred"
+ },
+ {
+  "title": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+  "url": "http://arxiv.org/abs/2612.15210v1",
+  "published": "2026-12-09T16:01:04Z",
+  "summary": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature level, as the features of a frozen 3D foundation model. Howev"
+ },
+ {
+  "title": "Genius-Holo: Unified Robot Learning with Semantic World Prediction",
+  "url": "http://arxiv.org/abs/2612.15208v1",
+  "published": "2026-12-09T15:59:55Z",
+  "summary": "World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance. Moreover, existing WAMs encode task semantics and given actions through separate conditioning pathways. Their understanding module remains isolated from prediction and control obj"
+ },
+ {
+  "title": "SAGE-Net: Surrounding context Aware Gender and Age Estimation Network for Mobile Devices",
+  "url": "http://arxiv.org/abs/2612.15203v1",
+  "published": "2026-12-09T15:56:28Z",
+  "summary": "Estimating age and gender from face images in real-world conditions is inherently difficult, as performance is often affected by variations in lighting, facial orientation, and background clutter. While transformers excel at these tasks, their computational cost and size hinder edge deployment. We propose SAGE-Net, a lightweight network for joint age and gender estimation. The framework employs a "
+ },
+ {
+  "title": "LORE: Learning to Omit Redundant Experts",
+  "url": "http://arxiv.org/abs/2612.15200v1",
+  "published": "2026-12-09T15:56:10Z",
+  "summary": "Expert pruning reduces the memory footprint of Mixture-of-Experts (MoE) models, but directly removing experts can degrade performance when the remaining experts are unprepared to take over. Rather than merely identifying dispensable experts, we aim to make experts dispensable through adaptation before pruning. To this end, we introduce LORE (Learning to Omit Redundant Experts), a framework that tr"
+ },
+ {
+  "title": "LLM-Powered Intrusion Detection Systems for Unmanned Aerial Vehicles",
+  "url": "http://arxiv.org/abs/2612.15196v1",
+  "published": "2026-12-09T15:54:29Z",
+  "summary": "In recent years, many machine learning and deep learning based intrusion detection systems (IDS) for Unmanned Aerial Vehicle (UAV) networks have been proposed. However, most of these models require large labeled datasets to achieve high performance and struggle to adapt to unseen threats. To address these challenges, our research introduces a novel approach by an instruction-tuned large language m"
+ },
+ {
+  "title": "Pac{ì}MT: Advancing Machine Translation for Underserved Eastern Lombard",
+  "url": "http://arxiv.org/abs/2612.15190v1",
+  "published": "2026-12-09T15:50:56Z",
+  "summary": "Eastern Lombard has almost no parallel data and no translation system of its own, and current LLMs do not write it reliably. We build Pac{ì}MT, the first Italian-to-Eastern Lombard machine translation models, from few, readily available data from dictionaries, sayings, a Gospel translation, and 27k untranslated sentences. We compare eight LLMs with seven prompting strategies, and four model types "
+ },
+ {
+  "title": "CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants",
+  "url": "http://arxiv.org/abs/2612.15189v1",
+  "published": "2026-12-09T15:50:26Z",
+  "summary": "Language-model routing must match model capabilities to task demands that may be unclear from the latest user message in multi-turn conversations. We introduce CoSTA (Conversation State-aware Tier Assignment), which uses a fine-tuned open-weight router to select one of four ordered model tiers before the assistant generates its response. Inputs include the current user message, summaries of earlie"
+ },
+ {
+  "title": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
+  "url": "http://arxiv.org/abs/2612.15178v1",
+  "published": "2026-12-09T15:45:40Z",
+  "summary": "Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation. On Graph- ics Processing Units (GPUs), however, every neuron in an SNN is updated at every step. Most SNNs use point neurons, which sum all inputs into one membrane potential. Dendritic neurons split their inputs among branches with their own time constants. They improve accurac"
+ },
+ {
+  "title": "vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms",
+  "url": "http://arxiv.org/abs/2612.15175v1",
+  "published": "2026-12-09T15:42:50Z",
+  "summary": "Contrastive Language-Image Pre-training (CLIP) compares L2-normalized features, discarding their pre-normalized norms from cross-modal matching. These discarded norms, however, may still be informative; we observe that retrieval failures anchored by low-norm images tend to drift toward weakly related captions, whereas those anchored by high-norm images still describe similar scenes. As a modeling "
+ },
+ {
+  "title": "FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning",
+  "url": "http://arxiv.org/abs/2612.15171v1",
+  "published": "2026-12-09T15:39:30Z",
+  "summary": "Due to high annotation costs, contrastive learning is widely used to learn representations from unlabelled multi-sensor time series data. However, temporal, intra-sensor, and inter-sensor contrastive methods often overlook the false-negative problem where the assigned \"negatives\" actually share similar semantic patterns with \"anchors\". Existing methods either rely on evolving representation simila"
+ },
+ {
+  "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
+  "url": "http://arxiv.org/abs/2612.15170v1",
+  "published": "2026-12-09T15:38:54Z",
+  "summary": "Adding visual supervision reshapes the gradients of a gated language model, and we ask where. Shrinking one visual input toward zero raises its answer-loss gradient by up to twenty-three orders of magnitude, yet thirteen released multimodal checkpoints respond very differently. Some recover residual scale in the first block, while others stay near the normalization floor until a later context-mixi"
+ },
+ {
+  "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+  "url": "http://arxiv.org/abs/2612.15167v1",
+  "published": "2026-12-09T15:35:58Z",
+  "summary": "Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. These tests support regression and comparison, but provide weak evidence about deployed, tool-using medical agents that process protected health information (PHI), ingest attacker-influenced content, and apply role- and context-dependent access policies"
+ },
+ {
+  "title": "Spatially and Temporally Varying Biomechanical Priors for Longitudinal Registration of the Developing Brain",
+  "url": "http://arxiv.org/abs/2612.15162v1",
+  "published": "2026-12-09T15:33:34Z",
+  "summary": "Alterations in cortical shape are a hallmark of many neurodevelopmental disorders, yet they remain difficult to detect because every brain folds differently. This means that ''normative'' development should be defined relative to each individual's starting geometry, and that longitudinal change provides more sensitive biomarkers than cross-sectional comparison to a population average. Measuring th"
+ },
+ {
+  "title": "Fairness in Cooperative Coevolution: Ownership, Order, and Share",
+  "url": "http://arxiv.org/abs/2612.15159v1",
+  "published": "2026-12-09T15:33:03Z",
+  "summary": "Many complex optimization problems decompose into coupled subproblems, and cooperative coevolution (CC) exploits this structure through decomposition and resource allocation. Contribution-based CC favors subproblems with high recent gains, although recent gain may underestimate delayed value that can disappear before it becomes observable. We use fairness in CC as an opportunity-protection princip"
+ },
+ {
+  "title": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
+  "url": "http://arxiv.org/abs/2612.15137v1",
+  "published": "2026-12-09T15:21:39Z",
+  "summary": "We introduce Atlas-Patent, a high-fidelity agentic search system that we developed and deployed to support complex, constraint-driven searches in patent practice. Here, fidelity goes beyond conventional retrieval precision: it refers to faithful adherence to user-specified constraints, judgments grounded in the original source text, and verifiable supporting evidence. In this report, we trace the "
+ },
+ {
+  "title": "Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques",
+  "url": "http://arxiv.org/abs/2612.15133v1",
+  "published": "2026-12-09T15:19:43Z",
+  "summary": "Large language models (LLMs) encode knowledge in shared parameters and may access external resources at inference time, complicating the identification and delineation of protected objects. Knowledge access control (KAC) governs access to this knowledge and the use of model capabilities according to subject permissions and runtime context. We develop an end-to-end analytical framework spanning aut"
+ },
+ {
+  "title": "MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens",
+  "url": "http://arxiv.org/abs/2612.15131v1",
+  "published": "2026-12-09T15:16:40Z",
+  "summary": "Vision-Language Models (VLMs) have demonstrated remarkable semantic understanding. Yet, their reliance on discrete linguistic tokens fundamentally bottlenecks performance on vision-centric tasks that demand fine-grained perceptual understanding, such as spatial localization, depth estimation, and detailed visual recognition. Recent advances in latent reasoning attempt to mitigate this by operating"
+ },
+ {
+  "title": "Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning",
+  "url": "http://arxiv.org/abs/2612.15129v1",
+  "published": "2026-12-09T15:14:13Z",
+  "summary": "Parallel paper generation (PPG) aims to automatically produce multiple exam papers that are distinct in content yet equivalent in assessment quality, a task increasingly important in smart education. Existing methods largely rely on metaheuristic optimization or deep knowledge tracing, but they treat students, questions, and knowledge as isolated components and overlook rich inter- and intra-layer"
+ },
+ {
+  "title": "A Survey on Representing Linguistic Style: Challenges and Opportunities",
+  "url": "http://arxiv.org/abs/2612.15124v1",
+  "published": "2026-12-09T15:10:33Z",
+  "summary": "Although representation learning has transformed semantic modeling in NLP, representations of linguistic style remain underexplored--partly due to conflicting definitions of style within and beyond NLP or unclear immediate advantages of separate style representations. In this survey, we provide an overview of style conceptualizations in NLP and (socio-)linguistics and suggest a definition of style"
+ },
+ {
+  "title": "How Native Are Native Vision-Language Models?",
+  "url": "http://arxiv.org/abs/2612.15118v1",
+  "published": "2026-12-09T15:08:42Z",
+  "summary": "Native vision-language models (VLMs) feed image patches directly into a language model instead of using a separate vision encoder, but they still trail encoder-based VLMs. Efforts to close this gap mostly aim to make the language model a better encoder. We ask whether the gap remains when the two are built from the same weights and data. In public native VLMs, text reads the image mainly in the mi"
+ },
+ {
+  "title": "Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents",
+  "url": "http://arxiv.org/abs/2612.15113v1",
+  "published": "2026-12-09T15:07:01Z",
+  "summary": "Multi-user large language model (LLM) agents exhibit a Refusal-Leak Paradox: they may explicitly refuse unauthorized requests while still leaking protected information, particularly in long-horizon multi-turn interactions. We find that agents can correctly recognize authorization policies, while leakage persists even when the correct decisions are explicitly provided during generation. We further "
+ },
+ {
+  "title": "What You Type Is What Leaks: Privacy in Federated Training of GUI Agents",
+  "url": "http://arxiv.org/abs/2612.15112v1",
+  "published": "2026-12-09T15:06:49Z",
+  "summary": "Federated learning is proposed for training GUI agents because users' screens and keystrokes stay on their devices; we ask what the shared model and the server can still read. Across a three-platform federated split with 9 to 99 clients, two vision-language backbones and the logs of 83 real users, we find that GUI agents memorise what users type, not what they see. A typed secret ranks first among"
+ },
+ {
+  "title": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+  "url": "http://arxiv.org/abs/2612.15110v1",
+  "published": "2026-12-09T15:06:00Z",
+  "summary": "Jev represents an emerging class of System-1 decision models that produce probability distributions over a fixed set of options in a single forward pass, with test-time scaling a promising avenue for improving decision quality. However, existing test-time scaling methods typically rely on layer looping, explicit reasoning token generation, or repeated calls, thereby compromising the single-pass an"
+ },
+ {
+  "title": "W3-PPG: A synchronized multimodal dataset of PPG and inertial signals from multiple wearable devices",
+  "url": "http://arxiv.org/abs/2612.15102v1",
+  "published": "2026-12-09T14:58:16Z",
+  "summary": "We present W3-PPG, a multimodal wearable-sensor dataset collected from 48 healthy subjects to support the development and evaluation of methods for physiological signal processing, activity recognition, and wearable sensing. The dataset comprises synchronized recordings from three wearable (prototype, consumer, research-grade) devices equipped with photoplethysmography (PPG) and inertial sensors, "
+ }
+]

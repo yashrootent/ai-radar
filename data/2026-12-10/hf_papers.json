@@ -1,0 +1,242 @@
+[
+ {
+  "title": "Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers",
+  "url": "https://huggingface.co/papers/2611.41556",
+  "upvotes": 0,
+  "summary": "Open LLMs are heavily remixed, so their lineages are difficult to trace. Existing weight-based model lineage measurements are restricted to models of the same size or tokenizers or do not properly handle model symmetries. Output-based lineage measurements cannot distinguish weight descent from distillation. We introduce Spanner (D), a weights-only pseudometric that projects attention and MLP invar"
+ },
+ {
+  "title": "Action Decision Models for Computer Use",
+  "url": "https://huggingface.co/papers/2612.11711",
+  "upvotes": 3,
+  "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone"
+ },
+ {
+  "title": "Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?",
+  "url": "https://huggingface.co/papers/2612.11940",
+  "upvotes": 1,
+  "summary": "Temporal video benchmarks are meant to reward models that watch the video. We show that, to a large degree, they reward two statistics of the annotations instead: how long the annotated moments last, and how evenly event boundaries are spaced. A predictor that never reads a frame (returning the whole video, a fixed window, or a regular grid of boundaries) earns 79% of the best published score on t"
+ },
+ {
+  "title": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
+  "url": "https://huggingface.co/papers/2612.14961",
+  "upvotes": 0,
+  "summary": "Industrial anomaly generation aims to alleviate the scarcity of defective training samples in visual inspection. However, existing methods often rely on defect-specific learning, textual conditioning, or predefined target masks, limiting their ability to accommodate new types of defects and support rich spatial variations. In this paper, we introduce AnomCraft, a unified data pipeline and benchmar"
+ },
+ {
+  "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+  "url": "https://huggingface.co/papers/2612.13385",
+  "upvotes": 2,
+  "summary": "Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billions of parameters. We scale looping to a 700B-parameter mixture-of-experts (MoE) language model built on the HySparse2 architecture: we add a second pass over a 22-layer block of its self-decoder, fine-"
+ },
+ {
+  "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+  "url": "https://huggingface.co/papers/2612.14607",
+  "upvotes": 10,
+  "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compu"
+ },
+ {
+  "title": "Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators",
+  "url": "https://huggingface.co/papers/2611.37825",
+  "upvotes": 4,
+  "summary": "Aesthetic portrait reshooting aims to improve portrait aesthetics through adjustments available during a photoshoot, including camera control, pose, expression, and lighting. Existing image editors can produce appealing outputs without realizing the requested photographic changes, and their single-image outputs make the extent of each adjustment hard to control. We propose SimShoot, a framework th"
+ },
+ {
+  "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+  "url": "https://huggingface.co/papers/2611.37830",
+  "upvotes": 0,
+  "summary": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". Following these commands requires tracking the object's motion and determining how much remains to reach the target, quantities that current VLAs typically leave implicit. We present Metric-VLA, w"
+ },
+ {
+  "title": "ReDefiNER: Rule-Defined Named Entity Recognition",
+  "url": "https://huggingface.co/papers/2612.14592",
+  "upvotes": 1,
+  "summary": "In real-world entity extraction, the entity types, the span boundaries and the way overlapping types are resolved differ from one application to another, and they keep changing as the requirements change. In this work, we present ReDefiNER, a 0.8B-parameter non-generative model which extracts and labels exact character spans as per a plain-English rulebook consisting of entity types with one-line "
+ },
+ {
+  "title": "Scene-Graph Steering for Video Diffusion Models",
+  "url": "https://huggingface.co/papers/2611.37241",
+  "upvotes": 2,
+  "summary": "Text-to-video diffusion models can generate remarkable videos, but still struggle when prompts involve multiple relations between objects, often missing or misplacing some of them. Existing approaches tackle this problem using box-based guidance to enforce the desired relations. However, this requires defining the scene layout in advance, manually or using an LLM, for every prompt. This makes the "
+ },
+ {
+  "title": "Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
+  "url": "https://huggingface.co/papers/2612.09279",
+  "upvotes": 0,
+  "summary": "Model merging combines several finetuned experts into a single set of weights, but most merging methods assume a Euclidean weight space. In Orthogonal Finetuning (OFT), adapters lie on the Riemannian manifold SO(n), calling for the need of geometrically principled merging methods that give a full geometric treatment to tasks. In this work, we generalize a framework that allows for deriving well-kn"
+ },
+ {
+  "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+  "url": "https://huggingface.co/papers/2612.15336",
+  "upvotes": 3,
+  "summary": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across heterogeneous modules, leaving the optimization potential of calibration data largely unexplored. In this work, we present the first systematic study of this overlooked"
+ },
+ {
+  "title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+  "url": "https://huggingface.co/papers/2612.14481",
+  "upvotes": 1,
+  "summary": "Few-step text-to-image generation can be achieved by distilling a pretrained diffusion model with Distribution Matching Distillation (DMD), or by training a generator directly on data with drifting models. These methods impose distinct training requirements: DMD incurs substantial overhead from training an auxiliary diffusion model, whereas drifting models require large sets of generated samples f"
+ },
+ {
+  "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+  "url": "https://huggingface.co/papers/2612.15426",
+  "upvotes": 0,
+  "summary": "3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from multiple sources, including sparse views, occlusions, and optimization effects. Existing uncertainty methods provide a variety of scores, but are often designed around particular sources of error or downst"
+ },
+ {
+  "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+  "url": "https://huggingface.co/papers/2612.13810",
+  "upvotes": 1,
+  "summary": "Autonomous robots operating continuously in open environments must organize behavior around extrinsic and intrinsic goals, deciding when to act, wait, or re-plan. This requires an uninterrupted perception-action loop balancing cognitive capability, responsiveness, and compute cost, avoiding per-step deliberation and fixed schedules that waste idle calls or miss critical events. We present Hy-Embod"
+ },
+ {
+  "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+  "url": "https://huggingface.co/papers/2612.11425",
+  "upvotes": 5,
+  "summary": "Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-to-video agents use executable programs to create dynamic visuals, they produce non-interactive videos rather than decks that speakers and audiences can control live. We introduce Code2LiveDeck for live HTML presentation generation, transfo"
+ },
+ {
+  "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+  "url": "https://huggingface.co/papers/2612.13801",
+  "upvotes": 5,
+  "summary": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that saves compute by exhausting its user merely shifts the bill into a human attention tax, we formulate whole-system efficiency -- acce"
+ },
+ {
+  "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+  "url": "https://huggingface.co/papers/2612.09588",
+  "upvotes": 2,
+  "summary": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM and costly host DRAM. Offloading cold KV to a disaggregated SSD pool offers scalable, low-cost capaci"
+ },
+ {
+  "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+  "url": "https://huggingface.co/papers/2612.05870",
+  "upvotes": 21,
+  "summary": "Unlearning benchmarks check whether a model stops producing target facts, which cannot separate removed from hidden knowledge. We show that the cost of relearning can tell them apart. The Erasure Index (EI) divides the steps to relearn forgotten facts by the steps the model needed before unlearning to learn invented facts. We audit three model families (4B to 8B), six methods and three factual que"
+ },
+ {
+  "title": "A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
+  "url": "https://huggingface.co/papers/2612.14375",
+  "upvotes": 2,
+  "summary": "Text-to-image (T2I) models tuned for mainstream beauty often block users from making raw or ``ugly'' (anti-aesthetic) images, a form of aesthetic censorship. Existing fixes need negative prompts or model edits, which many APIs and distilled models do not support. We build ACC-Bench (17 anti-aesthetic dimensions) and A^2-R1, a prompt rewriter trained with reinforcement learning (DAPO) to turn user "
+ },
+ {
+  "title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
+  "url": "https://huggingface.co/papers/2609.27461",
+  "upvotes": 1,
+  "summary": "Most existing visual CAPTCHAs remain spatially solvable: the required information is exposed by static appearance, local structure, and interface state. This assumption is weakened by advances in multimodal large language models (MLLMs) and Graphical User Interface (GUI) agents, which exhibit strong visual perception, reasoning, and browser interaction capabilities. We propose Motion Vision CAPTCH"
+ },
+ {
+  "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+  "url": "https://huggingface.co/papers/2612.14415",
+  "upvotes": 0,
+  "summary": "KV-cache eviction and prompt compression decide what a long-context model keeps by scoring tokens, chunks, or heads one at a time. Multi-hop questions break that assumption: the answer needs every link of an evidence chain. On MuSiQue, SnapKV keeps 90.5% of gold-evidence tokens across its caches yet answers at 14.3 F1: no cache holds a complete chain. ProofKV reads a document once into a reusable "
+ },
+ {
+  "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+  "url": "https://huggingface.co/papers/2612.14376",
+  "upvotes": 0,
+  "summary": "KV-cache compression keeps the prompt tokens a scorer finds most recent or most salient and evicts the rest. But a prompt is not a flat list of tokens: system and developer instructions must override conflicting text from users, tools, and retrieved documents. We show that compression can silently break this order. In a compression-induced authority reversal, a model that follows the governing ins"
+ },
+ {
+  "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+  "url": "https://huggingface.co/papers/2612.10052",
+  "upvotes": 8,
+  "summary": "Memory in Transformers is passively retained: key-value pairs grow linearly with context, dominating peak memory and latency in training and inference. Human and chip memory, by contrast, survives only when actively refreshed. Existing methods either re-assess the whole memory at every step, which does not scale, or evict tokens regardless of future information. We propose Refreshable Memory (RefM"
+ },
+ {
+  "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+  "url": "https://huggingface.co/papers/2612.15467",
+  "upvotes": 2,
+  "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range"
+ },
+ {
+  "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+  "url": "https://huggingface.co/papers/2612.07627",
+  "upvotes": 8,
+  "summary": "A key question in visual world modeling is how to represent objects to predict their motion and interactions. Many object-centric world models encode geometry implicitly in learned slots or estimate explicit geometric attributes with learned encoders. We introduce MaskWM, an object-centric world model that constructs one state for each tracked object from the masks of a frozen segmentation model. "
+ },
+ {
+  "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
+  "url": "https://huggingface.co/papers/2612.12549",
+  "upvotes": 0,
+  "summary": "Despite the impressive performance of diffusion models in image and video generation, their slow inference limits practical deployment. Recent works accelerate inference by distilling multi-step diffusion into one- or few-step generators. To better understand the distillation mechanism, we analyze U-Net/DiT weight changes between one-step image generators and their multi-step teacher counterparts."
+ },
+ {
+  "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+  "url": "https://huggingface.co/papers/2612.08720",
+  "upvotes": 0,
+  "summary": "Natural Language Autoencoders (NLAs) translate internal activations into fluent English, yet prior audits show that fluency does not guarantee faithfulness. We evaluate an inherited write-back channel as a causal check by encoding contrasting English descriptions through the NLA reconstructor, injecting their difference, and testing refusal against matched controls. On Qwen2.5-7B-Instruct, two hum"
+ },
+ {
+  "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+  "url": "https://huggingface.co/papers/2612.03679",
+  "upvotes": 1,
+  "summary": "Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the compression process. However, existing approaches struggle to harmonize these aspects, relying either on heuristic supervision or on l"
+ },
+ {
+  "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+  "url": "https://huggingface.co/papers/2612.15485",
+  "upvotes": 21,
+  "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors with"
+ },
+ {
+  "title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
+  "url": "https://huggingface.co/papers/2611.41415",
+  "upvotes": 4,
+  "summary": "Perceiving 3D motion in live video calls for point tracking that responds to each frame as it arrives, without waiting for future observations. Many existing methods rely on offline full-video processing or multi-frame sliding windows, incurring lookahead latency or memory costs that grow with video length. We present StreamTAP3D, a streaming framework that tracks 3D query points from monocular RG"
+ },
+ {
+  "title": "How Predictable Is Expert Routing in MoE Models?",
+  "url": "https://huggingface.co/papers/2612.13265",
+  "upvotes": 1,
+  "summary": "Mixture-of-Experts (MoE) models have pushed the frontier of open language models by scaling parameters without scaling per-token compute. Many parts of an MoE system need to know which experts a token will use before the router selects them, from loading experts held in slower memory to balancing expert load and speculating on future tokens. This raises a basic question: how much of a model's futu"
+ },
+ {
+  "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+  "url": "https://huggingface.co/papers/2612.15486",
+  "upvotes": 24,
+  "summary": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight ad"
+ },
+ {
+  "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+  "url": "https://huggingface.co/papers/2612.15097",
+  "upvotes": 51,
+  "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All va"
+ },
+ {
+  "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+  "url": "https://huggingface.co/papers/2612.13254",
+  "upvotes": 31,
+  "summary": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the funct"
+ },
+ {
+  "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+  "url": "https://huggingface.co/papers/2612.15352",
+  "upvotes": 14,
+  "summary": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workd"
+ },
+ {
+  "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+  "url": "https://huggingface.co/papers/2612.11463",
+  "upvotes": 120,
+  "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size rec"
+ },
+ {
+  "title": "Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back",
+  "url": "https://huggingface.co/papers/2612.14234",
+  "upvotes": 1,
+  "summary": "Vision-language-action (VLA) policies follow instructions reliably on training scenes. However, given a new instruction in a familiar scene, a frozen policy often starts toward the named object and drifts back to the side its training prior prefers in closed loop. On two mugs differing only in color, π_{0.5} aims its first action at the named mug on every start, yet picks it in only half of episod"
+ },
+ {
+  "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+  "url": "https://huggingface.co/papers/2612.15482",
+  "upvotes": 5,
+  "summary": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal per"
+ },
+ {
+  "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+  "url": "https://huggingface.co/papers/2612.15489",
+  "upvotes": 4,
+  "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and ti"
+ }
+]

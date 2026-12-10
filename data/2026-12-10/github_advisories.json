@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-c35g-x539-955v",
+  "cve": "CVE-2026-133298",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
+  "published": "2026-12-10T01:48:27Z"
+ },
+ {
+  "id": "GHSA-ffhp-5cmr-mj35",
+  "cve": "CVE-2026-133292",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-ffhp-5cmr-mj35",
+  "published": "2026-12-10T01:46:58Z"
+ },
+ {
+  "id": "GHSA-v6gj-8rrw-2vg5",
+  "cve": "CVE-2026-133285",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+  "published": "2026-12-10T01:45:22Z"
+ },
+ {
+  "id": "GHSA-jhxf-6qff-p2jg",
+  "cve": "CVE-2026-128145",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+  "published": "2026-12-10T01:42:20Z"
+ },
+ {
+  "id": "GHSA-47mj-p88x-hjwc",
+  "cve": "CVE-2026-133299",
+  "severity": "medium",
+  "summary": "Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-47mj-p88x-hjwc",
+  "published": "2026-12-10T01:38:03Z"
+ },
+ {
+  "id": "GHSA-vq9m-jrff-ch65",
+  "cve": "CVE-2026-133302",
+  "severity": "medium",
+  "summary": "Microsoft Security Advisory CVE-2026-133302 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-vq9m-jrff-ch65",
+  "published": "2026-12-10T01:33:51Z"
+ },
+ {
+  "id": "GHSA-rqwp-67g9-2w53",
+  "cve": "CVE-2026-136568",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-136568 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-rqwp-67g9-2w53",
+  "published": "2026-12-10T01:31:22Z"
+ },
+ {
+  "id": "GHSA-33rp-vg57-m8mm",
+  "cve": "CVE-2026-133297",
+  "severity": "medium",
+  "summary": "Microsoft Security Advisory CVE-2026-133297 - ASP.NET Core Information Disclosure Vulnerability",
+  "url": "https://github.com/advisories/GHSA-33rp-vg57-m8mm",
+  "published": "2026-12-10T01:28:41Z"
+ },
+ {
+  "id": "GHSA-47j5-f64q-w7xc",
+  "cve": "CVE-2026-136581",
+  "severity": "medium",
+  "summary": "Microsoft Security Advisory CVE-2026-136581 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-47j5-f64q-w7xc",
+  "published": "2026-12-10T01:02:33Z"
+ },
+ {
+  "id": "GHSA-f3q6-ghr7-mw27",
+  "cve": "CVE-2026-133293",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-133293 - .NET Remote Code Execution Vulnerability",
+  "url": "https://github.com/advisories/GHSA-f3q6-ghr7-mw27",
+  "published": "2026-12-10T00:33:48Z"
+ },
+ {
+  "id": "GHSA-8965-ccpx-x224",
+  "cve": "CVE-2026-133287",
+  "severity": "medium",
+  "summary": "Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability",
+  "url": "https://github.com/advisories/GHSA-8965-ccpx-x224",
+  "published": "2026-12-10T00:29:20Z"
+ },
+ {
+  "id": "GHSA-xvjv-g278-r2pg",
+  "cve": "CVE-2026-136572",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-136572 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-xvjv-g278-r2pg",
+  "published": "2026-12-10T00:27:26Z"
+ },
+ {
+  "id": "GHSA-7r29-2rcm-vc52",
+  "cve": "CVE-2026-136580",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-136580 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-7r29-2rcm-vc52",
+  "published": "2026-12-10T00:22:11Z"
+ },
+ {
+  "id": "GHSA-r8j6-g85r-97q8",
+  "cve": "CVE-2026-133295",
+  "severity": "medium",
+  "summary": "Microsoft Security Advisory CVE-2026-133295 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-r8j6-g85r-97q8",
+  "published": "2026-12-10T00:19:37Z"
+ },
+ {
+  "id": "GHSA-8r59-977p-9r4v",
+  "cve": "CVE-2026-133286",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-133286 - .NET Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-8r59-977p-9r4v",
+  "published": "2026-12-10T00:09:27Z"
+ },
+ {
+  "id": "GHSA-8hwc-9vw4-p6q9",
+  "cve": "CVE-2026-144411",
+  "severity": "high",
+  "summary": "Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add",
+  "url": "https://github.com/advisories/GHSA-8hwc-9vw4-p6q9",
+  "published": "2026-12-10T00:06:48Z"
+ },
+ {
+  "id": "GHSA-4x64-245j-54h4",
+  "cve": "CVE-2026-141401",
+  "severity": "medium",
+  "summary": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+  "url": "https://github.com/advisories/GHSA-4x64-245j-54h4",
+  "published": "2026-12-10T00:04:39Z"
+ },
+ {
+  "id": "GHSA-2xp8-p559-r942",
+  "cve": "CVE-2026-141400",
+  "severity": "medium",
+  "summary": "css-what: Deeply nested selectors overflow the parser call stack",
+  "url": "https://github.com/advisories/GHSA-2xp8-p559-r942",
+  "published": "2026-12-10T00:04:17Z"
+ },
+ {
+  "id": "GHSA-9j36-46c5-8qff",
+  "cve": "CVE-2026-141399",
+  "severity": "medium",
+  "summary": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+  "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff",
+  "published": "2026-12-10T00:04:02Z"
+ },
+ {
+  "id": "GHSA-2v85-79j8-g549",
+  "cve": "CVE-2026-141398",
+  "severity": "medium",
+  "summary": "Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string",
+  "url": "https://github.com/advisories/GHSA-2v85-79j8-g549",
+  "published": "2026-12-10T00:02:50Z"
+ },
+ {
+  "id": "GHSA-5m4p-gmwq-gpww",
+  "cve": "CVE-2026-140253",
+  "severity": "medium",
+  "summary": "Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string)",
+  "url": "https://github.com/advisories/GHSA-5m4p-gmwq-gpww",
+  "published": "2026-12-10T00:02:32Z"
+ },
+ {
+  "id": "GHSA-vmv4-587g-282m",
+  "cve": "CVE-2026-140117",
+  "severity": "medium",
+  "summary": "Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
+  "url": "https://github.com/advisories/GHSA-vmv4-587g-282m",
+  "published": "2026-12-10T00:00:48Z"
+ },
+ {
+  "id": "GHSA-vr58-973w-rrxh",
+  "cve": "CVE-2026-137194",
+  "severity": "medium",
+  "summary": "protobufjs: Unbounded recursion in Any.fromObject conversion",
+  "url": "https://github.com/advisories/GHSA-vr58-973w-rrxh",
+  "published": "2026-12-09T23:59:50Z"
+ },
+ {
+  "id": "GHSA-85hq-9rm8-3w8q",
+  "cve": "CVE-2026-137193",
+  "severity": "low",
+  "summary": "protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
+  "url": "https://github.com/advisories/GHSA-85hq-9rm8-3w8q",
+  "published": "2026-12-09T23:59:17Z"
+ },
+ {
+  "id": "GHSA-v773-3wx6-qc35",
+  "cve": "CVE-2026-137192",
+  "severity": "medium",
+  "summary": "protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format",
+  "url": "https://github.com/advisories/GHSA-v773-3wx6-qc35",
+  "published": "2026-12-09T23:58:53Z"
+ },
+ {
+  "id": "GHSA-5554-xpxf-j3jr",
+  "cve": "CVE-2026-142597",
+  "severity": "medium",
+  "summary": "Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
+  "url": "https://github.com/advisories/GHSA-5554-xpxf-j3jr",
+  "published": "2026-12-09T23:02:46Z"
+ },
+ {
+  "id": "GHSA-65mr-5frw-93xf",
+  "cve": "CVE-2026-129294",
+  "severity": "high",
+  "summary": "GeoServer: Two Chained Flaws → Unauthenticated Style Planting + Stored XSS Against Admin (GeoServer OGC API Styles + Web Admin)",
+  "url": "https://github.com/advisories/GHSA-65mr-5frw-93xf",
+  "published": "2026-12-09T23:01:48Z"
+ },
+ {
+  "id": "GHSA-3xvw-cfcr-v3h7",
+  "cve": "CVE-2026-129293",
+  "severity": "high",
+  "summary": "GeoServer: Stored XSS via style name in style editor Layer Preview",
+  "url": "https://github.com/advisories/GHSA-3xvw-cfcr-v3h7",
+  "published": "2026-12-09T23:01:20Z"
+ },
+ {
+  "id": "GHSA-hgm3-wq4h-8vvq",
+  "cve": "CVE-2026-129245",
+  "severity": "critical",
+  "summary": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
+  "url": "https://github.com/advisories/GHSA-hgm3-wq4h-8vvq",
+  "published": "2026-12-09T23:01:05Z"
+ },
+ {
+  "id": "GHSA-4v26-c537-jvxc",
+  "cve": "CVE-2026-129244",
+  "severity": "medium",
+  "summary": "GeoServer: WFS stored query exception discloses data directory path",
+  "url": "https://github.com/advisories/GHSA-4v26-c537-jvxc",
+  "published": "2026-12-09T22:56:17Z"
+ },
+ {
+  "id": "GHSA-9wf2-fcgq-vxhq",
+  "cve": "CVE-2026-129242",
+  "severity": "high",
+  "summary": "GeoServer: Deserialization in JDBC user and role services allows administrator code execution",
+  "url": "https://github.com/advisories/GHSA-9wf2-fcgq-vxhq",
+  "published": "2026-12-09T22:55:55Z"
+ },
+ {
+  "id": "GHSA-7h2h-f5h3-mjg5",
+  "cve": "CVE-2026-129311",
+  "severity": "critical",
+  "summary": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
+  "url": "https://github.com/advisories/GHSA-7h2h-f5h3-mjg5",
+  "published": "2026-12-09T22:54:18Z"
+ },
+ {
+  "id": "GHSA-j3v4-xfqw-7r96",
+  "cve": "CVE-2026-129310",
+  "severity": "high",
+  "summary": "Enclave: The host process can crash on Node.js 24 when scripts are run repeatedly with @enclave-vm/core",
+  "url": "https://github.com/advisories/GHSA-j3v4-xfqw-7r96",
+  "published": "2026-12-09T22:53:34Z"
+ },
+ {
+  "id": "GHSA-3pfc-79r8-p8r7",
+  "cve": "CVE-2026-126195",
+  "severity": "high",
+  "summary": "Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
+  "url": "https://github.com/advisories/GHSA-3pfc-79r8-p8r7",
+  "published": "2026-12-09T22:53:03Z"
+ },
+ {
+  "id": "GHSA-9vfc-p7x6-xxwh",
+  "cve": "CVE-2026-120709",
+  "severity": "medium",
+  "summary": "MapFish Print: Unauthenticated SSRF and File Read via mapfish-print Legends Icon URL",
+  "url": "https://github.com/advisories/GHSA-9vfc-p7x6-xxwh",
+  "published": "2026-12-09T22:52:41Z"
+ },
+ {
+  "id": "GHSA-9j5h-q8xc-hppq",
+  "cve": "CVE-2026-120708",
+  "severity": "high",
+  "summary": "GeoServer ACL Module Access Restriction Bypass via Spoofed Source IP",
+  "url": "https://github.com/advisories/GHSA-9j5h-q8xc-hppq",
+  "published": "2026-12-09T22:50:59Z"
+ },
+ {
+  "id": "GHSA-37mm-jp7f-64jp",
+  "cve": "CVE-2026-120707",
+  "severity": "high",
+  "summary": "GeoServer GeoFence Access Control Bypass via Spoofed Source IP",
+  "url": "https://github.com/advisories/GHSA-37mm-jp7f-64jp",
+  "published": "2026-12-09T22:50:23Z"
+ },
+ {
+  "id": "GHSA-5v3x-f56f-2xm8",
+  "cve": "CVE-2026-120706",
+  "severity": "high",
+  "summary": "GeoServer: Unauthenticated SSRF and Arbitrary File Read via WPS Inline VRT to Native GDAL",
+  "url": "https://github.com/advisories/GHSA-5v3x-f56f-2xm8",
+  "published": "2026-12-09T22:50:01Z"
+ },
+ {
+  "id": "GHSA-wc3v-48j7-xf57",
+  "cve": "CVE-2026-120704",
+  "severity": "high",
+  "summary": "GeoServer: Remote Code Execution via SQLite JDBC Extension Loading in GeoServer JDBC Security Configuration",
+  "url": "https://github.com/advisories/GHSA-wc3v-48j7-xf57",
+  "published": "2026-12-09T22:49:25Z"
+ },
+ {
+  "id": "GHSA-vv34-hm2r-7h59",
+  "cve": "CVE-2026-120703",
+  "severity": "high",
+  "summary": "GeoServer JWT Headers Module Allows Low-Privilege Users to Forge Roles and Escalate to Administrator",
+  "url": "https://github.com/advisories/GHSA-vv34-hm2r-7h59",
+  "published": "2026-12-09T22:48:08Z"
+ }
+]

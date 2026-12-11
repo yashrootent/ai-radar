@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-g5mh-6738-qgh9",
+  "cve": "CVE-2026-85998",
+  "severity": "high",
+  "summary": "sdns: CD-bit query poisons shared cache - Bogus records served to validating (CD=0) clients",
+  "url": "https://github.com/advisories/GHSA-g5mh-6738-qgh9",
+  "published": "2026-12-11T17:58:38Z"
+ },
+ {
+  "id": "GHSA-mqfw-f48p-2vc8",
+  "cve": "CVE-2026-85997",
+  "severity": "high",
+  "summary": "sdns: Ghost-domain attack with prefetch after parent delegation withdrawal",
+  "url": "https://github.com/advisories/GHSA-mqfw-f48p-2vc8",
+  "published": "2026-12-11T17:54:42Z"
+ },
+ {
+  "id": "GHSA-hvvp-67p3-j379",
+  "cve": "CVE-2026-67532",
+  "severity": "high",
+  "summary": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+  "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
+  "published": "2026-12-11T17:53:21Z"
+ },
+ {
+  "id": "GHSA-x885-hr98-9crg",
+  "cve": "CVE-2026-85991",
+  "severity": "medium",
+  "summary": "deja-vu: Agent config backups can expose credentials and crafted session IDs can alter resume commands",
+  "url": "https://github.com/advisories/GHSA-x885-hr98-9crg",
+  "published": "2026-12-11T17:49:50Z"
+ },
+ {
+  "id": "GHSA-8q4p-mhxr-fq83",
+  "cve": "CVE-2026-85989",
+  "severity": "medium",
+  "summary": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+  "url": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83",
+  "published": "2026-12-11T00:38:47Z"
+ },
+ {
+  "id": "GHSA-6j45-w2wp-gg6g",
+  "cve": "CVE-2026-85722",
+  "severity": "medium",
+  "summary": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
+  "url": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g",
+  "published": "2026-12-11T00:37:22Z"
+ },
+ {
+  "id": "GHSA-xwg7-7579-vg67",
+  "cve": "CVE-2026-85276",
+  "severity": "high",
+  "summary": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+  "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67",
+  "published": "2026-12-11T00:36:09Z"
+ },
+ {
+  "id": "GHSA-h8xp-g5cq-35xw",
+  "cve": "CVE-2026-85273",
+  "severity": "high",
+  "summary": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+  "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw",
+  "published": "2026-12-11T00:35:49Z"
+ },
+ {
+  "id": "GHSA-r7g8-78wq-m666",
+  "cve": "CVE-2026-63631",
+  "severity": "critical",
+  "summary": "Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+  "url": "https://github.com/advisories/GHSA-r7g8-78wq-m666",
+  "published": "2026-12-11T00:34:16Z"
+ },
+ {
+  "id": "GHSA-f5rx-pv38-28f9",
+  "cve": "CVE-2026-63185",
+  "severity": "high",
+  "summary": "Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+  "url": "https://github.com/advisories/GHSA-f5rx-pv38-28f9",
+  "published": "2026-12-11T00:33:22Z"
+ },
+ {
+  "id": "GHSA-m735-6r63-9h7q",
+  "cve": "CVE-2026-82400",
+  "severity": "high",
+  "summary": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
+  "url": "https://github.com/advisories/GHSA-m735-6r63-9h7q",
+  "published": "2026-12-11T00:32:17Z"
+ },
+ {
+  "id": "GHSA-82ww-mx23-fmq6",
+  "cve": "CVE-2026-81512",
+  "severity": "medium",
+  "summary": "Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)",
+  "url": "https://github.com/advisories/GHSA-82ww-mx23-fmq6",
+  "published": "2026-12-11T00:31:35Z"
+ },
+ {
+  "id": "GHSA-fcw5-h6vw-hqqh",
+  "cve": "CVE-2026-81514",
+  "severity": "medium",
+  "summary": "Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)",
+  "url": "https://github.com/advisories/GHSA-fcw5-h6vw-hqqh",
+  "published": "2026-12-11T00:31:16Z"
+ },
+ {
+  "id": "GHSA-wwxm-35r5-c6vw",
+  "cve": "CVE-2026-81513",
+  "severity": "medium",
+  "summary": "Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook)",
+  "url": "https://github.com/advisories/GHSA-wwxm-35r5-c6vw",
+  "published": "2026-12-11T00:30:57Z"
+ },
+ {
+  "id": "GHSA-q3p5-v4g2-85hm",
+  "cve": "CVE-2026-62981",
+  "severity": "high",
+  "summary": "Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+  "url": "https://github.com/advisories/GHSA-q3p5-v4g2-85hm",
+  "published": "2026-12-11T00:29:07Z"
+ },
+ {
+  "id": "GHSA-88pj-cgpg-492r",
+  "cve": "CVE-2026-62980",
+  "severity": "high",
+  "summary": "Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+  "url": "https://github.com/advisories/GHSA-88pj-cgpg-492r",
+  "published": "2026-12-11T00:28:31Z"
+ },
+ {
+  "id": "GHSA-c84m-p8px-4wpx",
+  "cve": "CVE-2026-77402",
+  "severity": "critical",
+  "summary": "Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+  "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx",
+  "published": "2026-12-11T00:27:41Z"
+ },
+ {
+  "id": "GHSA-mq5m-fmj8-28hr",
+  "cve": "CVE-2026-81191",
+  "severity": "high",
+  "summary": "Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory",
+  "url": "https://github.com/advisories/GHSA-mq5m-fmj8-28hr",
+  "published": "2026-12-11T00:26:08Z"
+ },
+ {
+  "id": "GHSA-xx8h-gw9m-m95p",
+  "cve": "CVE-2026-77624",
+  "severity": "critical",
+  "summary": "Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+  "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p",
+  "published": "2026-12-11T00:25:37Z"
+ },
+ {
+  "id": "GHSA-f72x-6fm6-94rq",
+  "cve": "CVE-2026-77623",
+  "severity": "medium",
+  "summary": "Kargo: Missing Authorization Vulnerability in Generic Resource Creation API Endpoints",
+  "url": "https://github.com/advisories/GHSA-f72x-6fm6-94rq",
+  "published": "2026-12-11T00:24:54Z"
+ },
+ {
+  "id": "GHSA-33x2-jv8j-4cxv",
+  "cve": "CVE-2026-62678",
+  "severity": "high",
+  "summary": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+  "url": "https://github.com/advisories/GHSA-33x2-jv8j-4cxv",
+  "published": "2026-12-11T00:24:15Z"
+ },
+ {
+  "id": "GHSA-qfq7-8jgh-2272",
+  "cve": "CVE-2026-62359",
+  "severity": "medium",
+  "summary": "secon-tool: Sender Impersonation via Certificate Issuer Validation Gap",
+  "url": "https://github.com/advisories/GHSA-qfq7-8jgh-2272",
+  "published": "2026-12-11T00:23:57Z"
+ },
+ {
+  "id": "GHSA-2c7x-4vwq-c58v",
+  "cve": "CVE-2026-62358",
+  "severity": "high",
+  "summary": "secon-tool: Signature Verification Bypass via Unsigned CMS Message",
+  "url": "https://github.com/advisories/GHSA-2c7x-4vwq-c58v",
+  "published": "2026-12-11T00:22:27Z"
+ },
+ {
+  "id": "GHSA-2r59-v6hw-47v8",
+  "cve": "CVE-2026-77562",
+  "severity": "medium",
+  "summary": "DevGuard: Cross-tenant write to vulnerability events: missing object-level authorization on dependency-vuln event creation",
+  "url": "https://github.com/advisories/GHSA-2r59-v6hw-47v8",
+  "published": "2026-12-11T00:21:15Z"
+ },
+ {
+  "id": "GHSA-55x7-cxhh-m8j3",
+  "cve": "CVE-2026-63480",
+  "severity": "high",
+  "summary": "DevGuard: Path traversal in in-toto supply-chain link upload allows authenticated project members to write arbitrary files on the DevGuard server",
+  "url": "https://github.com/advisories/GHSA-55x7-cxhh-m8j3",
+  "published": "2026-12-11T00:20:38Z"
+ },
+ {
+  "id": "GHSA-xwh8-95w6-jjqc",
+  "cve": "CVE-2026-77515",
+  "severity": "medium",
+  "summary": "Laravel Forum: Stored XSS in Pending Approval queue (blade-tailwind preset)",
+  "url": "https://github.com/advisories/GHSA-xwh8-95w6-jjqc",
+  "published": "2026-12-11T00:20:24Z"
+ },
+ {
+  "id": "GHSA-mr7c-36pq-2g89",
+  "cve": "CVE-2026-136570",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
+  "published": "2026-12-11T00:19:08Z"
+ },
+ {
+  "id": "GHSA-jwwr-vjj5-fwh3",
+  "cve": "CVE-2026-133301",
+  "severity": "medium",
+  "summary": "Microsoft Security Advisory CVE-2026-133301 - .NET Security Feature Bypass Vulnerability",
+  "url": "https://github.com/advisories/GHSA-jwwr-vjj5-fwh3",
+  "published": "2026-12-11T00:17:32Z"
+ },
+ {
+  "id": "GHSA-qq45-j3hf-6c4j",
+  "cve": "CVE-2026-133284",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+  "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
+  "published": "2026-12-11T00:16:22Z"
+ },
+ {
+  "id": "GHSA-h75v-rcgg-854x",
+  "cve": "CVE-2026-133290",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability",
+  "url": "https://github.com/advisories/GHSA-h75v-rcgg-854x",
+  "published": "2026-12-11T00:06:57Z"
+ },
+ {
+  "id": "GHSA-fq9x-gv3c-8fxr",
+  "cve": "CVE-2026-133289",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-fq9x-gv3c-8fxr",
+  "published": "2026-12-10T23:34:16Z"
+ },
+ {
+  "id": "GHSA-cxwx-m655-xx65",
+  "cve": "CVE-2026-133291",
+  "severity": "medium",
+  "summary": "Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-cxwx-m655-xx65",
+  "published": "2026-12-10T23:31:30Z"
+ },
+ {
+  "id": "GHSA-c5cf-gf4q-92vj",
+  "cve": "CVE-2026-126835",
+  "severity": "medium",
+  "summary": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+  "url": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj",
+  "published": "2026-12-10T23:11:32Z"
+ },
+ {
+  "id": "GHSA-c5hg-8685-jpp7",
+  "cve": "CVE-2026-133296",
+  "severity": "low",
+  "summary": "Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-c5hg-8685-jpp7",
+  "published": "2026-12-10T19:15:05Z"
+ },
+ {
+  "id": "GHSA-c35g-x539-955v",
+  "cve": "CVE-2026-133298",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
+  "published": "2026-12-10T01:48:27Z"
+ },
+ {
+  "id": "GHSA-ffhp-5cmr-mj35",
+  "cve": "CVE-2026-133292",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-ffhp-5cmr-mj35",
+  "published": "2026-12-10T01:46:58Z"
+ },
+ {
+  "id": "GHSA-v6gj-8rrw-2vg5",
+  "cve": "CVE-2026-133285",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
+  "published": "2026-12-10T01:45:22Z"
+ },
+ {
+  "id": "GHSA-jhxf-6qff-p2jg",
+  "cve": "CVE-2026-128145",
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+  "published": "2026-12-10T01:42:20Z"
+ },
+ {
+  "id": "GHSA-47mj-p88x-hjwc",
+  "cve": "CVE-2026-133299",
+  "severity": "medium",
+  "summary": "Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-47mj-p88x-hjwc",
+  "published": "2026-12-10T01:38:03Z"
+ },
+ {
+  "id": "GHSA-vq9m-jrff-ch65",
+  "cve": "CVE-2026-133302",
+  "severity": "medium",
+  "summary": "Microsoft Security Advisory CVE-2026-133302 - ASP.NET Core Denial of Service Vulnerability",
+  "url": "https://github.com/advisories/GHSA-vq9m-jrff-ch65",
+  "published": "2026-12-10T01:33:51Z"
+ }
+]

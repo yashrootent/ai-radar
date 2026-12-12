@@ -1,0 +1,239 @@
+[
+ {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "likes": 8806,
+  "downloads": 269386,
+  "pipeline": "image-text-to-text",
+  "trending": 2556
+ },
+ {
+  "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "likes": 1889,
+  "downloads": 3618347,
+  "pipeline": "image-text-to-text",
+  "trending": 1321
+ },
+ {
+  "id": "unsloth/Qwen4-35B-A3B-GGUF",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "likes": 3538,
+  "downloads": 26277564,
+  "pipeline": "image-text-to-text",
+  "trending": 1223
+ },
+ {
+  "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "likes": 3208,
+  "downloads": 8804525,
+  "pipeline": "image-text-to-text",
+  "trending": 1124.1999999999998
+ },
+ {
+  "id": "ideogram-ai/Ideogram-4.6-dev",
+  "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+  "likes": 883,
+  "downloads": 5285,
+  "pipeline": "image-to-image",
+  "trending": 678
+ },
+ {
+  "id": "CohereLabs/cohere-transcribe-2.0",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+  "likes": 898,
+  "downloads": 23495,
+  "pipeline": "automatic-speech-recognition",
+  "trending": 602
+ },
+ {
+  "id": "baidu/Unlimited-SVG",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "likes": 3187,
+  "downloads": 38963,
+  "pipeline": "image-text-to-text",
+  "trending": 539
+ },
+ {
+  "id": "Nanbeige/Nanbeige4.3-3B",
+  "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+  "likes": 1185,
+  "downloads": 8899,
+  "pipeline": "text-generation",
+  "trending": 516
+ },
+ {
+  "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "likes": 687,
+  "downloads": 226219,
+  "pipeline": "image-to-image",
+  "trending": 419
+ },
+ {
+  "id": "Amazon-FMR/Ergo",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "likes": 3075,
+  "downloads": 48112,
+  "pipeline": "text-generation",
+  "trending": 343
+ },
+ {
+  "id": "GensPI/Vidu-S3",
+  "url": "https://huggingface.co/GensPI/Vidu-S3",
+  "likes": 605,
+  "downloads": 0,
+  "pipeline": "image-to-video",
+  "trending": 328
+ },
+ {
+  "id": "ACE-Music/ACE-Music-V1-Flash",
+  "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "likes": 372,
+  "downloads": 1251,
+  "pipeline": "text-to-audio",
+  "trending": 324
+ },
+ {
+  "id": "strata-engine/Qwen4-35B-A3B-Strata",
+  "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+  "likes": 927,
+  "downloads": 1617272,
+  "pipeline": "text-generation",
+  "trending": 316
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 15313,
+  "downloads": 3191351,
+  "pipeline": "image-to-video",
+  "trending": 296
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "likes": 962,
+  "downloads": 4930537,
+  "pipeline": "image-text-to-text",
+  "trending": 259.7
+ },
+ {
+  "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+  "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+  "likes": 430,
+  "downloads": 681873,
+  "pipeline": "image-text-to-text",
+  "trending": 253
+ },
+ {
+  "id": "ukisai/Swift-Qwen4-35B-A3B",
+  "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+  "likes": 260,
+  "downloads": 829,
+  "pipeline": "image-text-to-text",
+  "trending": 241
+ },
+ {
+  "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "likes": 1547,
+  "downloads": 410785,
+  "pipeline": "text-generation",
+  "trending": 240.1
+ },
+ {
+  "id": "CohereLabs/cohere-transcribe-2.0-nano",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+  "likes": 475,
+  "downloads": 18006,
+  "pipeline": "automatic-speech-recognition",
+  "trending": 239
+ },
+ {
+  "id": "google/magenta-realtime-3",
+  "url": "https://huggingface.co/google/magenta-realtime-3",
+  "likes": 391,
+  "downloads": 12992,
+  "pipeline": "audio-to-audio",
+  "trending": 239
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "likes": 4296,
+  "downloads": 451582,
+  "pipeline": "image-text-to-text",
+  "trending": 228
+ },
+ {
+  "id": "jesdga/Qwen4-35B-A3B-Basalt",
+  "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+  "likes": 691,
+  "downloads": 3620596,
+  "trending": 228
+ },
+ {
+  "id": "Cactus-Compute/mirage",
+  "url": "https://huggingface.co/Cactus-Compute/mirage",
+  "likes": 869,
+  "downloads": 142651,
+  "pipeline": "image-text-to-text",
+  "trending": 206
+ },
+ {
+  "id": "openbmb/MiniCPM5-15B-A2.5B",
+  "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+  "likes": 1285,
+  "downloads": 42273,
+  "pipeline": "text-generation",
+  "trending": 202
+ },
+ {
+  "id": "LumineResearch/Lumine2",
+  "url": "https://huggingface.co/LumineResearch/Lumine2",
+  "likes": 882,
+  "downloads": 11206,
+  "pipeline": "image-text-to-text",
+  "trending": 199
+ },
+ {
+  "id": "facebook/universal-brain-base",
+  "url": "https://huggingface.co/facebook/universal-brain-base",
+  "likes": 323,
+  "downloads": 27627,
+  "trending": 197
+ },
+ {
+  "id": "Qwen/Qwen4-35B-A3B-FP8",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+  "likes": 989,
+  "downloads": 186128,
+  "pipeline": "image-text-to-text",
+  "trending": 186
+ },
+ {
+  "id": "sliderforthewin/Looped-Qwen4-35B-A3B",
+  "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+  "likes": 546,
+  "downloads": 0,
+  "trending": 186
+ },
+ {
+  "id": "weightspacelabs/theta-3B",
+  "url": "https://huggingface.co/weightspacelabs/theta-3B",
+  "likes": 373,
+  "downloads": 2468,
+  "pipeline": "other",
+  "trending": 183
+ },
+ {
+  "id": "facebook/sam3",
+  "url": "https://huggingface.co/facebook/sam3",
+  "likes": 8499,
+  "downloads": 1206108,
+  "pipeline": "mask-generation",
+  "trending": 175
+ }
+]

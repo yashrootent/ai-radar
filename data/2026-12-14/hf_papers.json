@@ -1,0 +1,242 @@
+[
+ {
+  "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+  "url": "https://huggingface.co/papers/2612.17597",
+  "upvotes": 0,
+  "summary": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtime reduces this bias error by averaging the scores over several option orders (Layouts). However, its "
+ },
+ {
+  "title": "Self-Awareness in Frontier Language Models",
+  "url": "https://huggingface.co/papers/2612.18003",
+  "upvotes": 1,
+  "summary": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting the generality of any finding derived and of measurement framework itself. We argue that this form of self-awareness should be a top-level dimension of model evalua"
+ },
+ {
+  "title": "Can AI Agents Repair Patient World Models?",
+  "url": "https://huggingface.co/papers/2612.13763",
+  "upvotes": 0,
+  "summary": "AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet leave it wrong where no one asked. In simulated intensive care units with known drug effects, Claude and Codex edited trained models, without gradients or the truth, to correct their predicted effects of doubling and halving insulin and norepinephrine."
+ },
+ {
+  "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+  "url": "https://huggingface.co/papers/2612.15199",
+  "upvotes": 1,
+  "summary": "Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups. We introduce DejaWorld, a framework for tra"
+ },
+ {
+  "title": "Not Where You Think: Which Steps Matter to Robot Policies",
+  "url": "https://huggingface.co/papers/2612.03212",
+  "upvotes": 1,
+  "summary": "A common assumption in robot learning is that the steps that matter are the contact events, such as grasping an object and releasing it. We test it for closed-loop vision-language-action models and world action models with two measures at each phase of an episode. Breaking measures what an error costs: two branches from the same saved simulator state differ only by a brief horizontal push of the h"
+ },
+ {
+  "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+  "url": "https://huggingface.co/papers/2612.18396",
+  "upvotes": 3,
+  "summary": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such as UMI transfer across robots only when the capture gripper and wrist camera are replicated on the r"
+ },
+ {
+  "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+  "url": "https://huggingface.co/papers/2612.13924",
+  "upvotes": 1,
+  "summary": "When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the w"
+ },
+ {
+  "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+  "url": "https://huggingface.co/papers/2612.15773",
+  "upvotes": 2,
+  "summary": "Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators and prompted large language model (LLM) judges. The former are efficient but often limited in flexibility, while the latter are flexible but costly. Recent decision models build on the language understanding and instruction-following capabilities of LLMs and are specifically post-"
+ },
+ {
+  "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+  "url": "https://huggingface.co/papers/2612.12443",
+  "upvotes": 4,
+  "summary": "We present ProbTraj for benchmarking and post-training probabilistic forecasters. ProbTraj-Bench pairs precisely defined events with forecast cutoffs, frozen evidence, and resolved outcomes, evaluating probability quality alongside valid-output coverage. A complementary trajectory-based method distills tool use and evidence analysis from a separate teacher corpus, then optimizes forecasts with an "
+ },
+ {
+  "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+  "url": "https://huggingface.co/papers/2612.16782",
+  "upvotes": 0,
+  "summary": "Reconstructing a complete 3D scene from images requires recovering what is visible and inferring what is not. Feed-forward reconstructors recover visible parts but leave holes, whereas image-to-3D generators can infer missing geometry but mostly target single objects in single images. We bridge the two with Grog3D, which grounds a 3D generator in the points predicted by a feed-forward reconstructo"
+ },
+ {
+  "title": "Async Attention",
+  "url": "https://huggingface.co/papers/2612.13771",
+  "upvotes": 1,
+  "summary": "Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent t"
+ },
+ {
+  "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+  "url": "https://huggingface.co/papers/2612.17342",
+  "upvotes": 3,
+  "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on s"
+ },
+ {
+  "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+  "url": "https://huggingface.co/papers/2612.12697",
+  "upvotes": 2,
+  "summary": "We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the motion and scene. A key challenge is to faithfully follow the motion of each incoming frame while maintaining consistent character appearance across time, achieving real-time throughput under strict latency constraints. Wi"
+ },
+ {
+  "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+  "url": "https://huggingface.co/papers/2612.18922",
+  "upvotes": 2,
+  "summary": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific forgery forms and rely on type-specific artifacts, such as boundary and noise inconsistencies in locally manipulated images or structural and frequency irregularities in AI-"
+ },
+ {
+  "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+  "url": "https://huggingface.co/papers/2612.03355",
+  "upvotes": 6,
+  "summary": "While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains are difficult to interpret, primarily because the evaluations lack consistent reference baselines, un"
+ },
+ {
+  "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+  "url": "https://huggingface.co/papers/2612.17323",
+  "upvotes": 2,
+  "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how "
+ },
+ {
+  "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+  "url": "https://huggingface.co/papers/2612.18769",
+  "upvotes": 15,
+  "summary": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into"
+ },
+ {
+  "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+  "url": "https://huggingface.co/papers/2612.17741",
+  "upvotes": 2,
+  "summary": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and control by tracing and intervening in agents' forecasting decisions. Seven language models predict 506 races' outcomes in the 2026 U.S. midterm elections over the cou"
+ },
+ {
+  "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+  "url": "https://huggingface.co/papers/2612.16318",
+  "upvotes": 125,
+  "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To s"
+ },
+ {
+  "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+  "url": "https://huggingface.co/papers/2612.18226",
+  "upvotes": 19,
+  "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. "
+ },
+ {
+  "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+  "url": "https://huggingface.co/papers/2612.16368",
+  "upvotes": 12,
+  "summary": "Visual-token compression speeds up vision-language models, but the discarded tokens can hold evidence the model needs. Adapting the decoder to the retained tokens helps, yet supervised fine-tuning learns only from reference responses, not from the errors a compressed model makes in its own generations. On-policy self-distillation (OPSD) supervises these generations with a teacher that sees all vis"
+ },
+ {
+  "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+  "url": "https://huggingface.co/papers/2612.14829",
+  "upvotes": 4,
+  "summary": "Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent frontend-backend dual-agent architectures separate real-time conversation from backend execution, yet the frontend model still handles speaking and acting within a single generation stream, causing mutu"
+ },
+ {
+  "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+  "url": "https://huggingface.co/papers/2612.09384",
+  "upvotes": 14,
+  "summary": "Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor engineering, where programs must follow the interfaces and conventions of specific industrial software, and such code is scarce in general training data. We present SiliconCoder, a 27B code LLM for semiconductor engineering that improves domain coding ability through a knowledge-tree-driven data"
+ },
+ {
+  "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+  "url": "https://huggingface.co/papers/2612.13193",
+  "upvotes": 13,
+  "summary": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source tasks. Consolidation packages tool compositions, checks, and recovery into skills exposed as native tools, producing Robota-Harne"
+ },
+ {
+  "title": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking",
+  "url": "https://huggingface.co/papers/2612.17179",
+  "upvotes": 2,
+  "summary": "Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges. Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizing for coverage, leaving functional checking largely unexplored. While stimulus generation can be supervised using a golde"
+ },
+ {
+  "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+  "url": "https://huggingface.co/papers/2612.16349",
+  "upvotes": 12,
+  "summary": "Sparse attention accelerates video diffusion transformers by computing softmax attention on a small subset of key blocks, but the attention on the remaining blocks is either discarded or approximated from the current queries and keys. We view attention as a mixture of regional outputs, which separates how much attention each region receives from how this attention is distributed within the region."
+ },
+ {
+  "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+  "url": "https://huggingface.co/papers/2612.18943",
+  "upvotes": 15,
+  "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwe"
+ },
+ {
+  "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+  "url": "https://huggingface.co/papers/2612.17072",
+  "upvotes": 64,
+  "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without "
+ },
+ {
+  "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+  "url": "https://huggingface.co/papers/2612.10413",
+  "upvotes": 25,
+  "summary": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds from each articulation state independently, making it difficult to obtain consistent decompositions an"
+ },
+ {
+  "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+  "url": "https://huggingface.co/papers/2612.17541",
+  "upvotes": 40,
+  "summary": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The lear"
+ },
+ {
+  "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+  "url": "https://huggingface.co/papers/2612.18631",
+  "upvotes": 6,
+  "summary": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention lineariz"
+ },
+ {
+  "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+  "url": "https://huggingface.co/papers/2612.18985",
+  "upvotes": 36,
+  "summary": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded"
+ },
+ {
+  "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+  "url": "https://huggingface.co/papers/2612.18043",
+  "upvotes": 2,
+  "summary": "Precision assembly can leave parts tilted or partially seated even when visual observations suggest success. Learning to recover requires practice that captures these physical failures and adapts to the robot's changing capabilities. We present RePract, a real-to-sim-to-real framework that couples recovery skill learning with adaptive practice generation. Starting from a frozen nominal assembly pr"
+ },
+ {
+  "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+  "url": "https://huggingface.co/papers/2612.18627",
+  "upvotes": 51,
+  "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drive"
+ },
+ {
+  "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+  "url": "https://huggingface.co/papers/2612.18167",
+  "upvotes": 3,
+  "summary": "The growing use of AI agents in scientific literature analysis increases the need for optical chemical structure recognition (OCSR) that reliably converts molecular diagrams into machine-readable representations. MolParser has enabled large-scale, low-cost, and accurate end-to-end recognition of chemical structures in real-world literature, while E-SMILES has broadened the range of representable m"
+ },
+ {
+  "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+  "url": "https://huggingface.co/papers/2612.18324",
+  "upvotes": 14,
+  "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-polic"
+ },
+ {
+  "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+  "url": "https://huggingface.co/papers/2612.14598",
+  "upvotes": 2,
+  "summary": "Recent works accelerate vision-language generation via speculative decoding with lightweight feature-level drafters. However, we find that directly applying existing drafters to long-horizon multimodal agents suffers from steady speedup erosion as interaction turns accumulate. We further analyze the causes of this degradation through controlled experiments, tracing it to unpruned drafter caches wi"
+ },
+ {
+  "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+  "url": "https://huggingface.co/papers/2612.12662",
+  "upvotes": 7,
+  "summary": "Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus largely on final outputs, often overlooking fine-grained requirements and offering limited insight into pipeline failures. We introduce Vibrics, a unified framework that constructs request-specific rubri"
+ },
+ {
+  "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+  "url": "https://huggingface.co/papers/2612.12533",
+  "upvotes": 5,
+  "summary": "Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful trajectories. Under binary outcome rewards, GRPO assigns zero advantages when all rollouts in a group fail. Second, vanilla GRPO assigns a uniform trajectory-level advantage across generated tokens, over"
+ },
+ {
+  "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+  "url": "https://huggingface.co/papers/2612.03282",
+  "upvotes": 9,
+  "summary": "Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling. However, its image generation quality still lags behind continuous diffusion models. Recent advances in continuous diffusion have leveraged semantic priors from pretrained visual encoders to improve generation quality, y"
+ }
+]

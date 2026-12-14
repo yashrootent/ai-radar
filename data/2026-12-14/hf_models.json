@@ -1,0 +1,240 @@
+[
+ {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "likes": 9490,
+  "downloads": 313071,
+  "pipeline": "image-text-to-text",
+  "trending": 2008
+ },
+ {
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "likes": 1472,
+  "downloads": 0,
+  "pipeline": "image-text-to-text",
+  "trending": 1370
+ },
+ {
+  "id": "unsloth/Qwen4-35B-A3B-GGUF",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "likes": 3818,
+  "downloads": 30442817,
+  "pipeline": "image-text-to-text",
+  "trending": 949
+ },
+ {
+  "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "likes": 3549,
+  "downloads": 11152849,
+  "pipeline": "image-text-to-text",
+  "trending": 941.4999999999999
+ },
+ {
+  "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "likes": 2128,
+  "downloads": 4500767,
+  "pipeline": "image-text-to-text",
+  "trending": 929
+ },
+ {
+  "id": "ideogram-ai/Ideogram-4.6-dev",
+  "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+  "likes": 1058,
+  "downloads": 7358,
+  "pipeline": "image-to-image",
+  "trending": 794
+ },
+ {
+  "id": "CohereLabs/cohere-transcribe-2.0",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+  "likes": 998,
+  "downloads": 29947,
+  "pipeline": "automatic-speech-recognition",
+  "trending": 600
+ },
+ {
+  "id": "Nanbeige/Nanbeige4.3-3B",
+  "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+  "likes": 1481,
+  "downloads": 12974,
+  "pipeline": "text-generation",
+  "trending": 591
+ },
+ {
+  "id": "ACE-Music/ACE-Music-V1-Flash",
+  "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "likes": 675,
+  "downloads": 5367,
+  "pipeline": "text-to-audio",
+  "trending": 573
+ },
+ {
+  "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "likes": 862,
+  "downloads": 352488,
+  "pipeline": "image-to-image",
+  "trending": 516
+ },
+ {
+  "id": "ukisai/Swift-Qwen4-35B-A3B",
+  "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+  "likes": 460,
+  "downloads": 3300,
+  "pipeline": "image-text-to-text",
+  "trending": 404
+ },
+ {
+  "id": "baidu/Unlimited-SVG",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "likes": 3263,
+  "downloads": 41802,
+  "pipeline": "image-text-to-text",
+  "trending": 335
+ },
+ {
+  "id": "GensPI/Vidu-S3",
+  "url": "https://huggingface.co/GensPI/Vidu-S3",
+  "likes": 677,
+  "downloads": 0,
+  "pipeline": "image-to-video",
+  "trending": 312
+ },
+ {
+  "id": "google/magenta-realtime-3",
+  "url": "https://huggingface.co/google/magenta-realtime-3",
+  "likes": 479,
+  "downloads": 17995,
+  "pipeline": "audio-to-audio",
+  "trending": 290
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini-Base",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+  "likes": 334,
+  "downloads": 4565,
+  "pipeline": "image-text-to-text",
+  "trending": 290
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 15551,
+  "downloads": 3258686,
+  "pipeline": "image-to-video",
+  "trending": 281
+ },
+ {
+  "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+  "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+  "likes": 491,
+  "downloads": 1071201,
+  "pipeline": "image-text-to-text",
+  "trending": 279
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "likes": 1144,
+  "downloads": 6274954,
+  "pipeline": "image-text-to-text",
+  "trending": 256.2
+ },
+ {
+  "id": "Cloudflare/clef-2",
+  "url": "https://huggingface.co/Cloudflare/clef-2",
+  "likes": 283,
+  "downloads": 1537,
+  "pipeline": "image-text-to-text",
+  "trending": 248
+ },
+ {
+  "id": "BILGEM-AI/Bilge-9B-base",
+  "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+  "likes": 441,
+  "downloads": 4685,
+  "pipeline": "text-generation",
+  "trending": 237
+ },
+ {
+  "id": "Amazon-FMR/Ergo",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo",
+  "likes": 3143,
+  "downloads": 54345,
+  "pipeline": "text-generation",
+  "trending": 235
+ },
+ {
+  "id": "facebook/universal-brain-base",
+  "url": "https://huggingface.co/facebook/universal-brain-base",
+  "likes": 391,
+  "downloads": 41037,
+  "trending": 234
+ },
+ {
+  "id": "CohereLabs/cohere-transcribe-2.0-nano",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+  "likes": 542,
+  "downloads": 22559,
+  "pipeline": "automatic-speech-recognition",
+  "trending": 231
+ },
+ {
+  "id": "weightspacelabs/theta-3B",
+  "url": "https://huggingface.co/weightspacelabs/theta-3B",
+  "likes": 444,
+  "downloads": 4242,
+  "pipeline": "other",
+  "trending": 221
+ },
+ {
+  "id": "jesdga/Qwen4-35B-A3B-Basalt",
+  "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+  "likes": 780,
+  "downloads": 4030911,
+  "trending": 217
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "likes": 4396,
+  "downloads": 486022,
+  "pipeline": "image-text-to-text",
+  "trending": 215
+ },
+ {
+  "id": "SteelmanLabs/Dexter-1-0.8B",
+  "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+  "likes": 283,
+  "downloads": 1250,
+  "pipeline": "robotics",
+  "trending": 215
+ },
+ {
+  "id": "strata-engine/Qwen4-35B-A3B-Strata",
+  "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+  "likes": 1008,
+  "downloads": 1922010,
+  "pipeline": "text-generation",
+  "trending": 209
+ },
+ {
+  "id": "facebook/grog3d",
+  "url": "https://huggingface.co/facebook/grog3d",
+  "likes": 296,
+  "downloads": 674,
+  "pipeline": "image-to-3d",
+  "trending": 205
+ },
+ {
+  "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+  "likes": 1627,
+  "downloads": 447540,
+  "pipeline": "text-generation",
+  "trending": 195.29999999999998
+ }
+]

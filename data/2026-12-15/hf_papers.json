@@ -1,0 +1,242 @@
+[
+ {
+  "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
+  "url": "https://huggingface.co/papers/2612.10446",
+  "upvotes": 1,
+  "summary": "Diffusion models have been widely used for visual content generation, but self-attention in diffusion transformers scales quadratically with the number of generated tokens, making it substantially more costly to scale to higher resolutions and longer videos. The power-law spectra of images and videos suggest that diffusion models resolve coarse low-frequency structure early in denoising, with atte"
+ },
+ {
+  "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+  "url": "https://huggingface.co/papers/2612.17933",
+  "upvotes": 0,
+  "summary": "The strongest reasoning models are served as black boxes that expose neither token probabilities nor their chains of thought, so distilling them usually means fine-tuning a student on text it did not generate. For a student that already thinks step by step, off-policy imitation disrupts its reasoning process, whereas on-policy self-distillation (OPSD) conditions on a full solution that lies far fr"
+ },
+ {
+  "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+  "url": "https://huggingface.co/papers/2612.22806",
+  "upvotes": 2,
+  "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of P"
+ },
+ {
+  "title": "Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL",
+  "url": "https://huggingface.co/papers/2612.18291",
+  "upvotes": 0,
+  "summary": "Large language models are increasingly trained and deployed in lower-precision formats such as 4-bit and 8-bit floating point. Yet most public recipes for reinforcement-learning (RL) post-training convert such a model to 16-bit or train adapters on its frozen quantised weights. We show that a model released in a low-precision format can be post-trained with RL end to end in that format: the rollou"
+ },
+ {
+  "title": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation",
+  "url": "https://huggingface.co/papers/2612.06975",
+  "upvotes": 1,
+  "summary": "Compressing the visual key-value (KV) cache of vision-and-language navigation (VLN) agents involves two decisions: which entries to retain and at what precision to store them. Hybrid methods typically derive both decisions from a single attention-based importance ranking, which assumes that entries worth retaining also deserve higher precision. We find that an entry can be costly to delete yet tol"
+ },
+ {
+  "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+  "url": "https://huggingface.co/papers/2612.04027",
+  "upvotes": 2,
+  "summary": "Audio models are increasingly asked for decisions rather than text: which of these labels fits the clip, is this the same speaker, how good is this recording. System One models such as Jev answer such questions in a single forward pass with calibrated probabilities, read from typed output heads, and Qwen-Audio-Jev brought this interface to audio. These heads are fixed in size: one weight row per o"
+ },
+ {
+  "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+  "url": "https://huggingface.co/papers/2612.22396",
+  "upvotes": 25,
+  "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and "
+ },
+ {
+  "title": "OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport",
+  "url": "https://huggingface.co/papers/2612.16641",
+  "upvotes": 0,
+  "summary": "Particle-based inference-time steering improves diffusion generation by reallocating computation according to intermediate rewards, but typically overlooks inter-particle geometry. Reward-driven replacement can therefore discard promising particles whose potential is not yet reflected in their scores. Our insight is to formulate steering as transport from the current particle distribution to a rew"
+ },
+ {
+  "title": "HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?",
+  "url": "https://huggingface.co/papers/2612.20086",
+  "upvotes": 1,
+  "summary": "We introduce HighSchoolBench, a multimodal benchmark of 9,856 authentic multiple-choice and open-ended questions from 24 Grades 9--12 assessments and competitions across 11 subjects. It preserves required passages, equations, diagrams, charts, maps, and tables; 30.0\\% are open-ended and 26.7\\% require images. A reusable pipeline combines optical character recognition, source-specific preprocessing"
+ },
+ {
+  "title": "Continual Facial Deepfake Detection Using Relative Representations",
+  "url": "https://huggingface.co/papers/2612.18270",
+  "upvotes": 2,
+  "summary": "Facial deepfake detection is increasingly challenged by the rapid emergence of new generative models, whose artifacts may differ substantially from those observed during training. While existing detectors often achieve strong closed-set performance, adapting them to new forgery domains can cause catastrophic forgetting. In this work, we formulate facial image deepfake detection as a dataset-increm"
+ },
+ {
+  "title": "SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions",
+  "url": "https://huggingface.co/papers/2607.27955",
+  "upvotes": 2,
+  "summary": "Scientific processes are often described in heterogeneous article discourse, with details needed for comparison, reproducibility, reuse, and automation dispersed across prose, tables, figures, protocols, and supplementary files. We present SciSchema.org, a multidisciplinary collection of 16 expert-annotated schemas spanning Biology & Biotechnology, Materials & Chemistry, Imaging & Measurement, Phy"
+ },
+ {
+  "title": "Auditing Rank-Based Evaluation with Finite Reference Banks",
+  "url": "https://huggingface.co/papers/2612.21959",
+  "upvotes": 1,
+  "summary": "When spatial support is sparse, a rank test can lose precisely the cases a calibrated alternative would reject. We audit an earthquake test that fits and scores the same simulated catalogs and drops observed events outside their support. With 10,000 reference catalogs per day in California, the test returned no verdict for 11 of 980 simulated targets. It passed 874 cases and leave-one-out passed 8"
+ },
+ {
+  "title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding",
+  "url": "https://huggingface.co/papers/2612.21727",
+  "upvotes": 2,
+  "summary": "Mainstream Video Large Language Models (Video-LLMs) rely on a single static image-semantic visual encoder paired with sparse frame sampling. While effective for general scene comprehension, this single-stream paradigm fundamentally struggles with high-frame-rate video understanding: static semantic encoders lack native temporal modeling and remain insensitive to rapid, fine-grained variations even"
+ },
+ {
+  "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+  "url": "https://huggingface.co/papers/2612.22942",
+  "upvotes": 27,
+  "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only o"
+ },
+ {
+  "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+  "url": "https://huggingface.co/papers/2612.18693",
+  "upvotes": 17,
+  "summary": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation history for each query is impractical, while uniform frame sampling may miss relevant observations. Moreover, retrieving visual evidence alone may not provide the persistent spatial information needed "
+ },
+ {
+  "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+  "url": "https://huggingface.co/papers/2612.21036",
+  "upvotes": 3,
+  "summary": "A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grader checks outputs on hidden inputs and times each submission against a direct CUDA port on an NVIDIA H100. Timing covers the entire program, including host computation and data transfers. We evaluate "
+ },
+ {
+  "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+  "url": "https://huggingface.co/papers/2612.21946",
+  "upvotes": 8,
+  "summary": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields plausible outputs while violating mathematical, statistical, or economic assumptions, undermining rese"
+ },
+ {
+  "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+  "url": "https://huggingface.co/papers/2612.22746",
+  "upvotes": 1,
+  "summary": "World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear. We propose ReWAM, a unified framework for studying how world representations shape planning. Under a common architecture, ReWAM instantiates inverse dynamics model, world model, and world-action model across nine representations spanning VA"
+ },
+ {
+  "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+  "url": "https://huggingface.co/papers/2612.21970",
+  "upvotes": 17,
+  "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty t"
+ },
+ {
+  "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+  "url": "https://huggingface.co/papers/2612.22772",
+  "upvotes": 2,
+  "summary": "Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. Both paradigms still rely on a separately trained tracker, incurring heavy compute and semantic degradation when plans cannot be tracked, or imitation errors that guarantee neither physical stability nor text alignment. We eliminate th"
+ },
+ {
+  "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+  "url": "https://huggingface.co/papers/2612.19103",
+  "upvotes": 0,
+  "summary": "TinyStories showed that English language models of a few million parameters generate fluent stories and, under GPT-4 grading, that local grammar plateaus earlier than narrative consistency. Whether that order holds in Arabic is less clear: clitic attachment, gender agreement, and positional orthography make even the surface string costly to form, while 1-5 LLM-judge rubrics hit a ceiling on short "
+ },
+ {
+  "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops",
+  "url": "https://huggingface.co/papers/2612.19911",
+  "upvotes": 3,
+  "summary": "Consumer laptops can now keep a small and a large language model resident on one GPU, but answering every request with the large model costs 4.6 times more energy. Routers that pick the model from the prompt barely help: across five benchmarks they gain less than 0.6 points over random routing, because for two models of the same family the prompt says little about which model is needed. We present"
+ },
+ {
+  "title": "Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data",
+  "url": "https://huggingface.co/papers/2612.19892",
+  "upvotes": 2,
+  "summary": "Training a foundational vision-language-action (VLA) policy across robot demonstrations, human demonstrations, and unlabeled egocentric videos faces embodiment mismatch and asymmetric supervision. Under this heterogeneity, exact trajectories rarely transfer, whereas abstract behaviors do. To this end, we introduce Ego-MINT, trained on 11,128 h of heterogeneous robot and human data. Ego-MINT maps h"
+ },
+ {
+  "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+  "url": "https://huggingface.co/papers/2612.18082",
+  "upvotes": 36,
+  "summary": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number of agents, environments, and evolution. Guided by this, we propose CAMEL, a multi-agent framework built on four core principles: evolvability, scalability, statef"
+ },
+ {
+  "title": "Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison",
+  "url": "https://huggingface.co/papers/2612.20787",
+  "upvotes": 2,
+  "summary": "Whether a stretch of a time series is anomalous depends on what is normal for the system that produced it. Detectors either fit to a system's normal data, which must be repeated for every system, or are pretrained and score a series with nothing marked as normal. We pose detection as a comparison instead. ICAD (In-Context Anomaly Detector) is a 2.7M-parameter transformer that reads a window next t"
+ },
+ {
+  "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
+  "url": "https://huggingface.co/papers/2612.22658",
+  "upvotes": 6,
+  "summary": "World action models often struggle with synthesizing redundant pixels rather than modeling object physical dynamics. To address this, we introduce ScaleMore, a new framework that shifts the focus from pixel generation to spatiotemporal, object-centric motion generation. Our approach comprises three key components: 1) an embodiment-agnostic spatiotemporal motion representation extracting object dyn"
+ },
+ {
+  "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+  "url": "https://huggingface.co/papers/2612.21728",
+  "upvotes": 43,
+  "summary": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but stu"
+ },
+ {
+  "title": "Valen-Decision-1.5 Technical Report",
+  "url": "https://huggingface.co/papers/2612.19976",
+  "upvotes": 6,
+  "summary": "Valen-Decision-1.5 is an open family of five fast, non-deliberative (System One) multimodal decision models (0.8B--27B). Given text, images, or video, the models return probabilities for predicates, choices, and ordinal scores in one forward pass without decoding text. We adapt the block-bidirectional attention used in Base Labs' Mammoth-1 and Elephant-1 to process multiple questions over a shared"
+ },
+ {
+  "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+  "url": "https://huggingface.co/papers/2612.20551",
+  "upvotes": 26,
+  "summary": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-Evolution via Needs-Driven Synthesis), which uses a model's post-RL copy to expose capability gaps via token-level KL divergence, synthesizes targeted problems within a fixed pipelin"
+ },
+ {
+  "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+  "url": "https://huggingface.co/papers/2612.21234",
+  "upvotes": 9,
+  "summary": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the outcomes of these changes before costly execution. We introduce PREMORTEM, comprising 448 changes proposed, planned, implemented, and evaluated by state-of-the-art agents across 62 tasks in performan"
+ },
+ {
+  "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
+  "url": "https://huggingface.co/papers/2612.20721",
+  "upvotes": 11,
+  "summary": "Fine-grained video perception requires language understanding to be associated with specific times and regions. Generative video--language models provide semantic context through autoregressive response states, while their native video positions retain temporal and spatial indices. Under a video-first input order, however, causal attention prevents these visual positions from incorporating the sub"
+ },
+ {
+  "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+  "url": "https://huggingface.co/papers/2612.20507",
+  "upvotes": 11,
+  "summary": "Looped language models (LoopLMs) iterate a weight-shared Transformer block across multiple loop steps per token, and adaptive-depth decoding varies that depth per request or per token. Existing LLM serving systems schedule only at inter-token boundaries and treat each token as a black box. Preserving exact per-step semantics across diverse LoopLMs, depth modes, and step-indexed 2D KV policies forc"
+ },
+ {
+  "title": "EraseAnything: A Unified Video Eraser for Objects and Overlays",
+  "url": "https://huggingface.co/papers/2612.20776",
+  "upvotes": 11,
+  "summary": "Removing a selected object can also require removing its shadow or reflection outside the mask, whereas an instruction to erase an overlay may leave its location entirely unspecified. We present EraseAnything, which conditions full-frame reconstruction on spatial or semantic selection and learns complete edits from incomplete cues using paired clean videos. Source--clean differences strengthen sup"
+ },
+ {
+  "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+  "url": "https://huggingface.co/papers/2612.21487",
+  "upvotes": 19,
+  "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling condit"
+ },
+ {
+  "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+  "url": "https://huggingface.co/papers/2612.20074",
+  "upvotes": 5,
+  "summary": "General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However, expert demonstrations must be collected for each task and robot, limiting their use when such data are unavailable. We propose self-shot in-context learning, in which a robot-use agent builds its own demonstration from experience during deploy"
+ },
+ {
+  "title": "Flux Learns to Write",
+  "url": "https://huggingface.co/papers/2612.06439",
+  "upvotes": 9,
+  "summary": "Multimodal Diffusion Transformers (MM-DiTs) jointly attend to image and text tokens, introducing image-to-text feedback and implicit visually grounded semantics, making them promising for unified understanding and generation. However, existing approaches largely expose this capability only through pixel-level grounding and editing, while their reliance on full-sequence text denoising limits cohere"
+ },
+ {
+  "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+  "url": "https://huggingface.co/papers/2612.18192",
+  "upvotes": 24,
+  "summary": "To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These controllers can be specialized deep models, code programs, or tools. However, the planner's skill decomposition may not match the capabilities of its controllers. Coarse skills can"
+ },
+ {
+  "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models",
+  "url": "https://huggingface.co/papers/2612.20369",
+  "upvotes": 0,
+  "summary": "Foundation models often fail on domain invariants such as molecular chirality, and fine-tuning on scarce data risks forgetting. We introduce Model-Space Programming (MSP), a zero-gradient repair paradigm that extends Weight-Space Programming so that a single patch can jointly modify a model's weights and architecture, or abstain when evidence is insufficient. On MSP-Bench v1, a 23-task benchmark, "
+ },
+ {
+  "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models",
+  "url": "https://huggingface.co/papers/2612.20272",
+  "upvotes": 1,
+  "summary": "World Models enable counterfactual reasoning and planning but struggle in long horizon tasks because prediction errors compound over the horizon. Temporal abstraction can mitigate these errors by simply requiring fewer consecutive predictions for a given horizon. We propose a Temporally-extended Latent Action World Model (Te-LAWM) and present a hierarchical model-based framework for goal-condition"
+ },
+ {
+  "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
+  "url": "https://huggingface.co/papers/2612.20174",
+  "upvotes": 12,
+  "summary": "In multi-turn video editing, each edited clip becomes the input to the next edit. Even when individual edits succeed, brightness loss, visual artifacts, and audio distortion can accumulate until the clip is unsuitable for delivery. We use separate controls to probe how repeated variational autoencoder (VAE) reconstruction, unintended changes introduced by diffusion transformers, and lossy media tr"
+ }
+]

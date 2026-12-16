@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-6jjj-57g2-ph6c",
+  "cve": null,
+  "severity": "medium",
+  "summary": "go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
+  "url": "https://github.com/advisories/GHSA-6jjj-57g2-ph6c",
+  "published": "2026-12-15T22:28:04Z"
+ },
+ {
+  "id": "GHSA-rfgr-cjwv-66j6",
+  "cve": "CVE-2026-137201",
+  "severity": "medium",
+  "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+  "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+  "published": "2026-12-15T21:16:58Z"
+ },
+ {
+  "id": "GHSA-9q2g-22gh-hmgg",
+  "cve": "CVE-2026-69154",
+  "severity": "high",
+  "summary": "Coder VS Code extension allowed workspace settings to trigger command execution",
+  "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
+  "published": "2026-12-15T21:12:36Z"
+ },
+ {
+  "id": "GHSA-c59h-fq4p-r36r",
+  "cve": "CVE-2026-56810",
+  "severity": "high",
+  "summary": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
+  "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r",
+  "published": "2026-12-15T19:43:57Z"
+ },
+ {
+  "id": "GHSA-vp5h-xh25-44wf",
+  "cve": null,
+  "severity": "high",
+  "summary": "MPP EVM payment proofs can be replayed across challenges",
+  "url": "https://github.com/advisories/GHSA-vp5h-xh25-44wf",
+  "published": "2026-12-15T16:57:31Z"
+ },
+ {
+  "id": "GHSA-3jf7-33vc-hgf4",
+  "cve": null,
+  "severity": "high",
+  "summary": "network-ai: APSAdapter fail-open signature verification enables privilege escalation",
+  "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
+  "published": "2026-12-15T16:30:33Z"
+ },
+ {
+  "id": "GHSA-m4jg-6w3q-gm86",
+  "cve": null,
+  "severity": "medium",
+  "summary": "Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
+  "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86",
+  "published": "2026-12-15T16:28:57Z"
+ },
+ {
+  "id": "GHSA-jj2p-32j7-whj2",
+  "cve": "CVE-2026-58226",
+  "severity": "high",
+  "summary": "hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
+  "url": "https://github.com/advisories/GHSA-jj2p-32j7-whj2",
+  "published": "2026-12-15T16:22:06Z"
+ },
+ {
+  "id": "GHSA-2mw9-3rwf-qwcg",
+  "cve": "CVE-2026-150442",
+  "severity": "high",
+  "summary": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+  "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
+  "published": "2026-12-14T22:07:23Z"
+ },
+ {
+  "id": "GHSA-27g4-8gfp-mm2j",
+  "cve": "CVE-2026-150447",
+  "severity": "high",
+  "summary": "parse-nested-form-data vulnerable to denial of service via large array indices",
+  "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
+  "published": "2026-12-14T18:05:20Z"
+ },
+ {
+  "id": "GHSA-v5f6-vr9p-5pr6",
+  "cve": null,
+  "severity": "critical",
+  "summary": "Convex Auth v1: Account takeover with phone sign-in",
+  "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+  "published": "2026-12-14T16:22:22Z"
+ },
+ {
+  "id": "GHSA-8294-qrgq-r2pw",
+  "cve": null,
+  "severity": "critical",
+  "summary": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+  "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+  "published": "2026-12-14T16:20:54Z"
+ },
+ {
+  "id": "GHSA-x7w9-v9f4-288p",
+  "cve": null,
+  "severity": "high",
+  "summary": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+  "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
+  "published": "2026-12-14T16:17:11Z"
+ },
+ {
+  "id": "GHSA-9mw5-7p28-rvv4",
+  "cve": null,
+  "severity": "medium",
+  "summary": "Convex CLI improperly validates local deployment backend versions",
+  "url": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4",
+  "published": "2026-12-14T16:13:57Z"
+ },
+ {
+  "id": "GHSA-579h-4cfp-fh53",
+  "cve": null,
+  "severity": "high",
+  "summary": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+  "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
+  "published": "2026-12-14T16:11:20Z"
+ },
+ {
+  "id": "GHSA-qw8j-4xj7-6f28",
+  "cve": null,
+  "severity": "high",
+  "summary": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+  "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
+  "published": "2026-12-12T00:40:34Z"
+ },
+ {
+  "id": "GHSA-p8mc-r577-q897",
+  "cve": null,
+  "severity": "high",
+  "summary": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+  "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
+  "published": "2026-12-12T00:38:49Z"
+ },
+ {
+  "id": "GHSA-gmj2-gq3j-vqmj",
+  "cve": null,
+  "severity": "medium",
+  "summary": "Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
+  "url": "https://github.com/advisories/GHSA-gmj2-gq3j-vqmj",
+  "published": "2026-12-12T00:33:23Z"
+ },
+ {
+  "id": "GHSA-8hq6-r8cw-gqwh",
+  "cve": "CVE-2026-130175",
+  "severity": "high",
+  "summary": "Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
+  "url": "https://github.com/advisories/GHSA-8hq6-r8cw-gqwh",
+  "published": "2026-12-12T00:23:21Z"
+ },
+ {
+  "id": "GHSA-wpxp-gqx6-4p5w",
+  "cve": null,
+  "severity": "medium",
+  "summary": "convex-helpers: Default-deny RLS bypass via ID-only database calls",
+  "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
+  "published": "2026-12-12T00:21:24Z"
+ },
+ {
+  "id": "GHSA-hmvv-g278-4x95",
+  "cve": null,
+  "severity": "critical",
+  "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
+  "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
+  "published": "2026-12-12T00:16:36Z"
+ },
+ {
+  "id": "GHSA-g8h8-gjm6-rcx9",
+  "cve": null,
+  "severity": "high",
+  "summary": "Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability",
+  "url": "https://github.com/advisories/GHSA-g8h8-gjm6-rcx9",
+  "published": "2026-12-12T00:11:41Z"
+ },
+ {
+  "id": "GHSA-cq3q-3qc2-2cpx",
+  "cve": "CVE-2026-139922",
+  "severity": "high",
+  "summary": "msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS",
+  "url": "https://github.com/advisories/GHSA-cq3q-3qc2-2cpx",
+  "published": "2026-12-12T00:11:37Z"
+ },
+ {
+  "id": "GHSA-jfx5-jp5x-pm67",
+  "cve": "CVE-2026-118738",
+  "severity": "medium",
+  "summary": "Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability",
+  "url": "https://github.com/advisories/GHSA-jfx5-jp5x-pm67",
+  "published": "2026-12-12T00:10:24Z"
+ },
+ {
+  "id": "GHSA-mf59-3w52-vvfv",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
+  "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
+  "published": "2026-12-12T00:00:13Z"
+ },
+ {
+  "id": "GHSA-j4r8-p2w5-vqg7",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
+  "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
+  "published": "2026-12-11T23:57:45Z"
+ },
+ {
+  "id": "GHSA-xgcf-vwwf-555c",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Directus GraphQL Field Duplication Denial of Service",
+  "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
+  "published": "2026-12-11T23:55:22Z"
+ },
+ {
+  "id": "GHSA-3422-566c-6jgv",
+  "cve": null,
+  "severity": "high",
+  "summary": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+  "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
+  "published": "2026-12-11T23:39:20Z"
+ },
+ {
+  "id": "GHSA-vj8w-6ggc-jp53",
+  "cve": null,
+  "severity": "high",
+  "summary": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+  "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
+  "published": "2026-12-11T23:35:14Z"
+ },
+ {
+  "id": "GHSA-x6rf-prwv-q8pp",
+  "cve": null,
+  "severity": "high",
+  "summary": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+  "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
+  "published": "2026-12-11T23:34:40Z"
+ },
+ {
+  "id": "GHSA-8fq9-3c25-x53p",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
+  "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
+  "published": "2026-12-11T23:00:55Z"
+ },
+ {
+  "id": "GHSA-8882-8vh7-g5jc",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Public registration sends the verification email to the submitted address instead of the matched account",
+  "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc",
+  "published": "2026-12-11T23:00:24Z"
+ },
+ {
+  "id": "GHSA-x9gr-mm2r-m58r",
+  "cve": null,
+  "severity": "medium",
+  "summary": "d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
+  "url": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r",
+  "published": "2026-12-11T22:36:47Z"
+ },
+ {
+  "id": "GHSA-xgmw-vgg5-rr4v",
+  "cve": null,
+  "severity": "critical",
+  "summary": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+  "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v",
+  "published": "2026-12-11T22:35:41Z"
+ },
+ {
+  "id": "GHSA-4jrm-58g5-fxfv",
+  "cve": "CVE-2026-135352",
+  "severity": "critical",
+  "summary": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
+  "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv",
+  "published": "2026-12-11T22:35:09Z"
+ },
+ {
+  "id": "GHSA-h4rx-7jm8-fr3g",
+  "cve": "CVE-2026-149199",
+  "severity": "high",
+  "summary": "CliInvoke has argument injection via missing option terminator in RunnerConfigurationFactory non-shell branch",
+  "url": "https://github.com/advisories/GHSA-h4rx-7jm8-fr3g",
+  "published": "2026-12-11T22:31:31Z"
+ },
+ {
+  "id": "GHSA-g5c8-w9fp-h5vm",
+  "cve": null,
+  "severity": "high",
+  "summary": "convex-helpers stream and paginator cursors can bypass index range constraints",
+  "url": "https://github.com/advisories/GHSA-g5c8-w9fp-h5vm",
+  "published": "2026-12-11T22:28:20Z"
+ },
+ {
+  "id": "GHSA-gxhm-8569-26mq",
+  "cve": "CVE-2026-77566",
+  "severity": "high",
+  "summary": "DevGuard: Cross-tenant webhook hijacking and deletion: missing organization-ownership check on webhook update/delete",
+  "url": "https://github.com/advisories/GHSA-gxhm-8569-26mq",
+  "published": "2026-12-11T22:28:03Z"
+ },
+ {
+  "id": "GHSA-pr5r-qq8m-ppjq",
+  "cve": "CVE-2026-77563",
+  "severity": "medium",
+  "summary": "DevGuard: Remote Code Execution via config files (checkov)",
+  "url": "https://github.com/advisories/GHSA-pr5r-qq8m-ppjq",
+  "published": "2026-12-11T22:27:32Z"
+ },
+ {
+  "id": "GHSA-479r-gv45-rqj9",
+  "cve": "CVE-2026-77527",
+  "severity": "medium",
+  "summary": "DevGuard: Missing server-side validation of dependency-proxy \"Minimum release age\" allows silently disabling the cooldown supply-chain protection",
+  "url": "https://github.com/advisories/GHSA-479r-gv45-rqj9",
+  "published": "2026-12-11T22:27:05Z"
+ }
+]

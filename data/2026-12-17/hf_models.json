@@ -1,0 +1,242 @@
+[
+ {
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "likes": 3377,
+  "downloads": 44508,
+  "pipeline": "image-text-to-text",
+  "trending": 2839
+ },
+ {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "likes": 10236,
+  "downloads": 355962,
+  "pipeline": "image-text-to-text",
+  "trending": 1565
+ },
+ {
+  "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "likes": 4083,
+  "downloads": 13017502,
+  "pipeline": "image-text-to-text",
+  "trending": 821.8
+ },
+ {
+  "id": "ACE-Music/ACE-Music-V1-Flash",
+  "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "likes": 1016,
+  "downloads": 7849,
+  "pipeline": "text-to-audio",
+  "trending": 755
+ },
+ {
+  "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "likes": 2391,
+  "downloads": 5044120,
+  "pipeline": "image-text-to-text",
+  "trending": 729
+ },
+ {
+  "id": "unsloth/Qwen4-35B-A3B-GGUF",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "likes": 4165,
+  "downloads": 33426285,
+  "pipeline": "image-text-to-text",
+  "trending": 651
+ },
+ {
+  "id": "ideogram-ai/Ideogram-4.6-dev",
+  "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+  "likes": 1322,
+  "downloads": 8624,
+  "pipeline": "image-to-image",
+  "trending": 594
+ },
+ {
+  "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "likes": 1164,
+  "downloads": 409761,
+  "pipeline": "image-to-image",
+  "trending": 487
+ },
+ {
+  "id": "ukisai/Swift-Qwen4-35B-A3B",
+  "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+  "likes": 635,
+  "downloads": 4901,
+  "pipeline": "image-text-to-text",
+  "trending": 461
+ },
+ {
+  "id": "SteelmanLabs/Dexter-1-0.8B",
+  "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+  "likes": 581,
+  "downloads": 2962,
+  "pipeline": "robotics",
+  "trending": 373
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini-Base",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+  "likes": 509,
+  "downloads": 7124,
+  "pipeline": "image-text-to-text",
+  "trending": 340
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 16014,
+  "downloads": 3327061,
+  "pipeline": "image-to-video",
+  "trending": 328
+ },
+ {
+  "id": "Nanbeige/Nanbeige4.3-3B",
+  "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+  "likes": 1664,
+  "downloads": 16770,
+  "pipeline": "text-generation",
+  "trending": 326
+ },
+ {
+  "id": "Cloudflare/clef-2",
+  "url": "https://huggingface.co/Cloudflare/clef-2",
+  "likes": 482,
+  "downloads": 2855,
+  "pipeline": "image-text-to-text",
+  "trending": 311
+ },
+ {
+  "id": "BILGEM-AI/Bilge-9B-base",
+  "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+  "likes": 615,
+  "downloads": 6670,
+  "pipeline": "text-generation",
+  "trending": 274
+ },
+ {
+  "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+  "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+  "likes": 344,
+  "downloads": 550650,
+  "pipeline": "image-text-to-text",
+  "trending": 262
+ },
+ {
+  "id": "LoyalAI/loyal-6gb",
+  "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "likes": 320,
+  "downloads": 1856,
+  "pipeline": "text-generation",
+  "trending": 261
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "likes": 1432,
+  "downloads": 7272867,
+  "pipeline": "image-text-to-text",
+  "trending": 254.1
+ },
+ {
+  "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+  "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+  "likes": 513,
+  "downloads": 4032,
+  "pipeline": "image-text-to-text",
+  "trending": 245.7
+ },
+ {
+  "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+  "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+  "likes": 382,
+  "downloads": 211777,
+  "pipeline": "text-generation",
+  "trending": 225
+ },
+ {
+  "id": "baidu/Unlimited-SVG",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "likes": 3459,
+  "downloads": 47014,
+  "pipeline": "image-text-to-text",
+  "trending": 224
+ },
+ {
+  "id": "fishaudio/realtime1-mini-thinker",
+  "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+  "likes": 296,
+  "downloads": 1128,
+  "pipeline": "audio-text-to-text",
+  "trending": 223
+ },
+ {
+  "id": "CohereLabs/cohere-transcribe-2.0",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+  "likes": 1160,
+  "downloads": 36710,
+  "pipeline": "automatic-speech-recognition",
+  "trending": 219
+ },
+ {
+  "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+  "likes": 444,
+  "downloads": 160942,
+  "pipeline": "text-generation",
+  "trending": 218.39999999999998
+ },
+ {
+  "id": "strata-engine/Qwen4-35B-A3B-Strata",
+  "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+  "likes": 1206,
+  "downloads": 2134126,
+  "pipeline": "text-generation",
+  "trending": 201
+ },
+ {
+  "id": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+  "url": "https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+  "likes": 466,
+  "downloads": 114200,
+  "pipeline": "text-generation",
+  "trending": 190
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "likes": 4567,
+  "downloads": 516525,
+  "pipeline": "image-text-to-text",
+  "trending": 187
+ },
+ {
+  "id": "facebook/grog3d",
+  "url": "https://huggingface.co/facebook/grog3d",
+  "likes": 473,
+  "downloads": 862,
+  "pipeline": "image-to-3d",
+  "trending": 182
+ },
+ {
+  "id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "likes": 313,
+  "downloads": 314257,
+  "pipeline": "image-text-to-text",
+  "trending": 179
+ },
+ {
+  "id": "google/magenta-realtime-3",
+  "url": "https://huggingface.co/google/magenta-realtime-3",
+  "likes": 635,
+  "downloads": 21217,
+  "pipeline": "audio-to-audio",
+  "trending": 175
+ }
+]

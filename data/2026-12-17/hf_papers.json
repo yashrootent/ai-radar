@@ -1,0 +1,242 @@
+[
+ {
+  "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+  "url": "https://huggingface.co/papers/2612.19034",
+  "upvotes": 1,
+  "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We i"
+ },
+ {
+  "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+  "url": "https://huggingface.co/papers/2612.26249",
+  "upvotes": 4,
+  "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (e.g., horizontal continuity and geometric distortion). Although some panoramic models support multiple tasks, they rely on stitch"
+ },
+ {
+  "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+  "url": "https://huggingface.co/papers/2612.27229",
+  "upvotes": 1,
+  "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action t"
+ },
+ {
+  "title": "Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration",
+  "url": "https://huggingface.co/papers/2612.07094",
+  "upvotes": 0,
+  "summary": "Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models. However, existing methods typically determine collaboration through response-level confidence or fixed escalation rules, overlooking step-level failures in reasoning trajectories and the need for adaptive inte"
+ },
+ {
+  "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+  "url": "https://huggingface.co/papers/2611.09218",
+  "upvotes": 21,
+  "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficulties that offline-optimized harnesses may not address. To study harness optimization in these settings, we introduce PerfRac"
+ },
+ {
+  "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+  "url": "https://huggingface.co/papers/2612.26213",
+  "upvotes": 0,
+  "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on observability and are reactive. They detect incidents only afte"
+ },
+ {
+  "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+  "url": "https://huggingface.co/papers/2612.25958",
+  "upvotes": 40,
+  "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine."
+ },
+ {
+  "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+  "url": "https://huggingface.co/papers/2612.27231",
+  "upvotes": 5,
+  "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Gu"
+ },
+ {
+  "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+  "url": "https://huggingface.co/papers/2612.10899",
+  "upvotes": 7,
+  "summary": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observations, leading to frequent spatial inconsistency, missing details, and physical implausibility. Specialized 3D modules can help bridge this 2D-3D gap. However, existing methods often confine coding agents"
+ },
+ {
+  "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+  "url": "https://huggingface.co/papers/2612.21769",
+  "upvotes": 32,
+  "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstructio"
+ },
+ {
+  "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+  "url": "https://huggingface.co/papers/2612.23105",
+  "upvotes": 5,
+  "summary": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, phrasings, and training recipes together without isolating what actually matters. To uncover the pro"
+ },
+ {
+  "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+  "url": "https://huggingface.co/papers/2612.26075",
+  "upvotes": 17,
+  "summary": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue a"
+ },
+ {
+  "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+  "url": "https://huggingface.co/papers/2612.23913",
+  "upvotes": 26,
+  "summary": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating video"
+ },
+ {
+  "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+  "url": "https://huggingface.co/papers/2612.26709",
+  "upvotes": 11,
+  "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code"
+ },
+ {
+  "title": "JevAgent: Bringing Decision Models into Agent Systems",
+  "url": "https://huggingface.co/papers/2612.26255",
+  "upvotes": 4,
+  "summary": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investigate whether agents can respond quickly while performing long-horizon tasks effectively, we propose J"
+ },
+ {
+  "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+  "url": "https://huggingface.co/papers/2612.27215",
+  "upvotes": 5,
+  "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher"
+ },
+ {
+  "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+  "url": "https://huggingface.co/papers/2612.25838",
+  "upvotes": 1,
+  "summary": "Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is determined by both the compute used and the evaluated risk of the model trained. How"
+ },
+ {
+  "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+  "url": "https://huggingface.co/papers/2612.11568",
+  "upvotes": 78,
+  "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate u"
+ },
+ {
+  "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+  "url": "https://huggingface.co/papers/2612.26190",
+  "upvotes": 18,
+  "summary": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies f"
+ },
+ {
+  "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+  "url": "https://huggingface.co/papers/2612.25663",
+  "upvotes": 2,
+  "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. Thi"
+ },
+ {
+  "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+  "url": "https://huggingface.co/papers/2612.22300",
+  "upvotes": 5,
+  "summary": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with distinct image-formation characteristics. However, modality-dependent appearance and inaccurate camera poses hinder learning a compact, reusable representation. We present PoseSpecGS, a pose-aligned Gaussian splatting method with spectrum-response rendering for multimodal novel-v"
+ },
+ {
+  "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+  "url": "https://huggingface.co/papers/2612.26079",
+  "upvotes": 13,
+  "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions with domain knowledge, long-horizon planning, and robot embodiments, leaving basic action abilities "
+ },
+ {
+  "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+  "url": "https://huggingface.co/papers/2612.21936",
+  "upvotes": 32,
+  "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the tas"
+ },
+ {
+  "title": "Grounding Dexterous World Action Models in Physical Representations",
+  "url": "https://huggingface.co/papers/2612.24998",
+  "upvotes": 9,
+  "summary": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-obj"
+ },
+ {
+  "title": "Residual Ordered Action Tokenization",
+  "url": "https://huggingface.co/papers/2612.00919",
+  "upvotes": 1,
+  "summary": "Action tokenization is essential for autoregressive policies in vision-language-action (VLA) models, serving as the critical interface between continuous control and discrete token sequences in robotic learning. Existing action tokenizers typically require generating the full sequence before decoding, sacrificing decoding flexibility. Ordered approaches such as Ordered Action Tokenization (OAT) ad"
+ },
+ {
+  "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+  "url": "https://huggingface.co/papers/2612.25599",
+  "upvotes": 3,
+  "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps. A later loop refines"
+ },
+ {
+  "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+  "url": "https://huggingface.co/papers/2612.25095",
+  "upvotes": 2,
+  "summary": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. On Russian claims, both a persona-prompted Gemma-4-31B base model and its low-rank adaptation (LoRA) refuted 59/60 myths but affirmed only 34/60 truths. A tagless checking instruction gave correct spok"
+ },
+ {
+  "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+  "url": "https://huggingface.co/papers/2612.19947",
+  "upvotes": 4,
+  "summary": "A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success. We disable this automatic termination and evaluate four pretrained vision-language-action (VLA) policies across 90 tasks. On Meta-World MT50, SmolVLA reaches the goal in 52.6% of episodes but retains it in only 26.8% at the st"
+ },
+ {
+  "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+  "url": "https://huggingface.co/papers/2612.14252",
+  "upvotes": 8,
+  "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that "
+ },
+ {
+  "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+  "url": "https://huggingface.co/papers/2612.22634",
+  "upvotes": 13,
+  "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We present AS1Bench, a benchmark organized aro"
+ },
+ {
+  "title": "FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects",
+  "url": "https://huggingface.co/papers/2612.19799",
+  "upvotes": 1,
+  "summary": "Synthesizing human-object interactions with articulated objects is a challenging task due to the need to coordinate whole-body motion with dexterous manipulation of moving object parts. We present FullDexArt, a pipeline for full-body dexterous manipulation of articulated objects in furnished scenes. Our approach combines an analytical grasp search, guided by an articulation-aware affordance field "
+ },
+ {
+  "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+  "url": "https://huggingface.co/papers/2612.24939",
+  "upvotes": 1,
+  "summary": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed scenes into physical sandboxes, environments isolated from the real world in which a robot rehearses a program, predicts its outcome, and receives feedback before "
+ },
+ {
+  "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+  "url": "https://huggingface.co/papers/2612.25016",
+  "upvotes": 3,
+  "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while pixel-based metrics penalize legitimate a"
+ },
+ {
+  "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+  "url": "https://huggingface.co/papers/2612.22969",
+  "upvotes": 2,
+  "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical "
+ },
+ {
+  "title": "Theta: A Foundation Model of Neural Networks",
+  "url": "https://huggingface.co/papers/2612.25075",
+  "upvotes": 6,
+  "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 mil"
+ },
+ {
+  "title": "State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning",
+  "url": "https://huggingface.co/papers/2612.12715",
+  "upvotes": 1,
+  "summary": "Goal-oriented multimodal planning aims to predict actions that carry the world from its current state to a desired goal state, where states and actions are represented as video, images or text. However, continuously improving such planners remains challenging: existing approaches rely on either costly simulation environments that suffer from sim-to-real gaps or fixed annotated video datasets that "
+ },
+ {
+  "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+  "url": "https://huggingface.co/papers/2612.25078",
+  "upvotes": 3,
+  "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and how much one measured run on the target GPU improves them. We predict time per output token (TPOT) wi"
+ },
+ {
+  "title": "WildTrack3D: Metric 3D Tracking in the Wild",
+  "url": "https://huggingface.co/papers/2612.12963",
+  "upvotes": 3,
+  "summary": "To understand the physical world, vision models must reason about objects not just as they appear in individual 2D frames, but as they persist and evolve through 3D space and time. Although it is possible today to track 3D objects by combining 2D tracking methods with single-frame 3D detection, independently estimating geometry in each frame fails to exploit information accumulated across observat"
+ },
+ {
+  "title": "Fish Audio Automatic Turn Detection Technical Report",
+  "url": "https://huggingface.co/papers/2612.21921",
+  "upvotes": 3,
+  "summary": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio Automatic Turn Detection (ATD), an open-weight multilingual streaming turn detector built to drop cleanly into modular voice-agent pipelines. Across multiple languages, ATD triggers revocable specula"
+ },
+ {
+  "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+  "url": "https://huggingface.co/papers/2612.20089",
+  "upvotes": 4,
+  "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a sequence of decisions about what to observe, what to retain, and when to answer. This perspective con"
+ }
+]

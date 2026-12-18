@@ -1,0 +1,896 @@
+[
+ {
+  "id": "50924121",
+  "title": "Internet Friends",
+  "url": "https://xkcd.com/3338/",
+  "hn": "https://news.ycombinator.com/item?id=50924121",
+  "points": 2602,
+  "comments": 539,
+  "created": "2026-12-16T18:53:47Z"
+ },
+ {
+  "id": "50906571",
+  "title": "Researcher releases iOS zero-day after no response from Apple",
+  "url": "https://github.com/lostfnm/hotd0g",
+  "hn": "https://news.ycombinator.com/item?id=50906571",
+  "points": 2510,
+  "comments": 1280,
+  "created": "2026-12-15T16:03:32Z"
+ },
+ {
+  "id": "50927980",
+  "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+  "hn": "https://news.ycombinator.com/item?id=50927980",
+  "points": 2455,
+  "comments": 1045,
+  "created": "2026-12-16T23:44:46Z"
+ },
+ {
+  "id": "50927814",
+  "title": "I don't want your Claude output",
+  "hn": "https://news.ycombinator.com/item?id=50927814",
+  "points": 1828,
+  "comments": 804,
+  "created": "2026-12-16T23:28:40Z"
+ },
+ {
+  "id": "50925154",
+  "title": "Own Your Phone",
+  "url": "https://www.ownyourphone.org/",
+  "hn": "https://news.ycombinator.com/item?id=50925154",
+  "points": 1801,
+  "comments": 514,
+  "created": "2026-12-16T19:58:25Z"
+ },
+ {
+  "id": "50936183",
+  "title": "Bill C-22's passage is a generational mistake",
+  "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+  "hn": "https://news.ycombinator.com/item?id=50936183",
+  "points": 1457,
+  "comments": 398,
+  "created": "2026-12-17T14:24:52Z"
+ },
+ {
+  "id": "50940325",
+  "title": "Mistral 5 Nano and Flash",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "hn": "https://news.ycombinator.com/item?id=50940325",
+  "points": 1272,
+  "comments": 329,
+  "created": "2026-12-17T18:33:57Z"
+ },
+ {
+  "id": "50913048",
+  "title": "We call upon Congress to protect open source and open-weight A.I.",
+  "url": "https://openintelligence.foundation/protect-open-models/",
+  "hn": "https://news.ycombinator.com/item?id=50913048",
+  "points": 1229,
+  "comments": 409,
+  "created": "2026-12-16T00:36:57Z"
+ },
+ {
+  "id": "50909348",
+  "title": "openpilot 1.0",
+  "url": "https://blog.comma.ai/openpilot1.0/",
+  "hn": "https://news.ycombinator.com/item?id=50909348",
+  "points": 1126,
+  "comments": 445,
+  "created": "2026-12-15T19:14:36Z"
+ },
+ {
+  "id": "50936753",
+  "title": "Goodbye Electron: Native desktop and web on Rune",
+  "url": "https://opencode.ai/changelog/v2.6.0",
+  "hn": "https://news.ycombinator.com/item?id=50936753",
+  "points": 907,
+  "comments": 525,
+  "created": "2026-12-17T15:01:06Z"
+ },
+ {
+  "id": "50921547",
+  "title": "Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "hn": "https://news.ycombinator.com/item?id=50921547",
+  "points": 739,
+  "comments": 340,
+  "created": "2026-12-16T16:03:28Z"
+ },
+ {
+  "id": "50933107",
+  "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+  "hn": "https://news.ycombinator.com/item?id=50933107",
+  "points": 734,
+  "comments": 337,
+  "created": "2026-12-17T09:18:12Z"
+ },
+ {
+  "id": "50936177",
+  "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+  "hn": "https://news.ycombinator.com/item?id=50936177",
+  "points": 691,
+  "comments": 271,
+  "created": "2026-12-17T14:24:41Z"
+ },
+ {
+  "id": "50906074",
+  "title": "Ask HN: How do I stop getting dumber",
+  "hn": "https://news.ycombinator.com/item?id=50906074",
+  "points": 671,
+  "comments": 467,
+  "created": "2026-12-15T15:26:14Z"
+ },
+ {
+  "id": "50921426",
+  "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+  "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+  "hn": "https://news.ycombinator.com/item?id=50921426",
+  "points": 621,
+  "comments": 262,
+  "created": "2026-12-16T15:54:59Z"
+ },
+ {
+  "id": "50921804",
+  "title": "AI undermines decades of research on effective problem solving",
+  "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "hn": "https://news.ycombinator.com/item?id=50921804",
+  "points": 620,
+  "comments": 262,
+  "created": "2026-12-16T16:23:17Z"
+ },
+ {
+  "id": "50911482",
+  "title": "Gemini Decision 2",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "hn": "https://news.ycombinator.com/item?id=50911482",
+  "points": 616,
+  "comments": 184,
+  "created": "2026-12-15T22:07:20Z"
+ },
+ {
+  "id": "50930817",
+  "title": "Unshredding the Epstein Files",
+  "url": "https://thijs.net/posts/epstein-files-unshredded",
+  "hn": "https://news.ycombinator.com/item?id=50930817",
+  "points": 613,
+  "comments": 227,
+  "created": "2026-12-17T04:44:07Z"
+ },
+ {
+  "id": "50920909",
+  "title": "Opensky – Open-source alternative to OpenAI Skydive",
+  "url": "https://github.com/saadkamal/opensky",
+  "hn": "https://news.ycombinator.com/item?id=50920909",
+  "points": 598,
+  "comments": 155,
+  "created": "2026-12-16T15:19:06Z"
+ },
+ {
+  "id": "50917761",
+  "title": "Are radiologists out of a job? I tested 8 AI models to find out",
+  "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "hn": "https://news.ycombinator.com/item?id=50917761",
+  "points": 576,
+  "comments": 348,
+  "created": "2026-12-16T11:02:32Z"
+ },
+ {
+  "id": "50938868",
+  "title": "Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
+  "hn": "https://news.ycombinator.com/item?id=50938868",
+  "points": 566,
+  "comments": 336,
+  "created": "2026-12-17T17:05:34Z"
+ },
+ {
+  "id": "50921788",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "url": "https://www.allstate.com/serviceupdate",
+  "hn": "https://news.ycombinator.com/item?id=50921788",
+  "points": 550,
+  "comments": 406,
+  "created": "2026-12-16T16:22:03Z"
+ },
+ {
+  "id": "50905666",
+  "title": "Go Contributions in the LLM Era",
+  "url": "https://go.dev/blog/llm-era",
+  "hn": "https://news.ycombinator.com/item?id=50905666",
+  "points": 527,
+  "comments": 199,
+  "created": "2026-12-15T14:53:47Z"
+ },
+ {
+  "id": "50914441",
+  "title": "AI attack tools are making margin calls on tech debt",
+  "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+  "hn": "https://news.ycombinator.com/item?id=50914441",
+  "points": 518,
+  "comments": 297,
+  "created": "2026-12-16T03:26:39Z"
+ },
+ {
+  "id": "50927560",
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "url": "https://wisdomtable.ai/",
+  "hn": "https://news.ycombinator.com/item?id=50927560",
+  "points": 488,
+  "comments": 146,
+  "created": "2026-12-16T23:02:25Z"
+ },
+ {
+  "id": "50928360",
+  "title": "Google Search now forcing login after 30 results",
+  "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+  "hn": "https://news.ycombinator.com/item?id=50928360",
+  "points": 470,
+  "comments": 267,
+  "created": "2026-12-17T00:17:40Z"
+ },
+ {
+  "id": "50939439",
+  "title": "1Password autofill leaked name, email and partial card numbers",
+  "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+  "hn": "https://news.ycombinator.com/item?id=50939439",
+  "points": 444,
+  "comments": 217,
+  "created": "2026-12-17T17:43:42Z"
+ },
+ {
+  "id": "50938539",
+  "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+  "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+  "hn": "https://news.ycombinator.com/item?id=50938539",
+  "points": 434,
+  "comments": 190,
+  "created": "2026-12-17T16:45:43Z"
+ },
+ {
+  "id": "50911359",
+  "title": "AI was cheap until we couldn't work without it",
+  "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+  "hn": "https://news.ycombinator.com/item?id=50911359",
+  "points": 405,
+  "comments": 461,
+  "created": "2026-12-15T21:57:34Z"
+ },
+ {
+  "id": "50925298",
+  "title": "Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "hn": "https://news.ycombinator.com/item?id=50925298",
+  "points": 359,
+  "comments": 142,
+  "created": "2026-12-16T20:07:25Z"
+ },
+ {
+  "id": "50942394",
+  "title": "Keycloak authentication bypass/account takeover vulnerability",
+  "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "hn": "https://news.ycombinator.com/item?id=50942394",
+  "points": 352,
+  "comments": 102,
+  "created": "2026-12-17T20:44:55Z"
+ },
+ {
+  "id": "50934614",
+  "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+  "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+  "hn": "https://news.ycombinator.com/item?id=50934614",
+  "points": 346,
+  "comments": 368,
+  "created": "2026-12-17T12:12:01Z"
+ },
+ {
+  "id": "50930674",
+  "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+  "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+  "hn": "https://news.ycombinator.com/item?id=50930674",
+  "points": 320,
+  "comments": 344,
+  "created": "2026-12-17T04:20:49Z"
+ },
+ {
+  "id": "50906148",
+  "title": "ZRuby: A Ruby Implementation in Zig",
+  "url": "https://github.com/tenderlove/zruby",
+  "hn": "https://news.ycombinator.com/item?id=50906148",
+  "points": 301,
+  "comments": 52,
+  "created": "2026-12-15T15:31:05Z"
+ },
+ {
+  "id": "50914594",
+  "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+  "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+  "hn": "https://news.ycombinator.com/item?id=50914594",
+  "points": 295,
+  "comments": 143,
+  "created": "2026-12-16T03:48:24Z"
+ },
+ {
+  "id": "50910683",
+  "title": "Ask HN: Is Hacker News getting slower?",
+  "hn": "https://news.ycombinator.com/item?id=50910683",
+  "points": 287,
+  "comments": 151,
+  "created": "2026-12-15T21:02:43Z"
+ },
+ {
+  "id": "50942178",
+  "title": "Magnolia, a free post-quantum CA operated in Europe",
+  "url": "https://blog.magnolia-ca.eu/hello/",
+  "hn": "https://news.ycombinator.com/item?id=50942178",
+  "points": 282,
+  "comments": 42,
+  "created": "2026-12-17T20:30:57Z"
+ },
+ {
+  "id": "50931799",
+  "title": "Gmail \"Send as\" for third-party accounts is staying",
+  "url": "https://support.google.com/mail/answer/17101213?hl=en",
+  "hn": "https://news.ycombinator.com/item?id=50931799",
+  "points": 259,
+  "comments": 105,
+  "created": "2026-12-17T06:42:36Z"
+ },
+ {
+  "id": "50906767",
+  "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+  "url": "https://jo3-l.dev/posts/chonky-sdk/",
+  "hn": "https://news.ycombinator.com/item?id=50906767",
+  "points": 250,
+  "comments": 128,
+  "created": "2026-12-15T16:19:24Z"
+ },
+ {
+  "id": "50936130",
+  "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+  "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+  "hn": "https://news.ycombinator.com/item?id=50936130",
+  "points": 240,
+  "comments": 105,
+  "created": "2026-12-17T14:22:02Z"
+ },
+ {
+  "id": "50947153",
+  "title": "The Hacker News community in your city",
+  "url": "https://meet.hn",
+  "hn": "https://news.ycombinator.com/item?id=50947153",
+  "points": 235,
+  "comments": 56,
+  "created": "2026-12-18T04:55:30Z"
+ },
+ {
+  "id": "50922254",
+  "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+  "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+  "hn": "https://news.ycombinator.com/item?id=50922254",
+  "points": 234,
+  "comments": 99,
+  "created": "2026-12-16T16:53:55Z"
+ },
+ {
+  "id": "50926093",
+  "title": "Evolving a Coding Font for Astigmatism",
+  "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+  "hn": "https://news.ycombinator.com/item?id=50926093",
+  "points": 224,
+  "comments": 58,
+  "created": "2026-12-16T21:03:11Z"
+ },
+ {
+  "id": "50921838",
+  "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+  "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+  "hn": "https://news.ycombinator.com/item?id=50921838",
+  "points": 219,
+  "comments": 227,
+  "created": "2026-12-16T16:24:50Z"
+ },
+ {
+  "id": "50937027",
+  "title": "USB Lidar",
+  "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+  "hn": "https://news.ycombinator.com/item?id=50937027",
+  "points": 216,
+  "comments": 51,
+  "created": "2026-12-17T15:17:25Z"
+ },
+ {
+  "id": "50933620",
+  "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+  "hn": "https://news.ycombinator.com/item?id=50933620",
+  "points": 203,
+  "comments": 263,
+  "created": "2026-12-17T10:19:50Z"
+ },
+ {
+  "id": "50913660",
+  "title": "Way faster lossless compression with LLMs",
+  "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+  "hn": "https://news.ycombinator.com/item?id=50913660",
+  "points": 201,
+  "comments": 104,
+  "created": "2026-12-16T01:42:12Z"
+ },
+ {
+  "id": "50938897",
+  "title": "Go 1.28 Release Candidate is released",
+  "url": "https://go.dev/doc/go1.28",
+  "hn": "https://news.ycombinator.com/item?id=50938897",
+  "points": 200,
+  "comments": 79,
+  "created": "2026-12-17T17:08:18Z"
+ },
+ {
+  "id": "50906026",
+  "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+  "url": "https://github.com/cleett/amda",
+  "hn": "https://news.ycombinator.com/item?id=50906026",
+  "points": 200,
+  "comments": 59,
+  "created": "2026-12-15T15:21:50Z"
+ },
+ {
+  "id": "50907779",
+  "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+  "url": "https://github.com/rfgplk/fibmalloc",
+  "hn": "https://news.ycombinator.com/item?id=50907779",
+  "points": 188,
+  "comments": 52,
+  "created": "2026-12-15T17:26:23Z"
+ },
+ {
+  "id": "50935913",
+  "title": "BX3D Engine for NES",
+  "url": "https://www.bxfoundry.com/bx3d/",
+  "hn": "https://news.ycombinator.com/item?id=50935913",
+  "points": 177,
+  "comments": 27,
+  "created": "2026-12-17T14:05:39Z"
+ },
+ {
+  "id": "50924467",
+  "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+  "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+  "hn": "https://news.ycombinator.com/item?id=50924467",
+  "points": 175,
+  "comments": 128,
+  "created": "2026-12-16T19:15:05Z"
+ },
+ {
+  "id": "50902382",
+  "title": "Beal's Conjecture Solved [pdf]",
+  "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+  "hn": "https://news.ycombinator.com/item?id=50902382",
+  "points": 175,
+  "comments": 201,
+  "created": "2026-12-15T08:37:12Z"
+ },
+ {
+  "id": "50922488",
+  "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+  "hn": "https://news.ycombinator.com/item?id=50922488",
+  "points": 168,
+  "comments": 278,
+  "created": "2026-12-16T17:10:35Z"
+ },
+ {
+  "id": "50906936",
+  "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+  "hn": "https://news.ycombinator.com/item?id=50906936",
+  "points": 160,
+  "comments": 109,
+  "created": "2026-12-15T16:30:49Z"
+ },
+ {
+  "id": "50940786",
+  "title": "Mojo v1.3.0",
+  "url": "https://mojolang.org/releases/v1.3.0/",
+  "hn": "https://news.ycombinator.com/item?id=50940786",
+  "points": 139,
+  "comments": 48,
+  "created": "2026-12-17T19:02:31Z"
+ },
+ {
+  "id": "50922999",
+  "title": "Ladybird 2026.51.0 (alpha) released with browser extension support",
+  "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
+  "hn": "https://news.ycombinator.com/item?id=50922999",
+  "points": 136,
+  "comments": 15,
+  "created": "2026-12-16T17:44:53Z"
+ },
+ {
+  "id": "50922761",
+  "title": "Why I believe Anthropic is not trustworthy",
+  "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+  "hn": "https://news.ycombinator.com/item?id=50922761",
+  "points": 136,
+  "comments": 61,
+  "created": "2026-12-16T17:29:10Z"
+ },
+ {
+  "id": "50945279",
+  "title": "Mathocalypse Tracker",
+  "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+  "hn": "https://news.ycombinator.com/item?id=50945279",
+  "points": 134,
+  "comments": 96,
+  "created": "2026-12-18T00:33:39Z"
+ },
+ {
+  "id": "50943084",
+  "title": "AI companies said the quiet part out loud",
+  "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+  "hn": "https://news.ycombinator.com/item?id=50943084",
+  "points": 133,
+  "comments": 181,
+  "created": "2026-12-17T21:33:07Z"
+ },
+ {
+  "id": "50935626",
+  "title": "If AI takes all the jobs, what will people do all day?",
+  "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+  "hn": "https://news.ycombinator.com/item?id=50935626",
+  "points": 132,
+  "comments": 350,
+  "created": "2026-12-17T13:40:46Z"
+ },
+ {
+  "id": "50927911",
+  "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+  "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+  "hn": "https://news.ycombinator.com/item?id=50927911",
+  "points": 130,
+  "comments": 98,
+  "created": "2026-12-16T23:36:45Z"
+ },
+ {
+  "id": "50905886",
+  "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+  "hn": "https://news.ycombinator.com/item?id=50905886",
+  "points": 129,
+  "comments": 62,
+  "created": "2026-12-15T15:10:39Z"
+ },
+ {
+  "id": "50903761",
+  "title": "The rich world's sexual recession is getting worse",
+  "url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
+  "hn": "https://news.ycombinator.com/item?id=50903761",
+  "points": 129,
+  "comments": 304,
+  "created": "2026-12-15T12:03:46Z"
+ },
+ {
+  "id": "50936068",
+  "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+  "hn": "https://news.ycombinator.com/item?id=50936068",
+  "points": 124,
+  "comments": 38,
+  "created": "2026-12-17T14:18:13Z"
+ },
+ {
+  "id": "50914988",
+  "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+  "url": "https://sparkyniner.github.io/undertone/",
+  "hn": "https://news.ycombinator.com/item?id=50914988",
+  "points": 123,
+  "comments": 34,
+  "created": "2026-12-16T04:43:43Z"
+ },
+ {
+  "id": "50916885",
+  "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+  "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+  "hn": "https://news.ycombinator.com/item?id=50916885",
+  "points": 115,
+  "comments": 66,
+  "created": "2026-12-16T09:15:56Z"
+ },
+ {
+  "id": "50914832",
+  "title": "Ask HN: Is the mood tense?",
+  "hn": "https://news.ycombinator.com/item?id=50914832",
+  "points": 112,
+  "comments": 129,
+  "created": "2026-12-16T04:20:38Z"
+ },
+ {
+  "id": "50919046",
+  "title": "Dynamic Weird Machine Programming",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+  "hn": "https://news.ycombinator.com/item?id=50919046",
+  "points": 109,
+  "comments": 60,
+  "created": "2026-12-16T13:05:07Z"
+ },
+ {
+  "id": "50919111",
+  "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
+  "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+  "hn": "https://news.ycombinator.com/item?id=50919111",
+  "points": 105,
+  "comments": 6,
+  "created": "2026-12-16T13:10:15Z"
+ },
+ {
+  "id": "50922922",
+  "title": "LoomNano: Three tiny transformers you can train from scratch",
+  "url": "https://github.com/kaicianflone/LoomNano",
+  "hn": "https://news.ycombinator.com/item?id=50922922",
+  "points": 104,
+  "comments": 12,
+  "created": "2026-12-16T17:40:07Z"
+ },
+ {
+  "id": "50905922",
+  "title": "Browser in the Agent API",
+  "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+  "hn": "https://news.ycombinator.com/item?id=50905922",
+  "points": 98,
+  "comments": 55,
+  "created": "2026-12-15T15:13:59Z"
+ },
+ {
+  "id": "50913292",
+  "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+  "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+  "hn": "https://news.ycombinator.com/item?id=50913292",
+  "points": 97,
+  "comments": 145,
+  "created": "2026-12-16T01:02:34Z"
+ },
+ {
+  "id": "50945268",
+  "title": "Π1: Expanding the Horizon of Physical Autonomy",
+  "url": "https://www.pi.website/blog/pi1",
+  "hn": "https://news.ycombinator.com/item?id=50945268",
+  "points": 94,
+  "comments": 28,
+  "created": "2026-12-18T00:32:18Z"
+ },
+ {
+  "id": "50947421",
+  "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+  "url": "https://github.com/jonathanmuller/NoModem",
+  "hn": "https://news.ycombinator.com/item?id=50947421",
+  "points": 91,
+  "comments": 18,
+  "created": "2026-12-18T05:40:48Z"
+ },
+ {
+  "id": "50905945",
+  "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+  "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+  "hn": "https://news.ycombinator.com/item?id=50905945",
+  "points": 91,
+  "comments": 9,
+  "created": "2026-12-15T15:15:41Z"
+ },
+ {
+  "id": "50946331",
+  "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+  "url": "https://arxiv.org/abs/2612.26424",
+  "hn": "https://news.ycombinator.com/item?id=50946331",
+  "points": 67,
+  "comments": 18,
+  "created": "2026-12-18T02:53:49Z"
+ },
+ {
+  "id": "50943885",
+  "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+  "url": "https://lukstei.com/dsh-plugins/",
+  "hn": "https://news.ycombinator.com/item?id=50943885",
+  "points": 62,
+  "comments": 9,
+  "created": "2026-12-17T22:30:17Z"
+ },
+ {
+  "id": "50947359",
+  "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+  "url": "https://github.com/web-casa/divemakeup",
+  "hn": "https://news.ycombinator.com/item?id=50947359",
+  "points": 60,
+  "comments": 25,
+  "created": "2026-12-18T05:30:04Z"
+ },
+ {
+  "id": "50906326",
+  "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+  "url": "https://arxiv.org/abs/2612.19018",
+  "hn": "https://news.ycombinator.com/item?id=50906326",
+  "points": 57,
+  "comments": 3,
+  "created": "2026-12-15T15:44:26Z"
+ },
+ {
+  "id": "50934336",
+  "title": "Ask HN: Do you notice any change in the quality of software around you?",
+  "hn": "https://news.ycombinator.com/item?id=50934336",
+  "points": 56,
+  "comments": 97,
+  "created": "2026-12-17T11:44:23Z"
+ },
+ {
+  "id": "50925606",
+  "title": "You have to be disagreeable to use AI well",
+  "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+  "hn": "https://news.ycombinator.com/item?id=50925606",
+  "points": 55,
+  "comments": 13,
+  "created": "2026-12-16T20:28:57Z"
+ },
+ {
+  "id": "50936289",
+  "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+  "url": "https://openii.gs/",
+  "hn": "https://news.ycombinator.com/item?id=50936289",
+  "points": 55,
+  "comments": 17,
+  "created": "2026-12-17T14:31:16Z"
+ },
+ {
+  "id": "50907830",
+  "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "hn": "https://news.ycombinator.com/item?id=50907830",
+  "points": 50,
+  "comments": 9,
+  "created": "2026-12-15T17:29:55Z"
+ },
+ {
+  "id": "50941287",
+  "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+  "url": "https://whiteboard.build/",
+  "hn": "https://news.ycombinator.com/item?id=50941287",
+  "points": 49,
+  "comments": 19,
+  "created": "2026-12-17T19:35:30Z"
+ },
+ {
+  "id": "50923471",
+  "title": "Anthropic Economic Index report: Undercurrents",
+  "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "hn": "https://news.ycombinator.com/item?id=50923471",
+  "points": 48,
+  "comments": 69,
+  "created": "2026-12-16T18:13:35Z"
+ },
+ {
+  "id": "50940790",
+  "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+  "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+  "hn": "https://news.ycombinator.com/item?id=50940790",
+  "points": 48,
+  "comments": 6,
+  "created": "2026-12-17T19:02:47Z"
+ },
+ {
+  "id": "50903238",
+  "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+  "hn": "https://news.ycombinator.com/item?id=50903238",
+  "points": 45,
+  "comments": 37,
+  "created": "2026-12-15T10:40:41Z"
+ },
+ {
+  "id": "50929977",
+  "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+  "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+  "hn": "https://news.ycombinator.com/item?id=50929977",
+  "points": 42,
+  "comments": 18,
+  "created": "2026-12-17T02:59:38Z"
+ },
+ {
+  "id": "50934735",
+  "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+  "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+  "hn": "https://news.ycombinator.com/item?id=50934735",
+  "points": 41,
+  "comments": 6,
+  "created": "2026-12-17T12:24:57Z"
+ },
+ {
+  "id": "50914919",
+  "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+  "url": "https://github.com/yazinsai/localgpt",
+  "hn": "https://news.ycombinator.com/item?id=50914919",
+  "points": 41,
+  "comments": 14,
+  "created": "2026-12-16T04:35:52Z"
+ },
+ {
+  "id": "50946046",
+  "title": "GCC, Clang and Rust string sorting is quadratically slow",
+  "url": "https://github.com/tczajka/slow-sort",
+  "hn": "https://news.ycombinator.com/item?id=50946046",
+  "points": 39,
+  "comments": 16,
+  "created": "2026-12-18T02:14:33Z"
+ },
+ {
+  "id": "50902486",
+  "title": "Evidence from Scaling Agents at Anthropic",
+  "url": "https://www.anthropic.com/institute/scaling-agents",
+  "hn": "https://news.ycombinator.com/item?id=50902486",
+  "points": 39,
+  "comments": 9,
+  "created": "2026-12-15T08:52:19Z"
+ },
+ {
+  "id": "50946561",
+  "title": "My first hardware project in Shenzhen",
+  "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+  "hn": "https://news.ycombinator.com/item?id=50946561",
+  "points": 36,
+  "comments": 5,
+  "created": "2026-12-18T03:26:32Z"
+ },
+ {
+  "id": "50905062",
+  "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive",
+  "url": "https://github.com/lymvista/DeskDive",
+  "hn": "https://news.ycombinator.com/item?id=50905062",
+  "points": 34,
+  "comments": 8,
+  "created": "2026-12-15T14:07:37Z"
+ },
+ {
+  "id": "50935789",
+  "title": "Claude started blocking family history DNA research",
+  "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
+  "hn": "https://news.ycombinator.com/item?id=50935789",
+  "points": 32,
+  "comments": 2,
+  "created": "2026-12-17T13:55:55Z"
+ },
+ {
+  "id": "50927051",
+  "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+  "url": "https://nostrface.co/",
+  "hn": "https://news.ycombinator.com/item?id=50927051",
+  "points": 31,
+  "comments": 0,
+  "created": "2026-12-16T22:14:00Z"
+ },
+ {
+  "id": "50936869",
+  "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+  "url": "https://www.impulselabs.ai/",
+  "hn": "https://news.ycombinator.com/item?id=50936869",
+  "points": 29,
+  "comments": 3,
+  "created": "2026-12-17T15:08:05Z"
+ },
+ {
+  "id": "50946994",
+  "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+  "url": "https://www.gr.inc/releases/relic",
+  "hn": "https://news.ycombinator.com/item?id=50946994",
+  "points": 28,
+  "comments": 14,
+  "created": "2026-12-18T04:32:10Z"
+ },
+ {
+  "id": "50910824",
+  "title": "GPT 6.3 Astra can reconstruct shredded documents",
+  "url": "https://twitter.com/thijs/status/2132926162313920640",
+  "hn": "https://news.ycombinator.com/item?id=50910824",
+  "points": 26,
+  "comments": 2,
+  "created": "2026-12-15T21:15:27Z"
+ },
+ {
+  "id": "50942629",
+  "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+  "url": "https://www.workatastartup.com/jobs/131519",
+  "hn": "https://news.ycombinator.com/item?id=50942629",
+  "created": "2026-12-17T21:00:10Z"
+ }
+]

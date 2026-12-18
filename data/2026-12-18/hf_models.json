@@ -1,0 +1,240 @@
+[
+ {
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "likes": 3685,
+  "downloads": 66827,
+  "pipeline": "image-text-to-text",
+  "trending": 3035
+ },
+ {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "likes": 10503,
+  "downloads": 378565,
+  "pipeline": "image-text-to-text",
+  "trending": 1420
+ },
+ {
+  "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "likes": 1042,
+  "downloads": 0,
+  "trending": 978
+ },
+ {
+  "id": "ACE-Music/ACE-Music-V1-Flash",
+  "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "likes": 1110,
+  "downloads": 9008,
+  "pipeline": "text-to-audio",
+  "trending": 821
+ },
+ {
+  "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "likes": 2479,
+  "downloads": 5480647,
+  "pipeline": "image-text-to-text",
+  "trending": 693
+ },
+ {
+  "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "likes": 4246,
+  "downloads": 13846172,
+  "pipeline": "image-text-to-text",
+  "trending": 665.6999999999999
+ },
+ {
+  "id": "unsloth/Qwen4-35B-A3B-GGUF",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "likes": 4294,
+  "downloads": 34959868,
+  "pipeline": "image-text-to-text",
+  "trending": 603
+ },
+ {
+  "id": "ukisai/Swift-Qwen4-35B-A3B",
+  "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+  "likes": 699,
+  "downloads": 5602,
+  "pipeline": "image-text-to-text",
+  "trending": 483
+ },
+ {
+  "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "likes": 1269,
+  "downloads": 431816,
+  "pipeline": "image-to-image",
+  "trending": 400
+ },
+ {
+  "id": "ideogram-ai/Ideogram-4.6-dev",
+  "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+  "likes": 1366,
+  "downloads": 9175,
+  "pipeline": "image-to-image",
+  "trending": 370
+ },
+ {
+  "id": "thinkingmachines/Inkling-2-Mini-Base",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+  "likes": 547,
+  "downloads": 8236,
+  "pipeline": "image-text-to-text",
+  "trending": 348
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 16162,
+  "downloads": 3390345,
+  "pipeline": "image-to-video",
+  "trending": 345
+ },
+ {
+  "id": "LoyalAI/loyal-6gb",
+  "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "likes": 441,
+  "downloads": 90204,
+  "pipeline": "text-generation",
+  "trending": 343
+ },
+ {
+  "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "likes": 375,
+  "downloads": 0,
+  "trending": 332
+ },
+ {
+  "id": "Cloudflare/clef-2",
+  "url": "https://huggingface.co/Cloudflare/clef-2",
+  "likes": 525,
+  "downloads": 3436,
+  "pipeline": "image-text-to-text",
+  "trending": 323
+ },
+ {
+  "id": "SteelmanLabs/Dexter-1-0.8B",
+  "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+  "likes": 639,
+  "downloads": 3645,
+  "pipeline": "robotics",
+  "trending": 313
+ },
+ {
+  "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+  "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+  "likes": 407,
+  "downloads": 1021422,
+  "pipeline": "image-text-to-text",
+  "trending": 292
+ },
+ {
+  "id": "BILGEM-AI/Bilge-9B-base",
+  "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+  "likes": 665,
+  "downloads": 7510,
+  "pipeline": "text-generation",
+  "trending": 280
+ },
+ {
+  "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+  "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+  "likes": 579,
+  "downloads": 5347,
+  "pipeline": "image-text-to-text",
+  "trending": 269.5
+ },
+ {
+  "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+  "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+  "likes": 448,
+  "downloads": 285698,
+  "pipeline": "text-generation",
+  "trending": 259
+ },
+ {
+  "id": "fishaudio/realtime1-mini-thinker",
+  "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+  "likes": 334,
+  "downloads": 1418,
+  "pipeline": "audio-text-to-text",
+  "trending": 241
+ },
+ {
+  "id": "Nanbeige/Nanbeige4.3-3B",
+  "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+  "likes": 1704,
+  "downloads": 18506,
+  "pipeline": "text-generation",
+  "trending": 239
+ },
+ {
+  "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+  "likes": 499,
+  "downloads": 269389,
+  "pipeline": "text-generation",
+  "trending": 233.79999999999998
+ },
+ {
+  "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+  "likes": 1521,
+  "downloads": 7815924,
+  "pipeline": "image-text-to-text",
+  "trending": 232.39999999999998
+ },
+ {
+  "id": "Sandflow/dust-research-v1-9b",
+  "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+  "likes": 297,
+  "downloads": 1089,
+  "pipeline": "image-text-to-text",
+  "trending": 208
+ },
+ {
+  "id": "apple/FLiTo",
+  "url": "https://huggingface.co/apple/FLiTo",
+  "likes": 232,
+  "downloads": 0,
+  "pipeline": "image-to-3d",
+  "trending": 202
+ },
+ {
+  "id": "ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "likes": 355,
+  "downloads": 365086,
+  "pipeline": "image-text-to-text",
+  "trending": 191
+ },
+ {
+  "id": "baidu/Unlimited-SVG",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "likes": 3498,
+  "downloads": 49907,
+  "pipeline": "image-text-to-text",
+  "trending": 188
+ },
+ {
+  "id": "CohereLabs/cohere-transcribe-2.0",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+  "likes": 1202,
+  "downloads": 40276,
+  "pipeline": "automatic-speech-recognition",
+  "trending": 184
+ },
+ {
+  "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+  "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+  "likes": 367,
+  "downloads": 185718,
+  "pipeline": "text-generation",
+  "trending": 180
+ }
+]

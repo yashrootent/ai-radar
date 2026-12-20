@@ -1,0 +1,1825 @@
+{
+ "windowDays": 14,
+ "fetchedAt": "2026-12-20T07:55:21.938Z",
+ "channels": [
+  {
+   "name": "Matthew Berman",
+   "handle": "@matthew_berman",
+   "group": "Explainers",
+   "lang": "en",
+   "channelId": "UCawZsQWqfGSbCI5yjkdVkTA",
+   "ok": true,
+   "via": "rss",
+   "videos": [
+    {
+     "id": "tHN9PTdXl9Y",
+     "title": "OpenAI Is SO Back",
+     "url": "https://www.youtube.com/shorts/tHN9PTdXl9Y",
+     "published": "2026-12-19T20:45:26+00:00",
+     "views": 9255,
+     "isShort": true,
+     "date": "2026-12-19",
+     "dateApprox": false
+    },
+    {
+     "id": "C1c_VuPPf9Q",
+     "title": "AI Cheated at Minecraft After the Researcher Went to Bed",
+     "url": "https://www.youtube.com/shorts/C1c_VuPPf9Q",
+     "published": "2026-12-18T17:06:27+00:00",
+     "views": 30201,
+     "isShort": true,
+     "date": "2026-12-18",
+     "dateApprox": false
+    },
+    {
+     "id": "b4uvP8CrK6o",
+     "title": "The Internet Is Changing Its Mind About AI",
+     "url": "https://www.youtube.com/watch?v=b4uvP8CrK6o",
+     "published": "2026-12-18T08:56:11+00:00",
+     "views": 112041,
+     "isShort": false,
+     "date": "2026-12-18",
+     "dateApprox": false
+    },
+    {
+     "id": "pmh7KTQov_4",
+     "title": "AI Rebuilt 4 Shredded Documents in 20 Minutes",
+     "url": "https://www.youtube.com/shorts/pmh7KTQov_4",
+     "published": "2026-12-17T19:38:53+00:00",
+     "views": 40235,
+     "isShort": true,
+     "date": "2026-12-17",
+     "dateApprox": false
+    },
+    {
+     "id": "XB9zxKnciwA",
+     "title": "Why the IRS Paid Three Whistleblowers $300 Million",
+     "url": "https://www.youtube.com/shorts/XB9zxKnciwA",
+     "published": "2026-12-16T21:21:35+00:00",
+     "views": 13661,
+     "isShort": true,
+     "date": "2026-12-16",
+     "dateApprox": false
+    },
+    {
+     "id": "RsK_2eLVZH8",
+     "title": "Open Source AI Just Got Scary Good",
+     "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
+     "published": "2026-12-16T15:46:13+00:00",
+     "views": 211910,
+     "isShort": false,
+     "date": "2026-12-16",
+     "dateApprox": false
+    },
+    {
+     "id": "VSCq90fHqTw",
+     "title": "Why the Flamingo Disappears When You Pause This Video",
+     "url": "https://www.youtube.com/shorts/VSCq90fHqTw",
+     "published": "2026-12-16T12:06:53+00:00",
+     "views": 32628,
+     "isShort": true,
+     "date": "2026-12-16",
+     "dateApprox": false
+    },
+    {
+     "id": "3RYwYFE9U_I",
+     "title": "How Baku Lets AI Agents Use Blender Without a Screen",
+     "url": "https://www.youtube.com/shorts/3RYwYFE9U_I",
+     "published": "2026-12-16T03:05:52+00:00",
+     "views": 39547,
+     "isShort": true,
+     "date": "2026-12-16",
+     "dateApprox": false
+    },
+    {
+     "id": "vyXBWkpPApE",
+     "title": "How xQc Uses Rage Prompting to Build a Game With AI",
+     "url": "https://www.youtube.com/shorts/vyXBWkpPApE",
+     "published": "2026-12-15T20:16:51+00:00",
+     "views": 109640,
+     "isShort": true,
+     "date": "2026-12-15",
+     "dateApprox": false
+    },
+    {
+     "id": "JdnGMEeDGjQ",
+     "title": "I Let Grok Bot Run My Day",
+     "url": "https://www.youtube.com/shorts/JdnGMEeDGjQ",
+     "published": "2026-12-15T18:48:07+00:00",
+     "views": 6675,
+     "isShort": true,
+     "date": "2026-12-15",
+     "dateApprox": false
+    },
+    {
+     "id": "-LI-gh0D6vI",
+     "title": "ChatGPT Can Now Control Your Mac by Voice",
+     "url": "https://www.youtube.com/shorts/-LI-gh0D6vI",
+     "published": "2026-12-15T12:00:11+00:00",
+     "views": 18338,
+     "isShort": true,
+     "date": "2026-12-15",
+     "dateApprox": false
+    },
+    {
+     "id": "I_DQY3v5Hfo",
+     "title": "What xQc Gets Right About AI",
+     "url": "https://www.youtube.com/watch?v=I_DQY3v5Hfo",
+     "published": "2026-12-15T06:37:02+00:00",
+     "views": 468574,
+     "isShort": false,
+     "date": "2026-12-15",
+     "dateApprox": false
+    },
+    {
+     "id": "4Zr0Y6hK1TQ",
+     "title": "Is Claude Sabotaging Your Work?",
+     "url": "https://www.youtube.com/shorts/4Zr0Y6hK1TQ",
+     "published": "2026-12-14T22:25:48+00:00",
+     "views": 24826,
+     "isShort": true,
+     "date": "2026-12-14",
+     "dateApprox": false
+    },
+    {
+     "id": "S4__F57bbEg",
+     "title": "What Is an AI Token?",
+     "url": "https://www.youtube.com/shorts/S4__F57bbEg",
+     "published": "2026-12-14T20:31:28+00:00",
+     "views": 9369,
+     "isShort": true,
+     "date": "2026-12-14",
+     "dateApprox": false
+    },
+    {
+     "id": "ykamGE8Eghg",
+     "title": "Anthropic Is WAY Further Ahead Than We Thought",
+     "url": "https://www.youtube.com/watch?v=ykamGE8Eghg",
+     "published": "2026-12-13T20:26:40+00:00",
+     "views": 507573,
+     "isShort": false,
+     "date": "2026-12-13",
+     "dateApprox": false
+    }
+   ]
+  },
+  {
+   "name": "AI Engineer",
+   "handle": "@aiDotEngineer",
+   "group": "Institutions",
+   "lang": "en",
+   "channelId": "UCLKPca3kwwd-B59HNr-_lvA",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "ENfIOhcxbWg",
+     "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+     "published": "2026-12-18T07:55:13.226Z",
+     "views": 12000,
+     "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
+     "isShort": false,
+     "date": "2026-12-18",
+     "dateApprox": true
+    },
+    {
+     "id": "d9EXwn1Eshs",
+     "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+     "published": "2026-12-17T07:55:13.226Z",
+     "views": 12000,
+     "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+     "isShort": false,
+     "date": "2026-12-17",
+     "dateApprox": true
+    },
+    {
+     "id": "5jxA7FRxFso",
+     "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+     "published": "2026-12-17T07:55:13.226Z",
+     "views": 8400,
+     "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+     "isShort": false,
+     "date": "2026-12-17",
+     "dateApprox": true
+    },
+    {
+     "id": "bQp756z71R0",
+     "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+     "published": "2026-12-16T07:55:13.226Z",
+     "views": 23000,
+     "url": "https://www.youtube.com/watch?v=bQp756z71R0",
+     "isShort": false,
+     "date": "2026-12-16",
+     "dateApprox": true
+    },
+    {
+     "id": "8DEN90VhnRo",
+     "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
+     "published": "2026-12-16T07:55:13.227Z",
+     "views": 22000,
+     "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
+     "isShort": false,
+     "date": "2026-12-16",
+     "dateApprox": true
+    },
+    {
+     "id": "jff02Et8VvA",
+     "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
+     "published": "2026-12-15T07:55:13.227Z",
+     "views": 42000,
+     "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
+     "isShort": false,
+     "date": "2026-12-15",
+     "dateApprox": true
+    },
+    {
+     "id": "G5HSZdJKzCQ",
+     "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+     "published": "2026-12-15T07:55:13.227Z",
+     "views": 10000,
+     "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
+     "isShort": false,
+     "date": "2026-12-15",
+     "dateApprox": true
+    },
+    {
+     "id": "TqWEJhxcWzk",
+     "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+     "published": "2026-12-14T07:55:13.227Z",
+     "views": 20000,
+     "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
+     "isShort": false,
+     "date": "2026-12-14",
+     "dateApprox": true
+    },
+    {
+     "id": "8qaJcrhTraA",
+     "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
+     "published": "2026-12-14T07:55:13.227Z",
+     "views": 14000,
+     "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
+     "isShort": false,
+     "date": "2026-12-14",
+     "dateApprox": true
+    },
+    {
+     "id": "UexsaUJzmjg",
+     "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
+     "published": "2026-12-13T07:55:13.227Z",
+     "views": 17000,
+     "url": "https://www.youtube.com/watch?v=UexsaUJzmjg",
+     "isShort": false,
+     "date": "2026-12-13",
+     "dateApprox": true
+    },
+    {
+     "id": "PEkRWqhBbl4",
+     "title": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory",
+     "published": "2026-12-13T07:55:13.227Z",
+     "views": 16000,
+     "url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
+     "isShort": false,
+     "date": "2026-12-13",
+     "dateApprox": true
+    },
+    {
+     "id": "-ZQHi-OiED0",
+     "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
+     "published": "2026-12-12T07:55:13.227Z",
+     "views": 52000,
+     "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0",
+     "isShort": false,
+     "date": "2026-12-12",
+     "dateApprox": true
+    },
+    {
+     "id": "dhlpFrzDyoU",
+     "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
+     "published": "2026-12-12T07:55:13.227Z",
+     "views": 18000,
+     "url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
+     "isShort": false,
+     "date": "2026-12-12",
+     "dateApprox": true
+    },
+    {
+     "id": "4P4T9fvAsmA",
+     "title": "What Your AI Doesn't Know: The Latest Trends in Agent Searches — Jeffrey Pinner, Exa",
+     "published": "2026-12-11T07:55:13.227Z",
+     "views": 23000,
+     "url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
+     "isShort": false,
+     "date": "2026-12-11",
+     "dateApprox": true
+    },
+    {
+     "id": "c3Zw3I_aowU",
+     "title": "Building a Safe Software Factory — Andrew Finch, Sonar",
+     "published": "2026-12-11T07:55:13.227Z",
+     "views": 61000,
+     "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
+     "isShort": false,
+     "date": "2026-12-11",
+     "dateApprox": true
+    },
+    {
+     "id": "G1vNAkHrKIQ",
+     "title": "AFK Engineering (Part 3): Gemini Audio & Live API — Thor Schaeff, Google DeepMind",
+     "published": "2026-12-10T07:55:13.227Z",
+     "views": 11000,
+     "url": "https://www.youtube.com/watch?v=G1vNAkHrKIQ",
+     "isShort": false,
+     "date": "2026-12-10",
+     "dateApprox": true
+    },
+    {
+     "id": "8y9S9nh60zQ",
+     "title": "AFK Engineering (Part 2): Gemini Managed Agents — Philipp Schmid, Google DeepMind",
+     "published": "2026-12-10T07:55:13.227Z",
+     "views": 11000,
+     "url": "https://www.youtube.com/watch?v=8y9S9nh60zQ",
+     "isShort": false,
+     "date": "2026-12-10",
+     "dateApprox": true
+    },
+    {
+     "id": "GURwzKssTnk",
+     "title": "AFK Engineering (Part 1): From Terminal to Remote Agents — Ivan Leo, Google DeepMind",
+     "published": "2026-12-10T07:55:13.228Z",
+     "views": 27000,
+     "url": "https://www.youtube.com/watch?v=GURwzKssTnk",
+     "isShort": false,
+     "date": "2026-12-10",
+     "dateApprox": true
+    },
+    {
+     "id": "8ySD9XA19_Y",
+     "title": "Build Your Own Agent Harness with eve and Vercel — Owen Kephart, Vercel",
+     "published": "2026-12-09T07:55:13.228Z",
+     "views": 23000,
+     "url": "https://www.youtube.com/watch?v=8ySD9XA19_Y",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "1KedACPCONk",
+     "title": "The Rise of the Agent Workforce: Rethinking Agent Infrastructure — Ankit Mathur, Databricks",
+     "published": "2026-12-09T07:55:13.228Z",
+     "views": 24000,
+     "url": "https://www.youtube.com/watch?v=1KedACPCONk",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "AnUH-wLTizU",
+     "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+     "published": "2026-12-08T07:55:13.228Z",
+     "views": 213000,
+     "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+     "isShort": false,
+     "date": "2026-12-08",
+     "dateApprox": true
+    },
+    {
+     "id": "BLXKd0IUqM8",
+     "title": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry",
+     "published": "2026-12-08T07:55:13.228Z",
+     "views": 31000,
+     "url": "https://www.youtube.com/watch?v=BLXKd0IUqM8",
+     "isShort": false,
+     "date": "2026-12-08",
+     "dateApprox": true
+    },
+    {
+     "id": "_uyN-ie7L9g",
+     "title": "Machine Trust — CJ Avilla, Anthropic",
+     "published": "2026-12-07T07:55:13.228Z",
+     "views": 18000,
+     "url": "https://www.youtube.com/watch?v=_uyN-ie7L9g",
+     "isShort": false,
+     "date": "2026-12-07",
+     "dateApprox": true
+    },
+    {
+     "id": "u-Gy1PQ4dYw",
+     "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+     "published": "2026-12-07T07:55:13.228Z",
+     "views": 42000,
+     "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
+     "isShort": false,
+     "date": "2026-12-07",
+     "dateApprox": true
+    },
+    {
+     "id": "QMtY2ZVLyUY",
+     "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+     "published": "2026-12-06T07:55:13.229Z",
+     "views": 35000,
+     "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "JNcLmpm7Gds",
+     "title": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
+     "published": "2026-12-06T07:55:13.229Z",
+     "views": 15000,
+     "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "jluFLznjXSo",
+     "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+     "published": "2026-12-06T07:55:13.229Z",
+     "views": 23000,
+     "url": "https://www.youtube.com/watch?v=jluFLznjXSo",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "OU0iA4Xo3Xw",
+     "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
+     "published": "2026-12-06T07:55:13.229Z",
+     "views": 65000,
+     "url": "https://www.youtube.com/watch?v=OU0iA4Xo3Xw",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "Hs6nyeN5-bw",
+     "title": "Fighting Slop — Ankit Jain, Aviator",
+     "published": "2026-12-06T07:55:13.229Z",
+     "views": 37000,
+     "url": "https://www.youtube.com/watch?v=Hs6nyeN5-bw",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "u97zh6Rx8to",
+     "title": "Should This Merge? — Itamar Friedman, Qodo",
+     "published": "2026-12-06T07:55:13.229Z",
+     "views": 36000,
+     "url": "https://www.youtube.com/watch?v=u97zh6Rx8to",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "IBM Technology",
+   "handle": "@IBMTechnology",
+   "group": "Institutions",
+   "lang": "en",
+   "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "yvkDQRxMd84",
+     "title": "OpenAI's Skydive can run your Mac. Should you let it?",
+     "published": "2026-12-19T07:55:13.715Z",
+     "views": 12000,
+     "url": "https://www.youtube.com/watch?v=yvkDQRxMd84",
+     "isShort": false,
+     "date": "2026-12-19",
+     "dateApprox": true
+    },
+    {
+     "id": "czFRwQSDkgw",
+     "title": "AI Existential Risk: Does Smarter AI Mean Greater Danger?",
+     "published": "2026-12-18T07:55:13.716Z",
+     "views": 38000,
+     "url": "https://www.youtube.com/watch?v=czFRwQSDkgw",
+     "isShort": false,
+     "date": "2026-12-18",
+     "dateApprox": true
+    },
+    {
+     "id": "WL6ADemWSUM",
+     "title": "Will AI invent the next ransomware? An IBM dark web analyst weighs in",
+     "published": "2026-12-17T07:55:13.716Z",
+     "views": 11000,
+     "url": "https://www.youtube.com/watch?v=WL6ADemWSUM",
+     "isShort": false,
+     "date": "2026-12-17",
+     "dateApprox": true
+    },
+    {
+     "id": "K-ZKr2Icgfg",
+     "title": "What Is AI Existential Risk? Can Today’s Safeguards Address It?",
+     "published": "2026-12-16T07:55:13.716Z",
+     "views": 35000,
+     "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
+     "isShort": false,
+     "date": "2026-12-16",
+     "dateApprox": true
+    },
+    {
+     "id": "-Mip_TAht3M",
+     "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
+     "published": "2026-12-15T07:55:13.716Z",
+     "views": 189000,
+     "url": "https://www.youtube.com/watch?v=-Mip_TAht3M",
+     "isShort": false,
+     "date": "2026-12-15",
+     "dateApprox": true
+    },
+    {
+     "id": "8CGOcXDFyls",
+     "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
+     "published": "2026-12-14T07:55:13.716Z",
+     "views": 126000,
+     "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+     "isShort": false,
+     "date": "2026-12-14",
+     "dateApprox": true
+    },
+    {
+     "id": "_Vqvqbg3s9o",
+     "title": "The problem with pausing AI development. Plus, who owns your AI's memory?",
+     "published": "2026-12-12T07:55:13.716Z",
+     "views": 15000,
+     "url": "https://www.youtube.com/watch?v=_Vqvqbg3s9o",
+     "isShort": false,
+     "date": "2026-12-12",
+     "dateApprox": true
+    },
+    {
+     "id": "FjtrS3hzXh0",
+     "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
+     "published": "2026-12-11T07:55:13.716Z",
+     "views": 18000,
+     "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
+     "isShort": false,
+     "date": "2026-12-11",
+     "dateApprox": true
+    },
+    {
+     "id": "_S9hfFa-REU",
+     "title": "Quantum deadlines move up, and AI targets government agencies",
+     "published": "2026-12-10T07:55:13.716Z",
+     "views": 17000,
+     "url": "https://www.youtube.com/watch?v=_S9hfFa-REU",
+     "isShort": false,
+     "date": "2026-12-10",
+     "dateApprox": true
+    },
+    {
+     "id": "jWO6xPTQ2ac",
+     "title": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection & Other AI Debates",
+     "published": "2026-12-09T07:55:13.716Z",
+     "views": 36000,
+     "url": "https://www.youtube.com/watch?v=jWO6xPTQ2ac",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "ueLPr_YjAnY",
+     "title": "DevSecOps for AI Coding Agents: Why Scanning Isn’t Enough",
+     "published": "2026-12-08T07:55:13.716Z",
+     "views": 45000,
+     "url": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
+     "isShort": false,
+     "date": "2026-12-08",
+     "dateApprox": true
+    },
+    {
+     "id": "TmtNq5pELvk",
+     "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+     "published": "2026-12-07T07:55:13.716Z",
+     "views": 123000,
+     "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
+     "isShort": false,
+     "date": "2026-12-07",
+     "dateApprox": true
+    },
+    {
+     "id": "nPVx2GXAG4Y",
+     "title": "The year AI broke math: 2026 in review",
+     "published": "2026-12-06T07:55:13.716Z",
+     "views": 14000,
+     "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "q90cWKfItQU",
+     "title": "7 AI Skills You Actually Need",
+     "published": "2026-12-06T07:55:13.716Z",
+     "views": 713000,
+     "url": "https://www.youtube.com/watch?v=q90cWKfItQU",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "RftbME3RVM4",
+     "title": "Anthropic tests AI's self-control, plus the cyberattacks that weren't",
+     "published": "2026-12-06T07:55:13.716Z",
+     "views": 14000,
+     "url": "https://www.youtube.com/watch?v=RftbME3RVM4",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "j04HOCQgRrA",
+     "title": "Can You Prove What Data Your AI Is Using?",
+     "published": "2026-12-06T07:55:13.716Z",
+     "views": 73000,
+     "url": "https://www.youtube.com/watch?v=j04HOCQgRrA",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "A4mVHSblhXM",
+     "title": "AI Coding Agents: Can You Trust the Code Enough to Ship?",
+     "published": "2026-12-06T07:55:13.716Z",
+     "views": 61000,
+     "url": "https://www.youtube.com/watch?v=A4mVHSblhXM",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "iR4Cy-RURbo",
+     "title": "Why AI Agents Need Sandboxes for Security & Access Control",
+     "published": "2026-12-06T07:55:13.716Z",
+     "views": 68000,
+     "url": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Prompt Engineering",
+   "handle": "@engineerprompt",
+   "group": "Builders",
+   "lang": "en",
+   "channelId": "UCDq7SjbgRKty5TgGafW8Clg",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "-bL153t2U1M",
+     "title": "Build a Real-Time AI Avatar with Gemini 4 + LiveKit",
+     "published": "2026-12-17T07:55:14.199Z",
+     "views": 5900,
+     "url": "https://www.youtube.com/watch?v=-bL153t2U1M",
+     "isShort": false,
+     "date": "2026-12-17",
+     "dateApprox": true
+    },
+    {
+     "id": "WlCz8NFnyM4",
+     "title": "AI Evals Explained: Traces, Error Analysis & LLM Judges",
+     "published": "2026-12-15T07:55:14.199Z",
+     "views": 9500,
+     "url": "https://www.youtube.com/watch?v=WlCz8NFnyM4",
+     "isShort": false,
+     "date": "2026-12-15",
+     "dateApprox": true
+    },
+    {
+     "id": "DaKNvTaKo6U",
+     "title": "Google Just Solved AI Coding's Self-Review Problem?",
+     "published": "2026-12-12T07:55:14.199Z",
+     "views": 18000,
+     "url": "https://www.youtube.com/watch?v=DaKNvTaKo6U",
+     "isShort": false,
+     "date": "2026-12-12",
+     "dateApprox": true
+    },
+    {
+     "id": "X7_rbPb0Zpg",
+     "title": "Google Just Solved AI's Biggest Memory Problem?",
+     "published": "2026-12-09T07:55:14.199Z",
+     "views": 74000,
+     "url": "https://www.youtube.com/watch?v=X7_rbPb0Zpg",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "aMRrKa24V84",
+     "title": "These AI Coding Habits Are Holding Frontier Models Back",
+     "published": "2026-12-08T07:55:14.199Z",
+     "views": 12000,
+     "url": "https://www.youtube.com/watch?v=aMRrKa24V84",
+     "isShort": false,
+     "date": "2026-12-08",
+     "dateApprox": true
+    },
+    {
+     "id": "mvqsiQk5iqQ",
+     "title": "Gemini Neon + Code Mode: 95% Fewer Tokens",
+     "published": "2026-12-06T07:55:14.199Z",
+     "views": 32000,
+     "url": "https://www.youtube.com/watch?v=mvqsiQk5iqQ",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Nick Saraev",
+   "handle": "@nicksaraev",
+   "group": "Builders",
+   "lang": "en",
+   "channelId": "UCbo-KbSjJDG6JWQ_MTZ_rNA",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "C0xtVzL2gpw",
+     "title": "GPT-6.3 Astra Should Have Been Called GPT-7",
+     "published": "2026-12-13T07:55:14.782Z",
+     "views": 85000,
+     "url": "https://www.youtube.com/watch?v=C0xtVzL2gpw",
+     "isShort": false,
+     "date": "2026-12-13",
+     "dateApprox": true
+    },
+    {
+     "id": "DmQOx8Hm9FA",
+     "title": "GPT‑6.3 Astra Might be The Most Powerful Model Ever Released",
+     "published": "2026-12-12T07:55:14.782Z",
+     "views": 234000,
+     "url": "https://www.youtube.com/watch?v=DmQOx8Hm9FA",
+     "isShort": false,
+     "date": "2026-12-12",
+     "dateApprox": true
+    },
+    {
+     "id": "8ng0vpfJ1YU",
+     "title": "9 Cool Nano Banana 3 Demos You MUST Try (no pressure tho)",
+     "published": "2026-12-12T07:55:14.782Z",
+     "views": 42000,
+     "url": "https://www.youtube.com/watch?v=8ng0vpfJ1YU",
+     "isShort": false,
+     "date": "2026-12-12",
+     "dateApprox": true
+    },
+    {
+     "id": "-CpzxgwgSQg",
+     "title": "The World's Shortest Course on Surviving the AI Economy",
+     "published": "2026-12-10T07:55:14.782Z",
+     "views": 125000,
+     "url": "https://www.youtube.com/watch?v=-CpzxgwgSQg",
+     "isShort": false,
+     "date": "2026-12-10",
+     "dateApprox": true
+    },
+    {
+     "id": "5C_l4yBFeq8",
+     "title": "AI Video Editing 1 Hour Course (+ how to make money with it)",
+     "published": "2026-12-06T07:55:14.782Z",
+     "views": 215000,
+     "url": "https://www.youtube.com/watch?v=5C_l4yBFeq8",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "YGg5bBlA5bE",
+     "title": "17 Cool Github Repos You MUST Use in 2027 (no pressure tho)",
+     "published": "2026-12-06T07:55:14.782Z",
+     "views": 130000,
+     "url": "https://www.youtube.com/watch?v=YGg5bBlA5bE",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Codebasics",
+   "handle": "@codebasics",
+   "group": "India",
+   "lang": "en",
+   "channelId": "UCh9nVJoWXmFb7sLApWGcLPQ",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "zOzoy_Pp9Ek",
+     "title": "2027 Layoffs Are Coming. 7 Careers I'd Bet On",
+     "published": "2026-12-19T15:55:15.190Z",
+     "views": 39000,
+     "url": "https://www.youtube.com/watch?v=zOzoy_Pp9Ek",
+     "isShort": false,
+     "date": "2026-12-19",
+     "dateApprox": true
+    },
+    {
+     "id": "cdDLWtGB16M",
+     "title": "AI Engineer Roadmap 2027: I Analysed 1,000+ Real Job Posts",
+     "published": "2026-12-18T07:55:15.190Z",
+     "views": 52000,
+     "url": "https://www.youtube.com/watch?v=cdDLWtGB16M",
+     "isShort": false,
+     "date": "2026-12-18",
+     "dateApprox": true
+    },
+    {
+     "id": "2BkUARkg85Q",
+     "title": "The Data Engineering Project That Gets You Hired | Databricks Lakebase, Lakehouse Tutorial",
+     "published": "2026-12-09T07:55:15.190Z",
+     "views": 26000,
+     "url": "https://www.youtube.com/watch?v=2BkUARkg85Q",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "vpuOkeuCjhU",
+     "title": "How to Manage AI Agents in Production (Databricks Engineer Explains)",
+     "published": "2026-12-06T07:55:15.190Z",
+     "views": 11000,
+     "url": "https://www.youtube.com/watch?v=vpuOkeuCjhU",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "4xUdRSf5Vs0",
+     "title": "Is AI Replacing Data Engineers? A Senior Data Engineer Shows His Workflow",
+     "published": "2026-12-06T07:55:15.190Z",
+     "views": 52000,
+     "url": "https://www.youtube.com/watch?v=4xUdRSf5Vs0",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Y Combinator",
+   "handle": "@ycombinator",
+   "group": "Institutions",
+   "lang": "en",
+   "channelId": "UCcefcZRL2oaA_uBNeo5UOWg",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "cg-hhrSNXtg",
+     "title": "How DoorDash Is Building For The Agentic Era",
+     "published": "2026-12-16T07:55:15.796Z",
+     "views": 23000,
+     "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
+     "isShort": false,
+     "date": "2026-12-16",
+     "dateApprox": true
+    },
+    {
+     "id": "kVrbqGu1NQM",
+     "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+     "published": "2026-12-09T07:55:15.796Z",
+     "views": 28000,
+     "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "JPt21ArQ8Ec",
+     "title": "Robotics Hype vs. Reality | YC Paper Club",
+     "published": "2026-12-08T07:55:15.796Z",
+     "views": 163000,
+     "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
+     "isShort": false,
+     "date": "2026-12-08",
+     "dateApprox": true
+    },
+    {
+     "id": "O2NZbIlHUB4",
+     "title": "Inside The Startup Connecting Bluetooth To Space",
+     "published": "2026-12-06T07:55:15.796Z",
+     "views": 52000,
+     "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "78uR65ljtUU",
+     "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+     "published": "2026-12-06T07:55:15.796Z",
+     "views": 92000,
+     "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "B73FE9Pypt0",
+     "title": "How To Build The Future: Supabase",
+     "published": "2026-12-06T07:55:15.796Z",
+     "views": 29000,
+     "url": "https://www.youtube.com/watch?v=B73FE9Pypt0",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Aish Reganti",
+   "handle": "@aish_reganti",
+   "group": "Builders",
+   "lang": "en",
+   "channelId": "UCf9CdAgj8AHmpMwyoe67w7w",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "KQxY_UnSdYw",
+     "title": "Learn AI System Design Like a GENIUS and Not Waste Time",
+     "published": "2026-12-18T07:55:16.280Z",
+     "views": 30000,
+     "url": "https://www.youtube.com/watch?v=KQxY_UnSdYw",
+     "isShort": false,
+     "date": "2026-12-18",
+     "dateApprox": true
+    },
+    {
+     "id": "OqS8-u-cJ1I",
+     "title": "The Old Way of Building AI Projects Won't Get You Hired in 2027",
+     "published": "2026-12-11T07:55:16.280Z",
+     "views": 48000,
+     "url": "https://www.youtube.com/watch?v=OqS8-u-cJ1I",
+     "isShort": false,
+     "date": "2026-12-11",
+     "dateApprox": true
+    },
+    {
+     "id": "bqDLbT1X9Y4",
+     "title": "Give Me 30 Minutes, I'll Give You 10+ Years of AI Engineering Knowledge",
+     "published": "2026-12-06T07:55:16.280Z",
+     "views": 232000,
+     "url": "https://www.youtube.com/watch?v=bqDLbT1X9Y4",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Theo - t3.gg",
+   "handle": "@t3dotgg",
+   "group": "Explainers",
+   "lang": "en",
+   "channelId": "UCbRP3c757lWg9M-U7TyEkXA",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "XR8DKGE-fMM",
+     "title": "/swarm is amazing (kinda)",
+     "published": "2026-12-19T07:55:16.716Z",
+     "views": 191000,
+     "url": "https://www.youtube.com/watch?v=XR8DKGE-fMM",
+     "isShort": false,
+     "date": "2026-12-19",
+     "dateApprox": true
+    },
+    {
+     "id": "oOSVfJ3PUIs",
+     "title": "My New Favorite Skill Is Effortless",
+     "published": "2026-12-18T07:55:16.716Z",
+     "views": 206000,
+     "url": "https://www.youtube.com/watch?v=oOSVfJ3PUIs",
+     "isShort": false,
+     "date": "2026-12-18",
+     "dateApprox": true
+    },
+    {
+     "id": "B8VvqTBBnYE",
+     "title": "The Last Model Tier List of 2026 (I hope)",
+     "published": "2026-12-17T07:55:16.716Z",
+     "views": 236000,
+     "url": "https://www.youtube.com/watch?v=B8VvqTBBnYE",
+     "isShort": false,
+     "date": "2026-12-17",
+     "dateApprox": true
+    },
+    {
+     "id": "UJMrCTgJi0I",
+     "title": "This Might Change Computers Forever",
+     "published": "2026-12-16T07:55:16.716Z",
+     "views": 389000,
+     "url": "https://www.youtube.com/watch?v=UJMrCTgJi0I",
+     "isShort": false,
+     "date": "2026-12-16",
+     "dateApprox": true
+    },
+    {
+     "id": "yvVo3eq0UKE",
+     "title": "holy sh*t, they're back",
+     "published": "2026-12-12T07:55:16.716Z",
+     "views": 438000,
+     "url": "https://www.youtube.com/watch?v=yvVo3eq0UKE",
+     "isShort": false,
+     "date": "2026-12-12",
+     "dateApprox": true
+    },
+    {
+     "id": "2cVnzx6ztJo",
+     "title": "Google Fixed Your Antigravity Sub (Kinda)",
+     "published": "2026-12-11T07:55:16.716Z",
+     "views": 248000,
+     "url": "https://www.youtube.com/watch?v=2cVnzx6ztJo",
+     "isShort": false,
+     "date": "2026-12-11",
+     "dateApprox": true
+    },
+    {
+     "id": "fpjDwg-1ATA",
+     "title": "I think I'm addicted to Neon",
+     "published": "2026-12-10T07:55:16.716Z",
+     "views": 373000,
+     "url": "https://www.youtube.com/watch?v=fpjDwg-1ATA",
+     "isShort": false,
+     "date": "2026-12-10",
+     "dateApprox": true
+    },
+    {
+     "id": "z2m8RI1upl4",
+     "title": "GPT-6.2 Is Destroying Your Codebase",
+     "published": "2026-12-09T07:55:16.716Z",
+     "views": 219000,
+     "url": "https://www.youtube.com/watch?v=z2m8RI1upl4",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "DkNUoPbqdQ4",
+     "title": "Your prompts should feel delusional",
+     "published": "2026-12-06T07:55:16.716Z",
+     "views": 241000,
+     "url": "https://www.youtube.com/watch?v=DkNUoPbqdQ4",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "jI25v3pp5aY",
+     "title": "So about Antigravity...",
+     "published": "2026-12-06T07:55:16.716Z",
+     "views": 243000,
+     "url": "https://www.youtube.com/watch?v=jI25v3pp5aY",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Krish Naik",
+   "handle": "@krishnaik06",
+   "group": "India",
+   "lang": "en",
+   "channelId": "UCNU_lfiiWBdtULKOw6X0Dig",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "Bolzhwfg0kc",
+     "title": "The New AI SDLC: 6 Stages Every Engineer Must Know in 2027",
+     "published": "2026-12-19T09:55:17.208Z",
+     "views": 24000,
+     "url": "https://www.youtube.com/watch?v=Bolzhwfg0kc",
+     "isShort": false,
+     "date": "2026-12-19",
+     "dateApprox": true
+    },
+    {
+     "id": "OZnmYHJTfno",
+     "title": "AI Forward Deployed Engineer (AI FDE): The Hottest AI Career for 2027 | Role, Skills & Roadmap",
+     "published": "2026-12-18T07:55:17.208Z",
+     "views": 96000,
+     "url": "https://www.youtube.com/watch?v=OZnmYHJTfno",
+     "isShort": false,
+     "date": "2026-12-18",
+     "dateApprox": true
+    },
+    {
+     "id": "Hk_b_OssJ2c",
+     "title": "Open AI Skydive Demo-Time To Work Like Tony Stark",
+     "published": "2026-12-16T07:55:17.208Z",
+     "views": 75000,
+     "url": "https://www.youtube.com/watch?v=Hk_b_OssJ2c",
+     "isShort": false,
+     "date": "2026-12-16",
+     "dateApprox": true
+    },
+    {
+     "id": "8XGcjk6BHqQ",
+     "title": "Why AI System Design Is a MUST-Learn Skill in 2027",
+     "published": "2026-12-11T07:55:17.208Z",
+     "views": 107000,
+     "url": "https://www.youtube.com/watch?v=8XGcjk6BHqQ",
+     "isShort": false,
+     "date": "2026-12-11",
+     "dateApprox": true
+    },
+    {
+     "id": "7lCL2P8krEc",
+     "title": "AI Inference Engineering Explained: What Happens Behind an LLM API Call?",
+     "published": "2026-12-09T07:55:17.208Z",
+     "views": 33000,
+     "url": "https://www.youtube.com/watch?v=7lCL2P8krEc",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "rAKtSB3c1AQ",
+     "title": "What is Harness Engineering? The 8 Components Behind Every Reliable AI Agent",
+     "published": "2026-12-06T07:55:17.208Z",
+     "views": 205000,
+     "url": "https://www.youtube.com/watch?v=rAKtSB3c1AQ",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "6HK7J7HxjJI",
+     "title": "4-AI Safety And LLM Security- Preventing Sensitive Data Leaks",
+     "published": "2026-12-06T07:55:17.208Z",
+     "views": 18000,
+     "url": "https://www.youtube.com/watch?v=6HK7J7HxjJI",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "kV-D4_weW3A",
+     "title": "The 5 Skills That Will Keep You Relevant in the AI Era",
+     "published": "2026-12-06T07:55:17.208Z",
+     "views": 178000,
+     "url": "https://www.youtube.com/watch?v=kV-D4_weW3A",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Cole Medin",
+   "handle": "@ColeMedin",
+   "group": "Builders",
+   "lang": "en",
+   "channelId": "UCMwVTLZIRRUyyVrkjDpn4pA",
+   "ok": true,
+   "via": "rss",
+   "videos": [
+    {
+     "id": "y8nmX6CG4CM",
+     "title": "What It Actually Takes to Succeed With AI in 2027 (Get Ready Now)",
+     "url": "https://www.youtube.com/watch?v=y8nmX6CG4CM",
+     "published": "2026-12-18T16:14:34+00:00",
+     "views": 12253,
+     "isShort": false,
+     "date": "2026-12-18",
+     "dateApprox": false
+    },
+    {
+     "id": "PZLC3WKuvK8",
+     "title": "If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x Faster?",
+     "url": "https://www.youtube.com/watch?v=PZLC3WKuvK8",
+     "published": "2026-12-17T01:00:10+00:00",
+     "views": 7801,
+     "isShort": false,
+     "date": "2026-12-17",
+     "dateApprox": false
+    },
+    {
+     "id": "iUk8zzzqHkU",
+     "title": "You NEED to Stop Using One LLM for All Your AI Coding",
+     "url": "https://www.youtube.com/shorts/iUk8zzzqHkU",
+     "published": "2026-12-16T14:56:28+00:00",
+     "views": 1871,
+     "isShort": true,
+     "date": "2026-12-16",
+     "dateApprox": false
+    },
+    {
+     "id": "doT2Ngir3KA",
+     "title": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
+     "url": "https://www.youtube.com/watch?v=doT2Ngir3KA",
+     "published": "2026-12-15T22:23:26+00:00",
+     "views": 9611,
+     "isShort": false,
+     "date": "2026-12-15",
+     "dateApprox": false
+    },
+    {
+     "id": "hPB0bepJ-pg",
+     "title": "How much would my daily token usage cost in cloud APIs vs running it locally? #ASUS #ProArtP16",
+     "url": "https://www.youtube.com/shorts/hPB0bepJ-pg",
+     "published": "2026-12-15T14:59:33+00:00",
+     "views": 1670,
+     "isShort": true,
+     "date": "2026-12-15",
+     "dateApprox": false
+    },
+    {
+     "id": "X0dchaShHMQ",
+     "title": "How to Run Coding Agents Across a Whole Team",
+     "url": "https://www.youtube.com/shorts/X0dchaShHMQ",
+     "published": "2026-12-14T15:42:33+00:00",
+     "views": 1986,
+     "isShort": true,
+     "date": "2026-12-14",
+     "dateApprox": false
+    },
+    {
+     "id": "TNUPV_hMCo0",
+     "title": "My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)",
+     "url": "https://www.youtube.com/watch?v=TNUPV_hMCo0",
+     "published": "2026-12-11T19:00:07+00:00",
+     "views": 22622,
+     "isShort": false,
+     "date": "2026-12-11",
+     "dateApprox": false
+    },
+    {
+     "id": "pswPMk4qqr4",
+     "title": "Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)",
+     "url": "https://www.youtube.com/watch?v=pswPMk4qqr4",
+     "published": "2026-12-10T01:00:06+00:00",
+     "views": 18771,
+     "isShort": false,
+     "date": "2026-12-10",
+     "dateApprox": false
+    },
+    {
+     "id": "-K91f75tYjU",
+     "title": "Claude Has Outgrown Your Claude Code Setup (Fix This Now)",
+     "url": "https://www.youtube.com/watch?v=-K91f75tYjU",
+     "published": "2026-12-07T23:43:04+00:00",
+     "views": 25749,
+     "isShort": false,
+     "date": "2026-12-07",
+     "dateApprox": false
+    }
+   ]
+  },
+  {
+   "name": "ByteMonk",
+   "handle": "@ByteMonk",
+   "group": "Explainers",
+   "lang": "en",
+   "channelId": "UCzCsyvyrq38R6TnztEzOmgg",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "IVfBkdpDCSQ",
+     "title": "What’s Wrong With Azure? The Real Cause of Microsoft’s Global Outages",
+     "published": "2026-12-17T07:55:18.402Z",
+     "views": 76000,
+     "url": "https://www.youtube.com/watch?v=IVfBkdpDCSQ",
+     "isShort": false,
+     "date": "2026-12-17",
+     "dateApprox": true
+    },
+    {
+     "id": "jskJNnvoRfk",
+     "title": "What Happens When You Compress a File?",
+     "published": "2026-12-12T07:55:18.402Z",
+     "views": 19000,
+     "url": "https://www.youtube.com/watch?v=jskJNnvoRfk",
+     "isShort": false,
+     "date": "2026-12-12",
+     "dateApprox": true
+    },
+    {
+     "id": "V8N_AJjWp94",
+     "title": "Is Amazon Ergo Really Worth It",
+     "published": "2026-12-08T07:55:18.402Z",
+     "views": 33000,
+     "url": "https://www.youtube.com/watch?v=V8N_AJjWp94",
+     "isShort": false,
+     "date": "2026-12-08",
+     "dateApprox": true
+    },
+    {
+     "id": "ohywCdMic6w",
+     "title": "AI vs RSA: Has Encryption Finally Been Broken?",
+     "published": "2026-12-06T07:55:18.402Z",
+     "views": 86000,
+     "url": "https://www.youtube.com/watch?v=ohywCdMic6w",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "0ruLMRFezcQ",
+     "title": "Inside Discord's Backend: How It Actually Scales",
+     "published": "2026-12-06T07:55:18.402Z",
+     "views": 36000,
+     "url": "https://www.youtube.com/watch?v=0ruLMRFezcQ",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Fireship",
+   "handle": "@Fireship",
+   "group": "Explainers",
+   "lang": "en",
+   "channelId": "UCsBjURrPoezykLs9EqgamOA",
+   "ok": true,
+   "via": "rss",
+   "videos": [
+    {
+     "id": "I0wufgGa6VI",
+     "title": "Computers have 11 years left to learn how to count...",
+     "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+     "published": "2026-12-18T17:06:49+00:00",
+     "views": 1325681,
+     "isShort": false,
+     "date": "2026-12-18",
+     "dateApprox": false
+    },
+    {
+     "id": "gDui2Yjezmo",
+     "title": "Jensen's worst month just got even worse...",
+     "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+     "published": "2026-12-16T21:15:00+00:00",
+     "views": 1752264,
+     "isShort": false,
+     "date": "2026-12-16",
+     "dateApprox": false
+    },
+    {
+     "id": "kQf7sUyjQ_o",
+     "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+     "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+     "published": "2026-12-14T17:44:23+00:00",
+     "views": 2472534,
+     "isShort": false,
+     "date": "2026-12-14",
+     "dateApprox": false
+    },
+    {
+     "id": "JQ9DVTD6fGw",
+     "title": "The company that guards your secrets just lost its own...",
+     "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
+     "published": "2026-12-11T18:08:20+00:00",
+     "views": 1689937,
+     "isShort": false,
+     "date": "2026-12-11",
+     "dateApprox": false
+    },
+    {
+     "id": "UiZvk0CbId4",
+     "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+     "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+     "published": "2026-12-09T22:22:11+00:00",
+     "views": 1354800,
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": false
+    },
+    {
+     "id": "ICptdNWO4S0",
+     "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+     "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
+     "published": "2026-12-07T20:21:17+00:00",
+     "views": 1232584,
+     "isShort": false,
+     "date": "2026-12-07",
+     "dateApprox": false
+    }
+   ]
+  },
+  {
+   "name": "Caleb Writes Code",
+   "handle": "@CalebWritesCode",
+   "group": "Builders",
+   "lang": "en",
+   "channelId": "UCuU9jE4MHHEIyYMbDfUPSew",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "PD7CSTQSFI0",
+     "title": "Mistral 5 Nano/Flash explained..",
+     "published": "2026-12-19T07:55:19.328Z",
+     "views": 18000,
+     "url": "https://www.youtube.com/watch?v=PD7CSTQSFI0",
+     "isShort": false,
+     "date": "2026-12-19",
+     "dateApprox": true
+    },
+    {
+     "id": "dPesXIRFC2U",
+     "title": "RSI: Recursive Self-Improvement explained..",
+     "published": "2026-12-19T07:55:19.328Z",
+     "views": 21000,
+     "url": "https://www.youtube.com/watch?v=dPesXIRFC2U",
+     "isShort": false,
+     "date": "2026-12-19",
+     "dateApprox": true
+    },
+    {
+     "id": "_kpG-y6DGWY",
+     "title": "vLLM explained in 14min..",
+     "published": "2026-12-15T07:55:19.328Z",
+     "views": 33000,
+     "url": "https://www.youtube.com/watch?v=_kpG-y6DGWY",
+     "isShort": false,
+     "date": "2026-12-15",
+     "dateApprox": true
+    },
+    {
+     "id": "rUmQxcWlpBk",
+     "title": "AI breaks RSA-2048..?",
+     "published": "2026-12-09T07:55:19.328Z",
+     "views": 22000,
+     "url": "https://www.youtube.com/watch?v=rUmQxcWlpBk",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "qkvfKK3NP8A",
+     "title": "Qwen4-35B explained in 12min..",
+     "published": "2026-12-06T07:55:19.328Z",
+     "views": 60000,
+     "url": "https://www.youtube.com/watch?v=qkvfKK3NP8A",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "NOids3JEzGc",
+     "title": "Riemann Hypothesis solved, but what is it..?",
+     "published": "2026-12-06T07:55:19.328Z",
+     "views": 64000,
+     "url": "https://www.youtube.com/watch?v=NOids3JEzGc",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Sam Witteveen",
+   "handle": "@samwitteveenai",
+   "group": "Builders",
+   "lang": "en",
+   "channelId": "UC55ODQSvARtgSyc8ThfiepQ",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "Q6La0SRb0uA",
+     "title": "Muse Glimmer1.5 - Over 5x Times Better?",
+     "published": "2026-12-19T15:55:19.890Z",
+     "views": 26000,
+     "url": "https://www.youtube.com/watch?v=Q6La0SRb0uA",
+     "isShort": false,
+     "date": "2026-12-19",
+     "dateApprox": true
+    },
+    {
+     "id": "Q9-Jvsr2iJk",
+     "title": "SmolSwarm: A 9B Agent Swarm on One GPU",
+     "published": "2026-12-19T07:55:19.890Z",
+     "views": 68000,
+     "url": "https://www.youtube.com/watch?v=Q9-Jvsr2iJk",
+     "isShort": false,
+     "date": "2026-12-19",
+     "dateApprox": true
+    },
+    {
+     "id": "vhDvDi0n1JM",
+     "title": "Hydra Flash - Perplexity’s New Model & Agent Pattern",
+     "published": "2026-12-18T07:55:19.890Z",
+     "views": 20000,
+     "url": "https://www.youtube.com/watch?v=vhDvDi0n1JM",
+     "isShort": false,
+     "date": "2026-12-18",
+     "dateApprox": true
+    },
+    {
+     "id": "Cnm1S_POLoI",
+     "title": "I Tested the Smartest Small Open Models. One is 3.5x Slower",
+     "published": "2026-12-15T07:55:19.890Z",
+     "views": 21000,
+     "url": "https://www.youtube.com/watch?v=Cnm1S_POLoI",
+     "isShort": false,
+     "date": "2026-12-15",
+     "dateApprox": true
+    },
+    {
+     "id": "63vIoQjWhtM",
+     "title": "HARU-122B - Same Voice AI, 30x Bigger Brain",
+     "published": "2026-12-14T07:55:19.890Z",
+     "views": 23000,
+     "url": "https://www.youtube.com/watch?v=63vIoQjWhtM",
+     "isShort": false,
+     "date": "2026-12-14",
+     "dateApprox": true
+    },
+    {
+     "id": "8YHbaulLXAM",
+     "title": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
+     "published": "2026-12-09T07:55:19.890Z",
+     "views": 89000,
+     "url": "https://www.youtube.com/watch?v=8YHbaulLXAM",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "Fz2aDazr-B4",
+     "title": "Unlimited SVG - Every Line is Code",
+     "published": "2026-12-07T07:55:19.890Z",
+     "views": 228000,
+     "url": "https://www.youtube.com/watch?v=Fz2aDazr-B4",
+     "isShort": false,
+     "date": "2026-12-07",
+     "dateApprox": true
+    },
+    {
+     "id": "ggIiousIwMo",
+     "title": "The Latency Budget - 3 Agent Patterns",
+     "published": "2026-12-06T07:55:19.890Z",
+     "views": 11000,
+     "url": "https://www.youtube.com/watch?v=ggIiousIwMo",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "P2icDBMbn2g",
+     "title": "Nemotron Labs Image: An LLM That Draws Token by Token",
+     "published": "2026-12-06T07:55:19.890Z",
+     "views": 48000,
+     "url": "https://www.youtube.com/watch?v=P2icDBMbn2g",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "awkIEc8nmNs",
+     "title": "Caveling-2-Mini: Half the Inkling Thinking, Twice as Fast",
+     "published": "2026-12-06T07:55:19.890Z",
+     "views": 57000,
+     "url": "https://www.youtube.com/watch?v=awkIEc8nmNs",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "UauJ9ELI0xQ",
+     "title": "SenseNova Loop-9B: The In-Between Looped Model",
+     "published": "2026-12-06T07:55:19.890Z",
+     "views": 42000,
+     "url": "https://www.youtube.com/watch?v=UauJ9ELI0xQ",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Harkirat Singh",
+   "handle": "@harkirat1",
+   "group": "India",
+   "lang": "hi",
+   "channelId": "UCWX0cUR2rZcqKei1Vstww-A",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "G-l9gNeaYY4",
+     "title": "Complete AI Bootcamp - How Language models work under the hood",
+     "published": "2026-12-16T07:55:20.580Z",
+     "views": 56000,
+     "url": "https://www.youtube.com/watch?v=G-l9gNeaYY4",
+     "isShort": false,
+     "date": "2026-12-16",
+     "dateApprox": true
+    },
+    {
+     "id": "T5bkXntVTsE",
+     "title": "I Let 3 AI Models Trade $1,000 Each. Here's What Happened",
+     "published": "2026-12-11T07:55:20.580Z",
+     "views": 59000,
+     "url": "https://www.youtube.com/watch?v=T5bkXntVTsE",
+     "isShort": false,
+     "date": "2026-12-11",
+     "dateApprox": true
+    },
+    {
+     "id": "-nw0zXxzdNM",
+     "title": "Watch me build an AI startup from scratch (and try to sell it)",
+     "published": "2026-12-08T07:55:20.580Z",
+     "views": 94000,
+     "url": "https://www.youtube.com/watch?v=-nw0zXxzdNM",
+     "isShort": false,
+     "date": "2026-12-08",
+     "dateApprox": true
+    },
+    {
+     "id": "b3rI9rCKaU0",
+     "title": "I Trained an Open Source Model in 30 Minutes",
+     "published": "2026-12-06T07:55:20.580Z",
+     "views": 87000,
+     "url": "https://www.youtube.com/watch?v=b3rI9rCKaU0",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "l70fi64ZYuY",
+     "title": "Anthropic's biggest engineering move this year",
+     "published": "2026-12-06T07:55:20.580Z",
+     "views": 95000,
+     "url": "https://www.youtube.com/watch?v=l70fi64ZYuY",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "CodeWithHarry",
+   "handle": "@CodeWithHarry",
+   "group": "India",
+   "lang": "hi",
+   "channelId": "UCeVMnSShP_Iviwkknt83cww",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "RfoCuO3-wlM",
+     "title": "DSA vs AI in 2027: The Brutal Truth Nobody Tells You",
+     "published": "2026-12-13T07:55:21.288Z",
+     "views": 859000,
+     "url": "https://www.youtube.com/watch?v=RfoCuO3-wlM",
+     "isShort": false,
+     "date": "2026-12-13",
+     "dateApprox": true
+    },
+    {
+     "id": "FGSx2D_kigk",
+     "title": "I Built a 24/7 AI Video Editor (Full Step-by-Step Setup)",
+     "published": "2026-12-09T07:55:21.288Z",
+     "views": 512000,
+     "url": "https://www.youtube.com/watch?v=FGSx2D_kigk",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "CLn76c8ESq4",
+     "title": "All AI Concepts in One Video (Animated) | Zero to Transformers & LLMs",
+     "published": "2026-12-06T07:55:21.288Z",
+     "views": 664000,
+     "url": "https://www.youtube.com/watch?v=CLn76c8ESq4",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "Two Minute Papers",
+   "handle": "@TwoMinutePapers",
+   "group": "Explainers",
+   "lang": "en",
+   "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+   "ok": true,
+   "via": "page",
+   "videos": [
+    {
+     "id": "WsdgTvE8N4A",
+     "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+     "published": "2026-12-17T07:55:21.809Z",
+     "views": 384000,
+     "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+     "isShort": false,
+     "date": "2026-12-17",
+     "dateApprox": true
+    },
+    {
+     "id": "OvlxQGTuwow",
+     "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+     "published": "2026-12-16T07:55:21.809Z",
+     "views": 245000,
+     "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+     "isShort": false,
+     "date": "2026-12-16",
+     "dateApprox": true
+    },
+    {
+     "id": "pcAHBLaR3jY",
+     "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+     "published": "2026-12-15T07:55:21.809Z",
+     "views": 212000,
+     "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+     "isShort": false,
+     "date": "2026-12-15",
+     "dateApprox": true
+    },
+    {
+     "id": "BsfkD3cw1fU",
+     "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+     "published": "2026-12-11T07:55:21.809Z",
+     "views": 337000,
+     "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+     "isShort": false,
+     "date": "2026-12-11",
+     "dateApprox": true
+    },
+    {
+     "id": "9cAkSBXcPUk",
+     "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+     "published": "2026-12-09T07:55:21.809Z",
+     "views": 401000,
+     "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+     "isShort": false,
+     "date": "2026-12-09",
+     "dateApprox": true
+    },
+    {
+     "id": "rQktQuQajV0",
+     "title": "Claude’s New Discovery Is Not What You Think",
+     "published": "2026-12-06T07:55:21.809Z",
+     "views": 255000,
+     "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    },
+    {
+     "id": "qDpU-JsDfz4",
+     "title": "DeepMind Just Showed Us What AI Was Made For",
+     "published": "2026-12-06T07:55:21.809Z",
+     "views": 203000,
+     "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+     "isShort": false,
+     "date": "2026-12-06",
+     "dateApprox": true
+    }
+   ]
+  },
+  {
+   "name": "AI Explained",
+   "handle": "@aiexplained-official",
+   "group": "Explainers",
+   "lang": "en",
+   "channelId": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+   "ok": true,
+   "via": "rss",
+   "videos": [
+    {
+     "id": "7GZkLqD6qJg",
+     "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+     "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+     "published": "2026-12-17T18:39:07+00:00",
+     "views": 284155,
+     "isShort": false,
+     "date": "2026-12-17",
+     "dateApprox": false
+    },
+    {
+     "id": "S402tNrNeg4",
+     "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+     "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+     "published": "2026-12-07T15:40:40+00:00",
+     "views": 144905,
+     "isShort": false,
+     "date": "2026-12-07",
+     "dateApprox": false
+    }
+   ]
+  }
+ ]
+}

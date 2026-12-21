@@ -1,0 +1,242 @@
+[
+ {
+  "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+  "url": "https://huggingface.co/papers/2612.29558",
+  "upvotes": 3,
+  "summary": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh vertices or 3D Gaussians. We introduce ActionMeshV2, which animates a given 3D asset to follow the motion of a video, by building on generic VecS"
+ },
+ {
+  "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+  "url": "https://huggingface.co/papers/2612.31059",
+  "upvotes": 1,
+  "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes "
+ },
+ {
+  "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+  "url": "https://huggingface.co/papers/2612.31262",
+  "upvotes": 28,
+  "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D r"
+ },
+ {
+  "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+  "url": "https://huggingface.co/papers/2612.30758",
+  "upvotes": 15,
+  "summary": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousa"
+ },
+ {
+  "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+  "url": "https://huggingface.co/papers/2612.28879",
+  "upvotes": 20,
+  "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited"
+ },
+ {
+  "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+  "url": "https://huggingface.co/papers/2612.30884",
+  "upvotes": 0,
+  "summary": "Advertisers sometimes refer to a campaign by an account they no longer use. Our support assistant needs the old account ID to find the campaign, but recommending that account would be a mistake. We deployed a long-term memory system that distinguishes additions from replacements at write time. It keeps superseded records searchable and links them to their successors, so a query mentioning an old I"
+ },
+ {
+  "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+  "url": "https://huggingface.co/papers/2612.31363",
+  "upvotes": 35,
+  "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA"
+ },
+ {
+  "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+  "url": "https://huggingface.co/papers/2612.28220",
+  "upvotes": 1,
+  "summary": "Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems driving accuracy gains are largely distinct from those driving token savings, and that a common evaluation practice obscures this split: reusing a baseline response to both group problems by budget exhaustion and score accuracy adds a within-baseline te"
+ },
+ {
+  "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+  "url": "https://huggingface.co/papers/2612.27680",
+  "upvotes": 0,
+  "summary": "Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as an independent request, causing redundant prefill of the shared context, and accelerating redundant d"
+ },
+ {
+  "title": "Demystifying Thinking With Images",
+  "url": "https://huggingface.co/papers/2612.12272",
+  "upvotes": 24,
+  "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improve"
+ },
+ {
+  "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+  "url": "https://huggingface.co/papers/2612.29867",
+  "upvotes": 1,
+  "summary": "We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch's objective to its "
+ },
+ {
+  "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+  "url": "https://huggingface.co/papers/2612.30448",
+  "upvotes": 12,
+  "summary": "Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics, adds deployment overhead, and relies on lossy fixed-resolution representations. In this work, we propose PITA, a unified"
+ },
+ {
+  "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+  "url": "https://huggingface.co/papers/2612.19738",
+  "upvotes": 0,
+  "summary": "Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to building these scene replicas by combining visual observation, code generation, and tool use. A useful scene replica requires not only 3D/4D visual fidelity, but also faithful responses to new inputs and re"
+ },
+ {
+  "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+  "url": "https://huggingface.co/papers/2612.29491",
+  "upvotes": 21,
+  "summary": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observati"
+ },
+ {
+  "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+  "url": "https://huggingface.co/papers/2612.22483",
+  "upvotes": 1,
+  "summary": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-MapX, a robot-use agent whose perception, planning and manipulation share one state: a metric 3D point cloud built online from RGB wrist-camera m"
+ },
+ {
+  "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+  "url": "https://huggingface.co/papers/2612.10994",
+  "upvotes": 40,
+  "summary": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new "
+ },
+ {
+  "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+  "url": "https://huggingface.co/papers/2612.20556",
+  "upvotes": 8,
+  "summary": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correc"
+ },
+ {
+  "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+  "url": "https://huggingface.co/papers/2612.28863",
+  "upvotes": 27,
+  "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and sing"
+ },
+ {
+  "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+  "url": "https://huggingface.co/papers/2612.30215",
+  "upvotes": 2,
+  "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation ta"
+ },
+ {
+  "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+  "url": "https://huggingface.co/papers/2612.11317",
+  "upvotes": 12,
+  "summary": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acid"
+ },
+ {
+  "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+  "url": "https://huggingface.co/papers/2612.23707",
+  "upvotes": 2,
+  "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout trainin"
+ },
+ {
+  "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+  "url": "https://huggingface.co/papers/2612.22924",
+  "upvotes": 3,
+  "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so th"
+ },
+ {
+  "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+  "url": "https://huggingface.co/papers/2612.27739",
+  "upvotes": 1,
+  "summary": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract fie"
+ },
+ {
+  "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+  "url": "https://huggingface.co/papers/2612.28290",
+  "upvotes": 14,
+  "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improve"
+ },
+ {
+  "title": "Benchmarking Embodied Fluid Intelligence",
+  "url": "https://huggingface.co/papers/2612.29393",
+  "upvotes": 12,
+  "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privilege"
+ },
+ {
+  "title": "FEAL: The First Exam for Agentic Laboratories",
+  "url": "https://huggingface.co/papers/2612.25628",
+  "upvotes": 54,
+  "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the"
+ },
+ {
+  "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+  "url": "https://huggingface.co/papers/2612.29367",
+  "upvotes": 5,
+  "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld,"
+ },
+ {
+  "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+  "url": "https://huggingface.co/papers/2612.28528",
+  "upvotes": 8,
+  "summary": "Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models lea"
+ },
+ {
+  "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+  "url": "https://huggingface.co/papers/2612.28106",
+  "upvotes": 4,
+  "summary": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded architecture, where an automatic speech recognition (ASR) model transcribes the speech to text, and"
+ },
+ {
+  "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+  "url": "https://huggingface.co/papers/2612.29445",
+  "upvotes": 12,
+  "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stic"
+ },
+ {
+  "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+  "url": "https://huggingface.co/papers/2612.28814",
+  "upvotes": 4,
+  "summary": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user interests. To address this gap, we present FaithProfile-Bench, an evidence-grounded benchmark for eval"
+ },
+ {
+  "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+  "url": "https://huggingface.co/papers/2612.28817",
+  "upvotes": 89,
+  "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 va"
+ },
+ {
+  "title": "Joint Discrete Diffusion",
+  "url": "https://huggingface.co/papers/2612.29437",
+  "upvotes": 5,
+  "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model"
+ },
+ {
+  "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+  "url": "https://huggingface.co/papers/2612.28870",
+  "upvotes": 2,
+  "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained visual encoder for 4D perception and roll it forward to generate diverse futures. From the predicted latents, we decode "
+ },
+ {
+  "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+  "url": "https://huggingface.co/papers/2612.27545",
+  "upvotes": 3,
+  "summary": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals). We present ULoC (Unified Ladder of Causation), a "
+ },
+ {
+  "title": "AMoMo: The Future as a Query for World Motion Models",
+  "url": "https://huggingface.co/papers/2612.29449",
+  "upvotes": 2,
+  "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed fram"
+ },
+ {
+  "title": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
+  "url": "https://huggingface.co/papers/2612.23820",
+  "upvotes": 1,
+  "summary": "Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a rotation-aware deep homography estimator whose architecture tolerates heading errors on low-contrast, textureless terrain"
+ },
+ {
+  "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+  "url": "https://huggingface.co/papers/2612.23279",
+  "upvotes": 104,
+  "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public"
+ },
+ {
+  "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+  "url": "https://huggingface.co/papers/2612.29327",
+  "upvotes": 4,
+  "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for t"
+ },
+ {
+  "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+  "url": "https://huggingface.co/papers/2612.28044",
+  "upvotes": 9,
+  "summary": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often couple interaction control flow to a specific harness or execution backend and retain only task-level o"
+ }
+]

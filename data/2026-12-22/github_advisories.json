@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-g2p2-75pc-2pm6",
+  "cve": "CVE-2026-149638",
+  "severity": "high",
+  "summary": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+  "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+  "published": "2026-12-22T00:58:44Z"
+ },
+ {
+  "id": "GHSA-rr9w-vmjp-9cg9",
+  "cve": "CVE-2026-137940",
+  "severity": "medium",
+  "summary": "Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+  "url": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9",
+  "published": "2026-12-22T00:26:04Z"
+ },
+ {
+  "id": "GHSA-q4r3-45q2-2846",
+  "cve": "CVE-2026-149639",
+  "severity": "low",
+  "summary": "Vaadin Flow allows forged JavaScript parameter types and cross-site scripting",
+  "url": "https://github.com/advisories/GHSA-q4r3-45q2-2846",
+  "published": "2026-12-22T00:23:56Z"
+ },
+ {
+  "id": "GHSA-hcrc-q55c-m29x",
+  "cve": "CVE-2026-120326",
+  "severity": "low",
+  "summary": "Vaadin Flow allows Content-Disposition parameter injection through download filenames",
+  "url": "https://github.com/advisories/GHSA-hcrc-q55c-m29x",
+  "published": "2026-12-22T00:15:37Z"
+ },
+ {
+  "id": "GHSA-cfx6-c7xx-c77g",
+  "cve": "CVE-2026-107588",
+  "severity": "low",
+  "summary": "Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
+  "url": "https://github.com/advisories/GHSA-cfx6-c7xx-c77g",
+  "published": "2026-12-22T00:15:23Z"
+ },
+ {
+  "id": "GHSA-jqc8-qjfv-5m6r",
+  "cve": "CVE-2026-149205",
+  "severity": "high",
+  "summary": "numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+  "url": "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r",
+  "published": "2026-12-21T22:57:01Z"
+ },
+ {
+  "id": "GHSA-8g3h-c45c-7pg3",
+  "cve": "CVE-2026-145573",
+  "severity": "low",
+  "summary": "ultrajson leaks objects returned by a recursive `default` handler",
+  "url": "https://github.com/advisories/GHSA-8g3h-c45c-7pg3",
+  "published": "2026-12-21T22:56:07Z"
+ },
+ {
+  "id": "GHSA-5v8x-rm7w-m4c7",
+  "cve": "CVE-2026-134166",
+  "severity": "low",
+  "summary": "probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+  "url": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7",
+  "published": "2026-12-21T22:55:17Z"
+ },
+ {
+  "id": "GHSA-7pqp-3q23-mwr8",
+  "cve": "CVE-2026-134165",
+  "severity": "low",
+  "summary": "probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+  "url": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8",
+  "published": "2026-12-21T22:55:04Z"
+ },
+ {
+  "id": "GHSA-gvwc-5hr5-44p8",
+  "cve": "CVE-2026-134164",
+  "severity": "high",
+  "summary": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+  "url": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8",
+  "published": "2026-12-21T22:54:31Z"
+ },
+ {
+  "id": "GHSA-xfv2-cqh5-2wc4",
+  "cve": "CVE-2026-110803",
+  "severity": "high",
+  "summary": "Vaadin Framework 8 session lock leak allows denial of service",
+  "url": "https://github.com/advisories/GHSA-xfv2-cqh5-2wc4",
+  "published": "2026-12-21T22:42:02Z"
+ },
+ {
+  "id": "GHSA-r9w7-75q6-r884",
+  "cve": "CVE-2026-137058",
+  "severity": "medium",
+  "summary": "cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
+  "url": "https://github.com/advisories/GHSA-r9w7-75q6-r884",
+  "published": "2026-12-21T22:41:27Z"
+ },
+ {
+  "id": "GHSA-7cfq-22r6-qp73",
+  "cve": "CVE-2026-92543",
+  "severity": "high",
+  "summary": "Docker Engine insecure-registry fallback via malicious DNS responses",
+  "url": "https://github.com/advisories/GHSA-7cfq-22r6-qp73",
+  "published": "2026-12-21T22:36:26Z"
+ },
+ {
+  "id": "GHSA-f763-mv98-7rv9",
+  "cve": "CVE-2026-139877",
+  "severity": "high",
+  "summary": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+  "url": "https://github.com/advisories/GHSA-f763-mv98-7rv9",
+  "published": "2026-12-21T19:32:13Z"
+ },
+ {
+  "id": "GHSA-22pj-m7g6-rh43",
+  "cve": "CVE-2026-59182",
+  "severity": "medium",
+  "summary": "ShellHub passes untrusted environment variables into SSH sessions",
+  "url": "https://github.com/advisories/GHSA-22pj-m7g6-rh43",
+  "published": "2026-12-21T15:02:00Z"
+ },
+ {
+  "id": "GHSA-v4w4-w6jm-frqw",
+  "cve": "CVE-2024-52808",
+  "severity": "medium",
+  "summary": "Minder emails have HTML injection through organization names",
+  "url": "https://github.com/advisories/GHSA-v4w4-w6jm-frqw",
+  "published": "2026-12-21T15:00:42Z"
+ },
+ {
+  "id": "GHSA-4j9p-q6f9-vmwg",
+  "cve": "CVE-2026-136173",
+  "severity": "low",
+  "summary": "Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+  "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+  "published": "2026-12-18T23:21:04Z"
+ },
+ {
+  "id": "GHSA-25pm-c39m-65gr",
+  "cve": "CVE-2026-120350",
+  "severity": "medium",
+  "summary": "Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+  "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
+  "published": "2026-12-18T23:19:33Z"
+ },
+ {
+  "id": "GHSA-gw7g-m6j7-48mw",
+  "cve": "CVE-2026-110737",
+  "severity": "low",
+  "summary": "Vaadin Flow push endpoint permits cross-origin reads",
+  "url": "https://github.com/advisories/GHSA-gw7g-m6j7-48mw",
+  "published": "2026-12-18T23:17:25Z"
+ },
+ {
+  "id": "GHSA-r86g-382c-jjp2",
+  "cve": "CVE-2026-34583",
+  "severity": "high",
+  "summary": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+  "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
+  "published": "2026-12-18T23:13:21Z"
+ },
+ {
+  "id": "GHSA-gwfx-7pfc-xg68",
+  "cve": "CVE-2026-91860",
+  "severity": "medium",
+  "summary": "Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+  "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
+  "published": "2026-12-18T21:45:35Z"
+ },
+ {
+  "id": "GHSA-7574-87vg-px7c",
+  "cve": "CVE-2026-93547",
+  "severity": "medium",
+  "summary": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+  "url": "https://github.com/advisories/GHSA-7574-87vg-px7c",
+  "published": "2026-12-18T20:51:46Z"
+ },
+ {
+  "id": "GHSA-m257-f4fp-gr9f",
+  "cve": "CVE-2026-61657",
+  "severity": "high",
+  "summary": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
+  "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f",
+  "published": "2026-12-18T19:21:17Z"
+ },
+ {
+  "id": "GHSA-w2xj-4v44-6rqr",
+  "cve": null,
+  "severity": "high",
+  "summary": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+  "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
+  "published": "2026-12-18T17:58:43Z"
+ },
+ {
+  "id": "GHSA-fv8q-rwj8-2c55",
+  "cve": null,
+  "severity": "medium",
+  "summary": "OpenRemote: Cross-Realm Syslog Information Disclosure",
+  "url": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55",
+  "published": "2026-12-18T17:52:45Z"
+ },
+ {
+  "id": "GHSA-5948-5q78-cvg6",
+  "cve": null,
+  "severity": "high",
+  "summary": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+  "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
+  "published": "2026-12-18T17:39:45Z"
+ },
+ {
+  "id": "GHSA-w8m6-r35w-9xrq",
+  "cve": "CVE-2026-59872",
+  "severity": "high",
+  "summary": "baserCMS Admin API SQL injection via unvalidated query conditions",
+  "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
+  "published": "2026-12-17T22:23:37Z"
+ },
+ {
+  "id": "GHSA-x786-6gw9-p85p",
+  "cve": "CVE-2026-143945",
+  "severity": "critical",
+  "summary": "Node.js: V8's JSON parser has a use-after-free",
+  "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
+  "published": "2026-12-17T21:34:47Z"
+ },
+ {
+  "id": "GHSA-v8x5-rchq-jr47",
+  "cve": "CVE-2026-68540",
+  "severity": "high",
+  "summary": "fulgur denial of service via quadratic style processing",
+  "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
+  "published": "2026-12-17T20:43:17Z"
+ },
+ {
+  "id": "GHSA-fr98-mjq9-7jmj",
+  "cve": null,
+  "severity": "medium",
+  "summary": "AVideo: SSRF in encoder URL fetch after incomplete fix",
+  "url": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj",
+  "published": "2026-12-17T19:45:26Z"
+ },
+ {
+  "id": "GHSA-rhpm-4qpj-gpx6",
+  "cve": null,
+  "severity": "medium",
+  "summary": "Graby: Stored cross-site scripting via ineffective HTML sanitization",
+  "url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6",
+  "published": "2026-12-17T19:38:15Z"
+ },
+ {
+  "id": "GHSA-qc22-rmgc-vg94",
+  "cve": "CVE-2026-133968",
+  "severity": "critical",
+  "summary": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+  "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+  "published": "2026-12-16T21:47:55Z"
+ },
+ {
+  "id": "GHSA-v267-gpq6-pvhv",
+  "cve": "CVE-2026-59719",
+  "severity": "high",
+  "summary": "vllm: Oversized images can exhaust server memory and disrupt service",
+  "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+  "published": "2026-12-16T18:30:48Z"
+ },
+ {
+  "id": "GHSA-984c-w4rc-mv87",
+  "cve": "CVE-2026-59718",
+  "severity": "medium",
+  "summary": "vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+  "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+  "published": "2026-12-16T18:29:17Z"
+ },
+ {
+  "id": "GHSA-jrxx-w2m8-5hf5",
+  "cve": "CVE-2026-69209",
+  "severity": "high",
+  "summary": "http4s: Unbounded WebSocket message buffering enables denial of service",
+  "url": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
+  "published": "2026-12-16T18:24:14Z"
+ },
+ {
+  "id": "GHSA-p4f5-76q4-ffq7",
+  "cve": "CVE-2026-140097",
+  "severity": "critical",
+  "summary": "Vite: Network-exposed development server permits remote code execution",
+  "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+  "published": "2026-12-16T17:26:37Z"
+ },
+ {
+  "id": "GHSA-6jjj-57g2-ph6c",
+  "cve": null,
+  "severity": "medium",
+  "summary": "go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
+  "url": "https://github.com/advisories/GHSA-6jjj-57g2-ph6c",
+  "published": "2026-12-15T22:28:04Z"
+ },
+ {
+  "id": "GHSA-rfgr-cjwv-66j6",
+  "cve": "CVE-2026-137201",
+  "severity": "medium",
+  "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+  "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+  "published": "2026-12-15T21:16:58Z"
+ },
+ {
+  "id": "GHSA-9q2g-22gh-hmgg",
+  "cve": "CVE-2026-69154",
+  "severity": "high",
+  "summary": "Coder VS Code extension allowed workspace settings to trigger command execution",
+  "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
+  "published": "2026-12-15T21:12:36Z"
+ },
+ {
+  "id": "GHSA-c59h-fq4p-r36r",
+  "cve": "CVE-2026-56810",
+  "severity": "high",
+  "summary": "Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
+  "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r",
+  "published": "2026-12-15T19:43:57Z"
+ }
+]

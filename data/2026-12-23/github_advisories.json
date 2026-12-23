@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-4pqj-3c56-5fqq",
+  "cve": "CVE-2026-59261",
+  "severity": "high",
+  "summary": "OpenClaw : Workspace dotenv files could override provider credentials",
+  "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
+  "published": "2026-12-22T22:46:54Z"
+ },
+ {
+  "id": "GHSA-crg9-c62w-j2p5",
+  "cve": "CVE-2026-100597",
+  "severity": "high",
+  "summary": "OpenClaw : OpenShell filesystem mutations could race path validation",
+  "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
+  "published": "2026-12-22T22:46:23Z"
+ },
+ {
+  "id": "GHSA-q9j5-4xr6-xqqw",
+  "cve": "CVE-2026-100593",
+  "severity": "medium",
+  "summary": "OpenClaw: Group activation changes could omit owner authorization",
+  "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
+  "published": "2026-12-22T22:45:48Z"
+ },
+ {
+  "id": "GHSA-8xxh-v4vc-qvm4",
+  "cve": "CVE-2026-100580",
+  "severity": "high",
+  "summary": "OpenClaw : Cron tool could accept mixed-case command payloads",
+  "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+  "published": "2026-12-22T22:45:16Z"
+ },
+ {
+  "id": "GHSA-4wvr-f35r-f8w4",
+  "cve": "CVE-2026-100579",
+  "severity": "high",
+  "summary": "OpenClaw : message.action could trust spoofed requester provenance",
+  "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
+  "published": "2026-12-22T22:44:44Z"
+ },
+ {
+  "id": "GHSA-72p2-79fg-pvph",
+  "cve": "CVE-2026-100574",
+  "severity": "medium",
+  "summary": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+  "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
+  "published": "2026-12-22T22:44:16Z"
+ },
+ {
+  "id": "GHSA-5mrc-77hj-xjxv",
+  "cve": "CVE-2026-100570",
+  "severity": "high",
+  "summary": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+  "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
+  "published": "2026-12-22T22:43:47Z"
+ },
+ {
+  "id": "GHSA-26xg-pprf-xrpv",
+  "cve": "CVE-2026-150361",
+  "severity": "high",
+  "summary": "zeep: XML Signature Wrapping in WS-Security signature verification",
+  "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
+  "published": "2026-12-22T19:48:55Z"
+ },
+ {
+  "id": "GHSA-67qx-9g9r-35qr",
+  "cve": "CVE-2026-145164",
+  "severity": "high",
+  "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+  "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
+  "published": "2026-12-22T19:48:52Z"
+ },
+ {
+  "id": "GHSA-5hp9-7522-fv96",
+  "cve": "CVE-2026-129313",
+  "severity": "medium",
+  "summary": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+  "url": "https://github.com/advisories/GHSA-5hp9-7522-fv96",
+  "published": "2026-12-22T19:48:45Z"
+ },
+ {
+  "id": "GHSA-8g6g-w2rq-xcmc",
+  "cve": "CVE-2026-145156",
+  "severity": "medium",
+  "summary": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+  "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
+  "published": "2026-12-22T19:47:59Z"
+ },
+ {
+  "id": "GHSA-97x5-8pm7-xfp7",
+  "cve": "CVE-2026-102648",
+  "severity": "medium",
+  "summary": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+  "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7",
+  "published": "2026-12-22T19:47:34Z"
+ },
+ {
+  "id": "GHSA-xq25-2x9w-94w9",
+  "cve": "CVE-2026-102689",
+  "severity": "medium",
+  "summary": "OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
+  "url": "https://github.com/advisories/GHSA-xq25-2x9w-94w9",
+  "published": "2026-12-22T19:47:24Z"
+ },
+ {
+  "id": "GHSA-qcqm-7432-wg7r",
+  "cve": "CVE-2026-104878",
+  "severity": "high",
+  "summary": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
+  "url": "https://github.com/advisories/GHSA-qcqm-7432-wg7r",
+  "published": "2026-12-22T19:47:08Z"
+ },
+ {
+  "id": "GHSA-6jpj-522x-53vv",
+  "cve": "CVE-2026-104197",
+  "severity": "medium",
+  "summary": "OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
+  "url": "https://github.com/advisories/GHSA-6jpj-522x-53vv",
+  "published": "2026-12-22T19:46:35Z"
+ },
+ {
+  "id": "GHSA-q57w-g8rw-8595",
+  "cve": "CVE-2026-86600",
+  "severity": "high",
+  "summary": "Snowflake drivers: Workload identity attestation generated before login host validation",
+  "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595",
+  "published": "2026-12-22T19:45:53Z"
+ },
+ {
+  "id": "GHSA-28q5-j9qm-gx35",
+  "cve": "CVE-2026-149154",
+  "severity": "medium",
+  "summary": "NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
+  "url": "https://github.com/advisories/GHSA-28q5-j9qm-gx35",
+  "published": "2026-12-22T19:45:23Z"
+ },
+ {
+  "id": "GHSA-m62h-gqp7-9jrw",
+  "cve": "CVE-2026-77565",
+  "severity": "low",
+  "summary": "DevGuard may allow adding arbitrary users to an organization without their consent",
+  "url": "https://github.com/advisories/GHSA-m62h-gqp7-9jrw",
+  "published": "2026-12-22T19:45:14Z"
+ },
+ {
+  "id": "GHSA-x439-jhfh-v9x2",
+  "cve": "CVE-2026-102343",
+  "severity": "high",
+  "summary": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+  "url": "https://github.com/advisories/GHSA-x439-jhfh-v9x2",
+  "published": "2026-12-22T19:44:50Z"
+ },
+ {
+  "id": "GHSA-qq8c-fch4-cxq7",
+  "cve": "CVE-2026-102288",
+  "severity": "high",
+  "summary": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
+  "url": "https://github.com/advisories/GHSA-qq8c-fch4-cxq7",
+  "published": "2026-12-22T19:44:39Z"
+ },
+ {
+  "id": "GHSA-cj6c-8r52-wgg4",
+  "cve": "CVE-2026-97386",
+  "severity": "critical",
+  "summary": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+  "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4",
+  "published": "2026-12-22T19:44:18Z"
+ },
+ {
+  "id": "GHSA-38q3-4r84-crr8",
+  "cve": "CVE-2026-97385",
+  "severity": "medium",
+  "summary": "AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
+  "url": "https://github.com/advisories/GHSA-38q3-4r84-crr8",
+  "published": "2026-12-22T19:43:09Z"
+ },
+ {
+  "id": "GHSA-qmjv-pqjf-57mh",
+  "cve": "CVE-2026-97384",
+  "severity": "low",
+  "summary": "AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
+  "url": "https://github.com/advisories/GHSA-qmjv-pqjf-57mh",
+  "published": "2026-12-22T19:41:39Z"
+ },
+ {
+  "id": "GHSA-56qh-7rgp-wfgr",
+  "cve": "CVE-2026-85735",
+  "severity": "high",
+  "summary": "mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+  "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr",
+  "published": "2026-12-22T19:41:25Z"
+ },
+ {
+  "id": "GHSA-q49f-qmq2-hgc9",
+  "cve": "CVE-2026-63488",
+  "severity": "high",
+  "summary": "OpenAM: Pre-authentication LDAP injection (certificate authentication)",
+  "url": "https://github.com/advisories/GHSA-q49f-qmq2-hgc9",
+  "published": "2026-12-22T19:40:30Z"
+ },
+ {
+  "id": "GHSA-vm58-h4v3-qw6w",
+  "cve": "CVE-2026-63487",
+  "severity": "high",
+  "summary": "OpenAM: LDAP injection in entitlement REST API",
+  "url": "https://github.com/advisories/GHSA-vm58-h4v3-qw6w",
+  "published": "2026-12-22T19:40:22Z"
+ },
+ {
+  "id": "GHSA-4cw7-9wf6-5536",
+  "cve": "CVE-2026-63485",
+  "severity": "medium",
+  "summary": "OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
+  "url": "https://github.com/advisories/GHSA-4cw7-9wf6-5536",
+  "published": "2026-12-22T19:40:07Z"
+ },
+ {
+  "id": "GHSA-g499-5qm8-4grm",
+  "cve": "CVE-2026-63484",
+  "severity": "medium",
+  "summary": "OpenAM has stored SSRF via entitlement listener registration",
+  "url": "https://github.com/advisories/GHSA-g499-5qm8-4grm",
+  "published": "2026-12-22T19:39:42Z"
+ },
+ {
+  "id": "GHSA-f4gj-9m66-8rcx",
+  "cve": "CVE-2026-63468",
+  "severity": "critical",
+  "summary": "OpenAM has remote code execution via XACML policy import",
+  "url": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx",
+  "published": "2026-12-22T19:38:36Z"
+ },
+ {
+  "id": "GHSA-7c7p-4mff-c9vg",
+  "cve": "CVE-2026-63467",
+  "severity": "medium",
+  "summary": "OpenAM has SSRF in OIDC dynamic client registration",
+  "url": "https://github.com/advisories/GHSA-7c7p-4mff-c9vg",
+  "published": "2026-12-22T19:38:13Z"
+ },
+ {
+  "id": "GHSA-w858-46wv-v45w",
+  "cve": "CVE-2026-63463",
+  "severity": "high",
+  "summary": "OpenAM has unauthenticated stored SSRF (JAXRPC notification registration)",
+  "url": "https://github.com/advisories/GHSA-w858-46wv-v45w",
+  "published": "2026-12-22T19:37:46Z"
+ },
+ {
+  "id": "GHSA-6v4p-4w5x-9fp2",
+  "cve": "CVE-2026-63347",
+  "severity": "high",
+  "summary": "suricata-update: rule archive path traversal allows arbitrary file write",
+  "url": "https://github.com/advisories/GHSA-6v4p-4w5x-9fp2",
+  "published": "2026-12-22T19:37:16Z"
+ },
+ {
+  "id": "GHSA-f3h5-h6ch-chp2",
+  "cve": "CVE-2026-81874",
+  "severity": "high",
+  "summary": "KeyGuard Express has cross-tenant authorization bypass in org-scoped admin tokens",
+  "url": "https://github.com/advisories/GHSA-f3h5-h6ch-chp2",
+  "published": "2026-12-22T19:37:00Z"
+ },
+ {
+  "id": "GHSA-rv4q-c6mr-wxp7",
+  "cve": "CVE-2026-62366",
+  "severity": "high",
+  "summary": "OpenDJ has unauthenticated stack exhaustion when decoding an LDAP search filter (DoS)",
+  "url": "https://github.com/advisories/GHSA-rv4q-c6mr-wxp7",
+  "published": "2026-12-22T19:36:36Z"
+ },
+ {
+  "id": "GHSA-rc2h-3q45-5h55",
+  "cve": "CVE-2026-63479",
+  "severity": "medium",
+  "summary": "DevGuard: Broken Object-Level Authorization on GET endpoints leaks dependency-vulnerability details and release SBOMs/VEX across tenants (including private assets)",
+  "url": "https://github.com/advisories/GHSA-rc2h-3q45-5h55",
+  "published": "2026-12-22T19:36:09Z"
+ },
+ {
+  "id": "GHSA-5hgj-6j53-p729",
+  "cve": "CVE-2026-62261",
+  "severity": "critical",
+  "summary": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+  "url": "https://github.com/advisories/GHSA-5hgj-6j53-p729",
+  "published": "2026-12-22T19:35:49Z"
+ },
+ {
+  "id": "GHSA-2pf8-52jh-5x3m",
+  "cve": "CVE-2026-61787",
+  "severity": "medium",
+  "summary": "OpenAM has Open Redirect in SAML2/IDFF IDP Discovery Endpoints",
+  "url": "https://github.com/advisories/GHSA-2pf8-52jh-5x3m",
+  "published": "2026-12-22T19:35:34Z"
+ },
+ {
+  "id": "GHSA-42h4-gpjh-8xhf",
+  "cve": "CVE-2026-145165",
+  "severity": "high",
+  "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+  "url": "https://github.com/advisories/GHSA-42h4-gpjh-8xhf",
+  "published": "2026-12-22T18:50:56Z"
+ },
+ {
+  "id": "GHSA-qx47-vpjg-465w",
+  "cve": "CVE-2026-145168",
+  "severity": "medium",
+  "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+  "url": "https://github.com/advisories/GHSA-qx47-vpjg-465w",
+  "published": "2026-12-22T18:49:10Z"
+ },
+ {
+  "id": "GHSA-f3vc-4w2g-4762",
+  "cve": "CVE-2026-145167",
+  "severity": "medium",
+  "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
+  "url": "https://github.com/advisories/GHSA-f3vc-4w2g-4762",
+  "published": "2026-12-22T18:49:00Z"
+ }
+]

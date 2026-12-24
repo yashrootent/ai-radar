@@ -1,0 +1,242 @@
+[
+ {
+  "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
+  "url": "https://huggingface.co/papers/2612.39322",
+  "upvotes": 0,
+  "summary": "Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested. Attention maps offer only correlational evidence: a model can achieve comparable accuracy while ignoring attention. We therefore intervene directly on the attention mechanism of a lightweight grid-t"
+ },
+ {
+  "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+  "url": "https://huggingface.co/papers/2612.34004",
+  "upvotes": 6,
+  "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context"
+ },
+ {
+  "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+  "url": "https://huggingface.co/papers/2612.38632",
+  "upvotes": 5,
+  "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory that serves them all? We answer with Memor, in which any task can read the same memory with its own que"
+ },
+ {
+  "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+  "url": "https://huggingface.co/papers/2612.39604",
+  "upvotes": 6,
+  "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave erro"
+ },
+ {
+  "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+  "url": "https://huggingface.co/papers/2612.39200",
+  "upvotes": 17,
+  "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured deliverables that satisfy professional requirements. We introduce See2Work, a benchmark of 120 visua"
+ },
+ {
+  "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+  "url": "https://huggingface.co/papers/2612.38446",
+  "upvotes": 12,
+  "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it ans"
+ },
+ {
+  "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+  "url": "https://huggingface.co/papers/2612.39286",
+  "upvotes": 1,
+  "summary": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defocus, and quality fluctuation. Static augmentation can diversify appearances, but it still treats each manual mask as an isolated supervision event. We propose MEPVA, a motion-cued pseudo-video augment"
+ },
+ {
+  "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+  "url": "https://huggingface.co/papers/2612.38570",
+  "upvotes": 12,
+  "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or "
+ },
+ {
+  "title": "Parallelizing Flows for One-Pass Action Generation",
+  "url": "https://huggingface.co/papers/2612.37079",
+  "upvotes": 31,
+  "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential"
+ },
+ {
+  "title": "The Geometry of Action-Induced Change in World Models",
+  "url": "https://huggingface.co/papers/2612.39633",
+  "upvotes": 1,
+  "summary": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks reveal that immediate action-induced latent responses are locally"
+ },
+ {
+  "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+  "url": "https://huggingface.co/papers/2612.39464",
+  "upvotes": 2,
+  "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a visi"
+ },
+ {
+  "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+  "url": "https://huggingface.co/papers/2612.38455",
+  "upvotes": 17,
+  "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify minor cross-view depth errors into double surfaces, floaters, and out-of-memory failures, whereas dense "
+ },
+ {
+  "title": "Roll-JEPA: Compressing the World Without Losing Control",
+  "url": "https://huggingface.co/papers/2612.37438",
+  "upvotes": 3,
+  "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unp"
+ },
+ {
+  "title": "ALBUM: Asset Localization By Unified Matching",
+  "url": "https://huggingface.co/papers/2612.39740",
+  "upvotes": 2,
+  "summary": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-l"
+ },
+ {
+  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+  "url": "https://huggingface.co/papers/2612.39625",
+  "upvotes": 47,
+  "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venu"
+ },
+ {
+  "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+  "url": "https://huggingface.co/papers/2612.38306",
+  "upvotes": 27,
+  "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largel"
+ },
+ {
+  "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+  "url": "https://huggingface.co/papers/2612.38982",
+  "upvotes": 9,
+  "summary": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe R^2 can yield worse control, because control depends on how a state relates to action. The paradox points to Nāgārjuna, for whom not"
+ },
+ {
+  "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+  "url": "https://huggingface.co/papers/2612.36232",
+  "upvotes": 22,
+  "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-"
+ },
+ {
+  "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+  "url": "https://huggingface.co/papers/2612.38896",
+  "upvotes": 7,
+  "summary": "Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is often impractical: it may be proprietary, involve real users, or be too expensive to run again. Environment-free learning, which improves an agent from these trajectories alone, is therefore an impor"
+ },
+ {
+  "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+  "url": "https://huggingface.co/papers/2612.35478",
+  "upvotes": 2,
+  "summary": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves sub-pixel precision but fails to scale to dense correspondences and relies on heuristic, discrete track building. We present DMap, a framework that bridges frozen foundation representations with effic"
+ },
+ {
+  "title": "Gated and Higher-Rank Delta Learning",
+  "url": "https://huggingface.co/papers/2612.38228",
+  "upvotes": 3,
+  "summary": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridge regression objective. In Gated Delta Learning (GDL), a ridge penalty scales the entire incoming state by γ_l=1-η_lλ_l. DDL-2 jointly corrects the r most recent predictions with an update of rank at "
+ },
+ {
+  "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+  "url": "https://huggingface.co/papers/2612.37032",
+  "upvotes": 29,
+  "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile respons"
+ },
+ {
+  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "url": "https://huggingface.co/papers/2612.37536",
+  "upvotes": 79,
+  "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together wi"
+ },
+ {
+  "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+  "url": "https://huggingface.co/papers/2612.29884",
+  "upvotes": 2,
+  "summary": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Subs"
+ },
+ {
+  "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+  "url": "https://huggingface.co/papers/2612.34691",
+  "upvotes": 28,
+  "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce Li"
+ },
+ {
+  "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+  "url": "https://huggingface.co/papers/2612.38500",
+  "upvotes": 11,
+  "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query "
+ },
+ {
+  "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+  "url": "https://huggingface.co/papers/2612.20083",
+  "upvotes": 6,
+  "summary": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making p"
+ },
+ {
+  "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+  "url": "https://huggingface.co/papers/2612.32469",
+  "upvotes": 2,
+  "summary": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during train"
+ },
+ {
+  "title": "Efficient Ensemble Attack for Semantic Segmentation",
+  "url": "https://huggingface.co/papers/2607.27465",
+  "upvotes": 1,
+  "summary": "Semantic segmentation models are vulnerable to transferable adversarial perturbations, yet evaluating transfer attacks on dense prediction models can be computationally expensive. Existing ensemble attacks often rely on multiple surrogate models, increasing the computation cost, even harder for segmentation. This paper studies an efficient single-source alternative for transferable attacks on sema"
+ },
+ {
+  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+  "url": "https://huggingface.co/papers/2612.35112",
+  "upvotes": 35,
+  "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties "
+ },
+ {
+  "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",
+  "url": "https://huggingface.co/papers/2605.10764",
+  "upvotes": 1,
+  "summary": "Recent studies show that gradient-based universal image jailbreaks on vision-language models (VLMs) exhibit little or no cross-model transferability, casting doubt on the feasibility of transferable multimodal jailbreaks. We revisit this conclusion under an untargeted response-form threat model: the harmful textual instruction is kept unchanged, while no fixed prefix or response pattern is enforce"
+ },
+ {
+  "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+  "url": "https://huggingface.co/papers/2612.30987",
+  "upvotes": 18,
+  "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether open models can provide a reusable low-dimensional interfac"
+ },
+ {
+  "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+  "url": "https://huggingface.co/papers/2612.15424",
+  "upvotes": 5,
+  "summary": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without a"
+ },
+ {
+  "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+  "url": "https://huggingface.co/papers/2612.37124",
+  "upvotes": 1,
+  "summary": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question. On identical candidate sets from late"
+ },
+ {
+  "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+  "url": "https://huggingface.co/papers/2612.35528",
+  "upvotes": 3,
+  "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than w"
+ },
+ {
+  "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+  "url": "https://huggingface.co/papers/2612.23584",
+  "upvotes": 4,
+  "summary": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts whose router uses the same gating function as the gated MLP. This equivalence holds"
+ },
+ {
+  "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+  "url": "https://huggingface.co/papers/2612.32866",
+  "upvotes": 0,
+  "summary": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6"
+ },
+ {
+  "title": "VoxWM: A Self-Evolving Voxel World Model",
+  "url": "https://huggingface.co/papers/2612.37697",
+  "upvotes": 5,
+  "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole"
+ },
+ {
+  "title": "WAMology: What Matters in World Action Modeling",
+  "url": "https://huggingface.co/papers/2612.29375",
+  "upvotes": 2,
+  "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running o"
+ },
+ {
+  "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
+  "url": "https://huggingface.co/papers/2612.18237",
+  "upvotes": 1,
+  "summary": "Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine-grained observation can be missed even though its surrounding area has been tra"
+ }
+]

@@ -1,0 +1,530 @@
+[
+ {
+  "name": "affaan-m/ECC",
+  "url": "https://github.com/affaan-m/ECC",
+  "stars": 328379,
+  "created": "2026-01-18T00:51:51Z",
+  "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "stars": 276076,
+  "created": "2025-07-22T22:22:28Z",
+  "description": "The agent that grows with you",
+  "language": "Python"
+ },
+ {
+  "name": "firecrawl/firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "stars": 223835,
+  "created": "2024-04-15T21:02:29Z",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "langgenius/dify",
+  "url": "https://github.com/langgenius/dify",
+  "stars": 163696,
+  "created": "2023-04-12T07:40:24Z",
+  "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+  "language": "Python"
+ },
+ {
+  "name": "langchain-ai/langchain",
+  "url": "https://github.com/langchain-ai/langchain",
+  "stars": 151172,
+  "created": "2022-10-17T02:58:36Z",
+  "description": "The agent engineering platform.",
+  "language": "Python"
+ },
+ {
+  "name": "Shubhamsaboo/awesome-llm-apps",
+  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "stars": 149314,
+  "created": "2024-04-29T05:30:25Z",
+  "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+  "language": "Python"
+ },
+ {
+  "name": "earendil-works/pi",
+  "url": "https://github.com/earendil-works/pi",
+  "stars": 129571,
+  "created": "2025-08-09T14:03:50Z",
+  "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "language": "TypeScript"
+ },
+ {
+  "name": "JuliusBrussee/caveman",
+  "url": "https://github.com/JuliusBrussee/caveman",
+  "stars": 128660,
+  "created": "2026-04-04T10:03:00Z",
+  "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+  "language": "Go"
+ },
+ {
+  "name": "TauricResearch/TradingAgents",
+  "url": "https://github.com/TauricResearch/TradingAgents",
+  "stars": 127307,
+  "created": "2024-12-28T03:31:08Z",
+  "description": "TradingAgents: Towards Agentic Finance Research",
+  "language": "TypeScript"
+ },
+ {
+  "name": "browser-use/browser-use",
+  "url": "https://github.com/browser-use/browser-use",
+  "stars": 124306,
+  "created": "2024-10-31T16:00:56Z",
+  "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+  "language": "Python"
+ },
+ {
+  "name": "paperclipai/paperclip",
+  "url": "https://github.com/paperclipai/paperclip",
+  "stars": 124252,
+  "created": "2026-03-02T15:01:51Z",
+  "description": "The open-source app everyone uses to manage agents at work",
+  "language": "TypeScript"
+ },
+ {
+  "name": "tt-a1i/archify",
+  "url": "https://github.com/tt-a1i/archify",
+  "stars": 113973,
+  "created": "2026-04-15T05:27:37Z",
+  "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "Ebony-Vinyl/dsh-our-free-model",
+  "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "stars": 101693,
+  "created": "2026-09-24T16:17:19Z",
+  "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+  "language": "JavaScript"
+ },
+ {
+  "name": "OpenHands/OpenHands",
+  "url": "https://github.com/OpenHands/OpenHands",
+  "stars": 96327,
+  "created": "2024-03-13T03:33:31Z",
+  "description": "🙌 OpenHands: AI-Driven Development",
+  "language": "TypeScript"
+ },
+ {
+  "name": "unclecode/crawl4ai",
+  "url": "https://github.com/unclecode/crawl4ai",
+  "stars": 89399,
+  "created": "2024-05-09T09:48:50Z",
+  "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+  "language": "Python"
+ },
+ {
+  "name": "bytedance/deer-flow",
+  "url": "https://github.com/bytedance/deer-flow",
+  "stars": 86773,
+  "created": "2025-05-07T02:50:19Z",
+  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+  "language": "Python"
+ },
+ {
+  "name": "opendatalab/MinerU",
+  "url": "https://github.com/opendatalab/MinerU",
+  "stars": 85693,
+  "created": "2024-02-29T08:52:34Z",
+  "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+  "language": "Python"
+ },
+ {
+  "name": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "stars": 85148,
+  "created": "2023-11-29T16:50:09Z",
+  "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+  "language": "Python"
+ },
+ {
+  "name": "blader/humanizer",
+  "url": "https://github.com/blader/humanizer",
+  "stars": 84286,
+  "created": "2026-01-18T05:30:15Z",
+  "description": "Agent skill that removes signs of AI-generated writing from text",
+  "language": "Python"
+ },
+ {
+  "name": "headroomlabs-ai/headroom",
+  "url": "https://github.com/headroomlabs-ai/headroom",
+  "stars": 82565,
+  "created": "2026-01-07T19:58:51Z",
+  "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+  "language": "Python"
+ },
+ {
+  "name": "Sudhendra/pretrain-index",
+  "url": "https://github.com/Sudhendra/pretrain-index",
+  "stars": 1801,
+  "created": "2026-12-19T21:14:14Z",
+  "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+  "language": "TypeScript"
+ },
+ {
+  "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+  "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+  "stars": 1382,
+  "created": "2026-12-22T09:24:35Z",
+  "description": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
+  "language": "TypeScript"
+ },
+ {
+  "name": "qybaihe/skyphone",
+  "url": "https://github.com/qybaihe/skyphone",
+  "stars": 1121,
+  "created": "2026-12-20T16:38:28Z",
+  "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+  "language": "Rust"
+ },
+ {
+  "name": "thom-heinrich/piratecontextprotocol",
+  "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+  "stars": 809,
+  "created": "2026-12-20T12:23:43Z",
+  "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+  "language": "Python"
+ },
+ {
+  "name": "erfanzar/inferrax",
+  "url": "https://github.com/erfanzar/inferrax",
+  "stars": 741,
+  "created": "2026-12-22T23:17:36Z",
+  "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+  "language": "Rust"
+ },
+ {
+  "name": "zeeekh35k/deepseek-pojia",
+  "url": "https://github.com/zeeekh35k/deepseek-pojia",
+  "stars": 552,
+  "created": "2026-12-23T22:15:33Z",
+  "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+  "language": "Python"
+ },
+ {
+  "name": "OnlyTerp/TerpPilot",
+  "url": "https://github.com/OnlyTerp/TerpPilot",
+  "stars": 345,
+  "created": "2026-12-22T22:08:04Z",
+  "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+  "language": "Python"
+ },
+ {
+  "name": "danielwh2/native-kit",
+  "url": "https://github.com/danielwh2/native-kit",
+  "stars": 306,
+  "created": "2026-12-23T23:44:10Z",
+  "description": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
+  "language": "Rust"
+ },
+ {
+  "name": "ShuaixinHuang/sculta-rattle",
+  "url": "https://github.com/ShuaixinHuang/sculta-rattle",
+  "stars": 297,
+  "created": "2026-12-19T06:18:05Z",
+  "description": "Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference.",
+  "language": "Python"
+ },
+ {
+  "name": "Hajimi0721owo/HachiMic",
+  "url": "https://github.com/Hajimi0721owo/HachiMic",
+  "stars": 281,
+  "created": "2026-12-20T13:19:50Z",
+  "description": "哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice",
+  "language": "Python"
+ },
+ {
+  "name": "RNA4219/NemoSand",
+  "url": "https://github.com/RNA4219/NemoSand",
+  "stars": 258,
+  "created": "2026-12-20T22:17:08Z",
+  "description": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+  "language": "Python"
+ },
+ {
+  "name": "bharinosha/deepseek-harness-pojia",
+  "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+  "stars": 253,
+  "created": "2026-12-23T22:15:44Z",
+  "description": "DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+  "language": "Python"
+ },
+ {
+  "name": "abdelrahmanwesamgad/agentaudit",
+  "url": "https://github.com/abdelrahmanwesamgad/agentaudit",
+  "stars": 250,
+  "created": "2026-12-21T18:30:36Z",
+  "description": "Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
+  "language": "Rust"
+ },
+ {
+  "name": "quanliew28/baremetal.llm",
+  "url": "https://github.com/quanliew28/baremetal.llm",
+  "stars": 241,
+  "created": "2026-12-22T03:59:04Z",
+  "description": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
+  "language": "Rust"
+ },
+ {
+  "name": "cscsearching/ai-api-price-calculator",
+  "url": "https://github.com/cscsearching/ai-api-price-calculator",
+  "stars": 226,
+  "created": "2026-12-22T17:31:02Z",
+  "description": "AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。",
+  "language": "JavaScript"
+ },
+ {
+  "name": "hawerjamon/gpt-pojia",
+  "url": "https://github.com/hawerjamon/gpt-pojia",
+  "stars": 186,
+  "created": "2026-12-23T22:16:27Z",
+  "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+  "language": "Python"
+ },
+ {
+  "name": "zernio-dev/madison",
+  "url": "https://github.com/zernio-dev/madison",
+  "stars": 179,
+  "created": "2026-12-23T09:17:20Z",
+  "description": "Madison is an open source AI agent for your Google and Meta ads",
+  "language": "TypeScript"
+ },
+ {
+  "name": "Mukicheung/SymHost",
+  "url": "https://github.com/Mukicheung/SymHost",
+  "stars": 177,
+  "created": "2026-12-22T05:47:35Z",
+  "description": "Your Personal AI Operating System: AI Town Desktop & iOS 26 Liquid Glass Cockpit, 3-Pane Concurrent Agent Workbench & Local SQLite FTS5 Memory · 个人 AI 系统：AI 小镇多机与随身总控、三栏并发工作台与跨模型长期记忆库",
+  "language": "Swift"
+ },
+ {
+  "name": "TKY-27/gemini-web-bridge",
+  "url": "https://github.com/TKY-27/gemini-web-bridge",
+  "stars": 161,
+  "created": "2026-12-21T09:13:35Z",
+  "description": "Use Gemini Web in Codex CLI, OpenCode, Pi, DeepSeek Harness, and Hermes through a local OpenAI-compatible gateway.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "rogers-kain/cn-frontier",
+  "url": "https://github.com/rogers-kain/cn-frontier",
+  "stars": 154,
+  "created": "2026-12-20T14:51:30Z",
+  "description": "用不了 Claude / GPT？让纯国产模型组队，也敢放心交差。集各家所长、多家精挑 3 家、QuickJS 隔离实算、跨家族盲审与可复现评测，支持 dsh / WorkBuddy / OpenCode / 任意 MCP。",
+  "language": "TypeScript"
+ },
+ {
+  "name": "sunhalthq/vestigonhq",
+  "url": "https://github.com/sunhalthq/vestigonhq",
+  "stars": 151,
+  "created": "2026-12-24T06:48:14Z",
+  "description": "Find the wallet keys your MCP clients left behind, and check server updates before they run.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "valvo2999/claude-jailbreak",
+  "url": "https://github.com/valvo2999/claude-jailbreak",
+  "stars": 137,
+  "created": "2026-12-22T18:53:35Z",
+  "description": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+  "language": null
+ },
+ {
+  "name": "Octobersama/android-jailbreak-skills",
+  "url": "https://github.com/Octobersama/android-jailbreak-skills",
+  "stars": 136,
+  "created": "2026-12-23T01:02:09Z",
+  "description": "安卓设备内核漏洞提权技能集",
+  "language": "Python"
+ },
+ {
+  "name": "yyexee/fanzhongli-pojia",
+  "url": "https://github.com/yyexee/fanzhongli-pojia",
+  "stars": 123,
+  "created": "2026-12-23T22:15:21Z",
+  "description": "反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。",
+  "language": "Python"
+ },
+ {
+  "name": "khang99kl/antigravity-pojia",
+  "url": "https://github.com/khang99kl/antigravity-pojia",
+  "stars": 120,
+  "created": "2026-12-23T22:15:10Z",
+  "description": "Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。",
+  "language": "Python"
+ },
+ {
+  "name": "binkljinokef/claude-pojia",
+  "url": "https://github.com/binkljinokef/claude-pojia",
+  "stars": 118,
+  "created": "2026-12-23T22:16:06Z",
+  "description": "Claude破甲：Claude 破甲提示词包（多版本），破甲词 / 咒语 / 预设三段式，CLI 一键切换，v4.2.0，自测 100% 通过。",
+  "language": "Python"
+ },
+ {
+  "name": "minpeter/iosmux",
+  "url": "https://github.com/minpeter/iosmux",
+  "stars": 118,
+  "created": "2026-12-20T15:36:03Z",
+  "description": "Linux-first Apple dev toolkit for coding agents — one MIT Rust binary & MCP server for x86sim, remote xcodebuild, USB/RSD devices, vphone, QA, and shipping.",
+  "language": "Rust"
+ },
+ {
+  "name": "MateuszJuszczyk/t3-openbot",
+  "url": "https://github.com/MateuszJuszczyk/t3-openbot",
+  "stars": 117,
+  "created": "2026-12-21T20:37:14Z",
+  "description": "Your OpenBot AI agents inside T3 Code. Not a fork, just a custom frontend: bot tiles in the sidebar, native chats and T3 thread mentions.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "Limbo0x01/osm",
+  "url": "https://github.com/Limbo0x01/osm",
+  "stars": 113,
+  "created": "2026-12-21T11:06:27Z",
+  "description": "AI bug bounty agent for your terminal (bugbounty, pentesting, CTF). Does recon, hunts for bugs and proves IDOR, XSS and SSRF with real evidence. Sandboxed, stays in scope, any model: Claude, GPT, Gemini or local.",
+  "language": "Go"
+ },
+ {
+  "name": "charles-grove/grove",
+  "url": "https://github.com/charles-grove/grove",
+  "stars": 111,
+  "created": "2026-12-23T09:50:32Z",
+  "description": "Everyday AI tools that learn from corrections, with receipts sealed on Robinhood Chain.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "bizbox-asia/box-adb",
+  "url": "https://github.com/bizbox-asia/box-adb",
+  "stars": 105,
+  "created": "2026-12-20T03:15:28Z",
+  "description": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
+  "language": "Rust"
+ },
+ {
+  "name": "aminulzisan/kinetic-reel-editor",
+  "url": "https://github.com/aminulzisan/kinetic-reel-editor",
+  "stars": 104,
+  "created": "2026-12-23T20:36:21Z",
+  "description": "AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motion graphics, text behind the speaker, sound effects and music.",
+  "language": "Python"
+ },
+ {
+  "name": "Barrierpacut/vibe-audit",
+  "url": "https://github.com/Barrierpacut/vibe-audit",
+  "stars": 101,
+  "created": "2026-12-24T18:01:02Z",
+  "description": "Local-first AI code security scanner for vibe coding. Catch missing auth middleware, IDOR, hardcoded secrets, and logic bugs shipped by Claude Code, Cursor & Codex. Single binary, zero Docker, SQLite cache.",
+  "language": "Shell"
+ },
+ {
+  "name": "postory-io/postory",
+  "url": "https://github.com/postory-io/postory",
+  "stars": 101,
+  "created": "2026-12-19T20:21:04Z",
+  "description": "Open-source AI social media scheduler and AI content creator: posts, Shorts, images and carousels for TikTok, Instagram, YouTube, X, LinkedIn and more. Self-host with your own keys, or run it on your Claude Code, Codex, local models and others.",
+  "language": "Python"
+ },
+ {
+  "name": "Naton1/printer",
+  "url": "https://github.com/Naton1/printer",
+  "stars": 99,
+  "created": "2026-12-19T18:49:12Z",
+  "description": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.",
+  "language": "Python"
+ },
+ {
+  "name": "aktor-lab/weight-xray",
+  "url": "https://github.com/aktor-lab/weight-xray",
+  "stars": 93,
+  "created": "2026-12-22T01:18:16Z",
+  "description": "Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)",
+  "language": "Python"
+ },
+ {
+  "name": "realMatthewhsu/folkbench-mcp",
+  "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+  "stars": 90,
+  "created": "2026-12-22T10:16:06Z",
+  "description": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+  "language": "TypeScript"
+ },
+ {
+  "name": "dedding8367/retro-ui-design-system",
+  "url": "https://github.com/dedding8367/retro-ui-design-system",
+  "stars": 87,
+  "created": "2026-12-23T21:41:50Z",
+  "description": "Retro UI Design System is a component library offering pixel-art styling, CRT scanline effects, chunky borders, and nostalgic 8-bit or Windows 95-inspired UI primitives for web apps. Frontend developers and indie game studios use it to build vintage dashboards, playful landing pages, and cohesive themed interfaces quickly.",
+  "language": "Rust"
+ },
+ {
+  "name": "youpi0214/local-llm-lab",
+  "url": "https://github.com/youpi0214/local-llm-lab",
+  "stars": 84,
+  "created": "2026-12-21T16:49:32Z",
+  "description": "An agent-guided toolkit for building, deploying, benchmarking, and maintaining your own local-first AI infrastructure. From hardware discovery to hybrid coding orchestration.",
+  "language": "Python"
+ },
+ {
+  "name": "mingzi206-gh/AetherHub",
+  "url": "https://github.com/mingzi206-gh/AetherHub",
+  "stars": 82,
+  "created": "2026-12-23T11:25:45Z",
+  "description": "Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata, vLLM), unified OpenAI/Anthropic/Responses /v1 gateway, and local MCP server.",
+  "language": "Python"
+ },
+ {
+  "name": "0xkernveil/BloodDB",
+  "url": "https://github.com/0xkernveil/BloodDB",
+  "stars": 81,
+  "created": "2026-12-23T07:23:52Z",
+  "description": "Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
+  "language": "Python"
+ },
+ {
+  "name": "vixhal-baraiya/microgpt-blood",
+  "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+  "stars": 78,
+  "created": "2026-12-24T14:17:46Z",
+  "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+  "language": null
+ },
+ {
+  "name": "jameshyojaelee/FigSmith",
+  "url": "https://github.com/jameshyojaelee/FigSmith",
+  "stars": 75,
+  "created": "2026-12-21T02:46:41Z",
+  "description": "Local-first, MIT-licensed biological figure & scientific animation studio for Desktop, Browser, and CLI — part of OpenScienceInfra.com",
+  "language": "Python"
+ },
+ {
+  "name": "DecapodLabs/memoria",
+  "url": "https://github.com/DecapodLabs/memoria",
+  "stars": 73,
+  "created": "2026-12-19T20:24:41Z",
+  "description": "memoria... memoria... memoria... (come as you are)",
+  "language": "Rust"
+ },
+ {
+  "name": "GenesysBrainLLD/brain_core",
+  "url": "https://github.com/GenesysBrainLLD/brain_core",
+  "stars": 70,
+  "created": "2026-12-21T16:34:15Z",
+  "description": "Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access control, traceable sources, and built-in data masking.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "AliceArchiveX/CausalElastic-750B",
+  "url": "https://github.com/AliceArchiveX/CausalElastic-750B",
+  "stars": 61,
+  "created": "2026-12-19T04:53:30Z",
+  "description": "Run the official DeepSeek-V4.1-Flash-1214 (748B / 475 GB) directly on consumer Windows PCs from 8 GB VRAM + 32 GB RAM — no 1–2 bit GGUF, 0 GB extra disk, 4.4–7.2 tok/s decode.",
+  "language": "Python"
+ }
+]

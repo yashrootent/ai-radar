@@ -1,0 +1,240 @@
+[
+ {
+  "id": "meta-models/Muse-Glimmer-1.5-30B",
+  "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+  "likes": 1844,
+  "downloads": 54301,
+  "pipeline": "image-text-to-text",
+  "trending": 1522
+ },
+ {
+  "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+  "likes": 2717,
+  "downloads": 38728,
+  "pipeline": "image-text-to-text",
+  "trending": 1303
+ },
+ {
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "likes": 5041,
+  "downloads": 195267,
+  "pipeline": "image-text-to-text",
+  "trending": 816
+ },
+ {
+  "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "likes": 1051,
+  "downloads": 16410,
+  "pipeline": "text-generation",
+  "trending": 770
+ },
+ {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "likes": 11651,
+  "downloads": 516189,
+  "pipeline": "image-text-to-text",
+  "trending": 731
+ },
+ {
+  "id": "zai-org/GLM-5.4",
+  "url": "https://huggingface.co/zai-org/GLM-5.4",
+  "likes": 813,
+  "downloads": 4275,
+  "pipeline": "text-generation",
+  "trending": 708
+ },
+ {
+  "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+  "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+  "likes": 933,
+  "downloads": 2784389,
+  "pipeline": "image-text-to-text",
+  "trending": 673
+ },
+ {
+  "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+  "likes": 1058,
+  "downloads": 3311434,
+  "pipeline": "image-text-to-text",
+  "trending": 501.9
+ },
+ {
+  "id": "apple/FLiTo",
+  "url": "https://huggingface.co/apple/FLiTo",
+  "likes": 1005,
+  "downloads": 83371,
+  "pipeline": "image-to-3d",
+  "trending": 493
+ },
+ {
+  "id": "Lightricks/LTX-2.5",
+  "url": "https://huggingface.co/Lightricks/LTX-2.5",
+  "likes": 17191,
+  "downloads": 3709219,
+  "pipeline": "image-to-video",
+  "trending": 353
+ },
+ {
+  "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+  "likes": 979,
+  "downloads": 9847,
+  "pipeline": "image-text-to-text",
+  "trending": 351
+ },
+ {
+  "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+  "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+  "likes": 584,
+  "downloads": 3033715,
+  "trending": 321
+ },
+ {
+  "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+  "likes": 445,
+  "downloads": 538169,
+  "pipeline": "image-text-to-text",
+  "trending": 311
+ },
+ {
+  "id": "LoyalAI/loyal-6gb",
+  "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "likes": 986,
+  "downloads": 432159,
+  "pipeline": "text-generation",
+  "trending": 303
+ },
+ {
+  "id": "FermionResearch/Neutrino-2",
+  "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+  "likes": 342,
+  "downloads": 802,
+  "pipeline": "text-generation",
+  "trending": 294
+ },
+ {
+  "id": "unsloth/Qwen4-35B-A3B-GGUF",
+  "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+  "likes": 4789,
+  "downloads": 43338531,
+  "pipeline": "image-text-to-text",
+  "trending": 292
+ },
+ {
+  "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+  "likes": 4951,
+  "downloads": 18367321,
+  "pipeline": "image-text-to-text",
+  "trending": 288.4
+ },
+ {
+  "id": "tencent/Hy4.1-flash",
+  "url": "https://huggingface.co/tencent/Hy4.1-flash",
+  "likes": 320,
+  "downloads": 167,
+  "pipeline": "image-text-to-text",
+  "trending": 282
+ },
+ {
+  "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+  "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF",
+  "likes": 502,
+  "downloads": 1573580,
+  "pipeline": "image-text-to-text",
+  "trending": 270
+ },
+ {
+  "id": "GeneralReasoning/Relic-Y2K-20B-Chat",
+  "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+  "likes": 528,
+  "downloads": 3951,
+  "pipeline": "text-generation",
+  "trending": 248
+ },
+ {
+  "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+  "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+  "likes": 293,
+  "downloads": 26381,
+  "pipeline": "text-generation",
+  "trending": 221
+ },
+ {
+  "id": "DataifyResearch/Minimax-h3_Singularity_V3",
+  "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
+  "likes": 405,
+  "downloads": 543032,
+  "pipeline": "image-to-video",
+  "trending": 220
+ },
+ {
+  "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+  "likes": 2778,
+  "downloads": 7071656,
+  "pipeline": "image-text-to-text",
+  "trending": 193
+ },
+ {
+  "id": "black-forest-labs/flux-3-image-klein-comfy",
+  "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+  "likes": 5789,
+  "downloads": 1088242,
+  "pipeline": "image-to-image",
+  "trending": 190
+ },
+ {
+  "id": "meta-models/Muse-Glimmer-1.5-30B-NVFP4",
+  "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4",
+  "likes": 389,
+  "downloads": 26538,
+  "pipeline": "image-text-to-text",
+  "trending": 188
+ },
+ {
+  "id": "ACE-Music/ACE-Music-V1-Flash",
+  "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "likes": 1462,
+  "downloads": 15587,
+  "pipeline": "text-to-audio",
+  "trending": 179
+ },
+ {
+  "id": "jesdga/Mistral-5-Nano-Basalt",
+  "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+  "likes": 454,
+  "downloads": 895182,
+  "trending": 177
+ },
+ {
+  "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+  "likes": 1716,
+  "downloads": 569254,
+  "pipeline": "image-to-image",
+  "trending": 173
+ },
+ {
+  "id": "facebook/ActionMeshV2",
+  "url": "https://huggingface.co/facebook/ActionMeshV2",
+  "likes": 287,
+  "downloads": 2067,
+  "pipeline": "image-to-3d",
+  "trending": 166
+ },
+ {
+  "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+  "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+  "likes": 243,
+  "downloads": 745952,
+  "pipeline": "image-text-to-text",
+  "trending": 156
+ }
+]

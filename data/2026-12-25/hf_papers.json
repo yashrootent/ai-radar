@@ -1,0 +1,242 @@
+[
+ {
+  "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+  "url": "https://huggingface.co/papers/2612.40502",
+  "upvotes": 0,
+  "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking"
+ },
+ {
+  "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+  "url": "https://huggingface.co/papers/2612.41432",
+  "upvotes": 2,
+  "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the te"
+ },
+ {
+  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+  "url": "https://huggingface.co/papers/2612.41291",
+  "upvotes": 0,
+  "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requ"
+ },
+ {
+  "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+  "url": "https://huggingface.co/papers/2612.40532",
+  "upvotes": 2,
+  "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,30"
+ },
+ {
+  "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+  "url": "https://huggingface.co/papers/2612.30876",
+  "upvotes": 3,
+  "summary": "Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. However, we observe that these methods often give different answers to semantically equivalent questions about the same scene, revealing an inconsistency between their predictions and the geometry of the re"
+ },
+ {
+  "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+  "url": "https://huggingface.co/papers/2612.41368",
+  "upvotes": 25,
+  "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invari"
+ },
+ {
+  "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+  "url": "https://huggingface.co/papers/2612.39173",
+  "upvotes": 4,
+  "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under "
+ },
+ {
+  "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+  "url": "https://huggingface.co/papers/2612.41332",
+  "upvotes": 6,
+  "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-h"
+ },
+ {
+  "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+  "url": "https://huggingface.co/papers/2612.40097",
+  "upvotes": 3,
+  "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the origi"
+ },
+ {
+  "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+  "url": "https://huggingface.co/papers/2612.41441",
+  "upvotes": 9,
+  "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has"
+ },
+ {
+  "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+  "url": "https://huggingface.co/papers/2612.41454",
+  "upvotes": 10,
+  "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-"
+ },
+ {
+  "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+  "url": "https://huggingface.co/papers/2612.33738",
+  "upvotes": 2,
+  "summary": "General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a single model can use them together. We present SingVL, a unified multimodal model that preserves general capabilities while strengthening and integrating specialist abilities in perception"
+ },
+ {
+  "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+  "url": "https://huggingface.co/papers/2612.41443",
+  "upvotes": 21,
+  "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with"
+ },
+ {
+  "title": "Nesterov Policy Optimization",
+  "url": "https://huggingface.co/papers/2612.41057",
+  "upvotes": 7,
+  "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-tr"
+ },
+ {
+  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+  "url": "https://huggingface.co/papers/2612.39353",
+  "upvotes": 44,
+  "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar rec"
+ },
+ {
+  "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+  "url": "https://huggingface.co/papers/2612.38977",
+  "upvotes": 3,
+  "summary": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled directions. CalibFlow combines a weight-based proxy wi"
+ },
+ {
+  "title": "MoRA-World: A World Robots Can Practice In",
+  "url": "https://huggingface.co/papers/2612.40964",
+  "upvotes": 14,
+  "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Give"
+ },
+ {
+  "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+  "url": "https://huggingface.co/papers/2612.32047",
+  "upvotes": 9,
+  "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions. We address this gap with Identity-Aware Human Understanding, a framework that takes the individual as its unit of ana"
+ },
+ {
+  "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+  "url": "https://huggingface.co/papers/2612.39846",
+  "upvotes": 9,
+  "summary": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 "
+ },
+ {
+  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "url": "https://huggingface.co/papers/2612.31967",
+  "upvotes": 42,
+  "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with "
+ },
+ {
+  "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+  "url": "https://huggingface.co/papers/2612.39800",
+  "upvotes": 7,
+  "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing appro"
+ },
+ {
+  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "url": "https://huggingface.co/papers/2612.32186",
+  "upvotes": 52,
+  "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary "
+ },
+ {
+  "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+  "url": "https://huggingface.co/papers/2612.38897",
+  "upvotes": 21,
+  "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal m"
+ },
+ {
+  "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+  "url": "https://huggingface.co/papers/2612.39578",
+  "upvotes": 32,
+  "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldV"
+ },
+ {
+  "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+  "url": "https://huggingface.co/papers/2612.39741",
+  "upvotes": 4,
+  "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are esp"
+ },
+ {
+  "title": "Omni-Agent: Harnessing Agents for Any Modality",
+  "url": "https://huggingface.co/papers/2612.35524",
+  "upvotes": 3,
+  "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that"
+ },
+ {
+  "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+  "url": "https://huggingface.co/papers/2612.39594",
+  "upvotes": 1,
+  "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the "
+ },
+ {
+  "title": "Polyphase Looped Language Models",
+  "url": "https://huggingface.co/papers/2612.39608",
+  "upvotes": 12,
+  "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds th"
+ },
+ {
+  "title": "Neural Cellular Automata for Combinatorial Optimization",
+  "url": "https://huggingface.co/papers/2612.37874",
+  "upvotes": 2,
+  "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning mor"
+ },
+ {
+  "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild",
+  "url": "https://huggingface.co/papers/2612.35372",
+  "upvotes": 1,
+  "summary": "Active speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the ob"
+ },
+ {
+  "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+  "url": "https://huggingface.co/papers/2612.28568",
+  "upvotes": 2,
+  "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository be"
+ },
+ {
+  "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+  "url": "https://huggingface.co/papers/2612.38888",
+  "upvotes": 20,
+  "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compa"
+ },
+ {
+  "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+  "url": "https://huggingface.co/papers/2612.36801",
+  "upvotes": 0,
+  "summary": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public"
+ },
+ {
+  "title": "Meta-Learning Adaptations for Pretrained Language Models",
+  "url": "https://huggingface.co/papers/2612.23287",
+  "upvotes": 2,
+  "summary": "Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression combines these predictions into a single update. With 32 examples per task, the updated model reaches"
+ },
+ {
+  "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+  "url": "https://huggingface.co/papers/2612.37769",
+  "upvotes": 1,
+  "summary": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says"
+ },
+ {
+  "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+  "url": "https://huggingface.co/papers/2612.39004",
+  "upvotes": 1,
+  "summary": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 objec"
+ },
+ {
+  "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+  "url": "https://huggingface.co/papers/2612.33904",
+  "upvotes": 1,
+  "summary": "3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation. Existing methods address this by attaching learnable identity features to Gaussians and optimizing them through rendered 2D masks. However, this rendering-based formulation ties object identity to image-spa"
+ },
+ {
+  "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+  "url": "https://huggingface.co/papers/2612.39690",
+  "upvotes": 1,
+  "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews,"
+ },
+ {
+  "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+  "url": "https://huggingface.co/papers/2612.39766",
+  "upvotes": 212,
+  "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access "
+ },
+ {
+  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+  "url": "https://huggingface.co/papers/2612.32044",
+  "upvotes": 64,
+  "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared "
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-j9p8-jr9h-jf4f",
+  "cve": "CVE-2026-159116",
+  "severity": "medium",
+  "summary": "Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+  "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
+  "published": "2026-12-28T21:49:22Z"
+ },
+ {
+  "id": "GHSA-9qhm-wq3j-j774",
+  "cve": "CVE-2026-159117",
+  "severity": "high",
+  "summary": "Forge: Host name check of forge.http ignores the names in subjectAltName",
+  "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+  "published": "2026-12-28T21:48:26Z"
+ },
+ {
+  "id": "GHSA-q5xr-2c22-5qfr",
+  "cve": "CVE-2026-161164",
+  "severity": "high",
+  "summary": " Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+  "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+  "published": "2026-12-28T21:29:37Z"
+ },
+ {
+  "id": "GHSA-cr65-7wx4-q5vw",
+  "cve": "CVE-2026-159118",
+  "severity": "low",
+  "summary": "Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+  "url": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw",
+  "published": "2026-12-28T21:28:48Z"
+ },
+ {
+  "id": "GHSA-98gj-8653-gqjx",
+  "cve": "CVE-2026-125160",
+  "severity": "medium",
+  "summary": "TYPO3 CMS: Information Disclosure in Form Framework",
+  "url": "https://github.com/advisories/GHSA-98gj-8653-gqjx",
+  "published": "2026-12-28T21:27:59Z"
+ },
+ {
+  "id": "GHSA-h42g-x9f9-rgvr",
+  "cve": "CVE-2026-161211",
+  "severity": "critical",
+  "summary": "Validator has remote code execution in the checker service through request-supplied schemas",
+  "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+  "published": "2026-12-28T20:30:37Z"
+ },
+ {
+  "id": "GHSA-v27q-xm59-5w47",
+  "cve": "CVE-2026-159119",
+  "severity": "medium",
+  "summary": "Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+  "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
+  "published": "2026-12-28T20:08:10Z"
+ },
+ {
+  "id": "GHSA-9q7f-p82q-6r7x",
+  "cve": "CVE-2026-161183",
+  "severity": "high",
+  "summary": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+  "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+  "published": "2026-12-28T19:09:33Z"
+ },
+ {
+  "id": "GHSA-x376-cmxx-85c7",
+  "cve": "CVE-2026-161175",
+  "severity": "high",
+  "summary": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+  "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+  "published": "2026-12-28T19:07:13Z"
+ },
+ {
+  "id": "GHSA-6x7h-hm8p-xch9",
+  "cve": "CVE-2026-161173",
+  "severity": "medium",
+  "summary": "MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+  "url": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9",
+  "published": "2026-12-28T19:06:08Z"
+ },
+ {
+  "id": "GHSA-jpf2-wjmq-x6cf",
+  "cve": "CVE-2026-161167",
+  "severity": "high",
+  "summary": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+  "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf",
+  "published": "2026-12-28T19:05:10Z"
+ },
+ {
+  "id": "GHSA-9p8q-vwgp-hx32",
+  "cve": "CVE-2026-161172",
+  "severity": "low",
+  "summary": "MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
+  "url": "https://github.com/advisories/GHSA-9p8q-vwgp-hx32",
+  "published": "2026-12-28T19:03:59Z"
+ },
+ {
+  "id": "GHSA-5xh9-366r-7965",
+  "cve": "CVE-2026-161168",
+  "severity": "medium",
+  "summary": "MantisBT: Custom-field write-access control bypass via group actions",
+  "url": "https://github.com/advisories/GHSA-5xh9-366r-7965",
+  "published": "2026-12-28T18:46:24Z"
+ },
+ {
+  "id": "GHSA-3rhv-q43w-vpjg",
+  "cve": "CVE-2026-161176",
+  "severity": "high",
+  "summary": "Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+  "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+  "published": "2026-12-28T18:43:56Z"
+ },
+ {
+  "id": "GHSA-jj96-5xwq-j8mx",
+  "cve": "CVE-2026-161177",
+  "severity": "medium",
+  "summary": "Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+  "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
+  "published": "2026-12-28T18:43:11Z"
+ },
+ {
+  "id": "GHSA-8vcw-c7rf-mfwq",
+  "cve": "CVE-2026-159084",
+  "severity": "low",
+  "summary": "Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+  "url": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq",
+  "published": "2026-12-28T18:16:54Z"
+ },
+ {
+  "id": "GHSA-4f24-j528-49r3",
+  "cve": "CVE-2026-159115",
+  "severity": "low",
+  "summary": "Forge: Certificates can be changed without invalidating their signature through another encoding",
+  "url": "https://github.com/advisories/GHSA-4f24-j528-49r3",
+  "published": "2026-12-28T17:00:10Z"
+ },
+ {
+  "id": "GHSA-wm65-64rq-rh8r",
+  "cve": "CVE-2026-55560",
+  "severity": "high",
+  "summary": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+  "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
+  "published": "2026-12-23T22:00:01Z"
+ },
+ {
+  "id": "GHSA-f37j-mqhm-fvh9",
+  "cve": null,
+  "severity": "medium",
+  "summary": "Novu: Environment-scoped API keys can read sibling-environment workflows",
+  "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
+  "published": "2026-12-23T19:16:05Z"
+ },
+ {
+  "id": "GHSA-wppr-qmp4-w627",
+  "cve": "CVE-2026-112148",
+  "severity": "medium",
+  "summary": "line/liff: DOM-based cross-site scripting",
+  "url": "https://github.com/advisories/GHSA-wppr-qmp4-w627",
+  "published": "2026-12-23T16:07:59Z"
+ },
+ {
+  "id": "GHSA-4pqj-3c56-5fqq",
+  "cve": "CVE-2026-59261",
+  "severity": "high",
+  "summary": "OpenClaw : Workspace dotenv files could override provider credentials",
+  "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
+  "published": "2026-12-22T22:46:54Z"
+ },
+ {
+  "id": "GHSA-crg9-c62w-j2p5",
+  "cve": "CVE-2026-100597",
+  "severity": "high",
+  "summary": "OpenClaw : OpenShell filesystem mutations could race path validation",
+  "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
+  "published": "2026-12-22T22:46:23Z"
+ },
+ {
+  "id": "GHSA-q9j5-4xr6-xqqw",
+  "cve": "CVE-2026-100593",
+  "severity": "medium",
+  "summary": "OpenClaw: Group activation changes could omit owner authorization",
+  "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
+  "published": "2026-12-22T22:45:48Z"
+ },
+ {
+  "id": "GHSA-8xxh-v4vc-qvm4",
+  "cve": "CVE-2026-100580",
+  "severity": "high",
+  "summary": "OpenClaw : Cron tool could accept mixed-case command payloads",
+  "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+  "published": "2026-12-22T22:45:16Z"
+ },
+ {
+  "id": "GHSA-4wvr-f35r-f8w4",
+  "cve": "CVE-2026-100579",
+  "severity": "high",
+  "summary": "OpenClaw : message.action could trust spoofed requester provenance",
+  "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
+  "published": "2026-12-22T22:44:44Z"
+ },
+ {
+  "id": "GHSA-72p2-79fg-pvph",
+  "cve": "CVE-2026-100574",
+  "severity": "medium",
+  "summary": "OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+  "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
+  "published": "2026-12-22T22:44:16Z"
+ },
+ {
+  "id": "GHSA-5mrc-77hj-xjxv",
+  "cve": "CVE-2026-100570",
+  "severity": "high",
+  "summary": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+  "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
+  "published": "2026-12-22T22:43:47Z"
+ },
+ {
+  "id": "GHSA-26xg-pprf-xrpv",
+  "cve": "CVE-2026-150361",
+  "severity": "high",
+  "summary": "zeep: XML Signature Wrapping in WS-Security signature verification",
+  "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
+  "published": "2026-12-22T19:48:55Z"
+ },
+ {
+  "id": "GHSA-67qx-9g9r-35qr",
+  "cve": "CVE-2026-145164",
+  "severity": "high",
+  "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+  "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
+  "published": "2026-12-22T19:48:52Z"
+ },
+ {
+  "id": "GHSA-5hp9-7522-fv96",
+  "cve": "CVE-2026-129313",
+  "severity": "medium",
+  "summary": "@enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+  "url": "https://github.com/advisories/GHSA-5hp9-7522-fv96",
+  "published": "2026-12-22T19:48:45Z"
+ },
+ {
+  "id": "GHSA-8g6g-w2rq-xcmc",
+  "cve": "CVE-2026-145156",
+  "severity": "medium",
+  "summary": "sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+  "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
+  "published": "2026-12-22T19:47:59Z"
+ },
+ {
+  "id": "GHSA-97x5-8pm7-xfp7",
+  "cve": "CVE-2026-102648",
+  "severity": "medium",
+  "summary": "OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+  "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7",
+  "published": "2026-12-22T19:47:34Z"
+ },
+ {
+  "id": "GHSA-xq25-2x9w-94w9",
+  "cve": "CVE-2026-102689",
+  "severity": "medium",
+  "summary": "OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
+  "url": "https://github.com/advisories/GHSA-xq25-2x9w-94w9",
+  "published": "2026-12-22T19:47:24Z"
+ },
+ {
+  "id": "GHSA-qcqm-7432-wg7r",
+  "cve": "CVE-2026-104878",
+  "severity": "high",
+  "summary": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
+  "url": "https://github.com/advisories/GHSA-qcqm-7432-wg7r",
+  "published": "2026-12-22T19:47:08Z"
+ },
+ {
+  "id": "GHSA-6jpj-522x-53vv",
+  "cve": "CVE-2026-104197",
+  "severity": "medium",
+  "summary": "OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
+  "url": "https://github.com/advisories/GHSA-6jpj-522x-53vv",
+  "published": "2026-12-22T19:46:35Z"
+ },
+ {
+  "id": "GHSA-q57w-g8rw-8595",
+  "cve": "CVE-2026-86600",
+  "severity": "high",
+  "summary": "Snowflake drivers: Workload identity attestation generated before login host validation",
+  "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595",
+  "published": "2026-12-22T19:45:53Z"
+ },
+ {
+  "id": "GHSA-28q5-j9qm-gx35",
+  "cve": "CVE-2026-149154",
+  "severity": "medium",
+  "summary": "NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
+  "url": "https://github.com/advisories/GHSA-28q5-j9qm-gx35",
+  "published": "2026-12-22T19:45:23Z"
+ },
+ {
+  "id": "GHSA-m62h-gqp7-9jrw",
+  "cve": "CVE-2026-77565",
+  "severity": "low",
+  "summary": "DevGuard may allow adding arbitrary users to an organization without their consent",
+  "url": "https://github.com/advisories/GHSA-m62h-gqp7-9jrw",
+  "published": "2026-12-22T19:45:14Z"
+ },
+ {
+  "id": "GHSA-x439-jhfh-v9x2",
+  "cve": "CVE-2026-102343",
+  "severity": "high",
+  "summary": "chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+  "url": "https://github.com/advisories/GHSA-x439-jhfh-v9x2",
+  "published": "2026-12-22T19:44:50Z"
+ },
+ {
+  "id": "GHSA-qq8c-fch4-cxq7",
+  "cve": "CVE-2026-102288",
+  "severity": "high",
+  "summary": "fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
+  "url": "https://github.com/advisories/GHSA-qq8c-fch4-cxq7",
+  "published": "2026-12-22T19:44:39Z"
+ }
+]

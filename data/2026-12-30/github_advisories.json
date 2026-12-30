@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GHSA-fqqw-8w82-9whr",
+  "cve": "CVE-2026-162103",
+  "severity": "high",
+  "summary": "HTML Minifier: Template injection through escaped template delimiters that minification decodes",
+  "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr",
+  "published": "2026-12-30T00:52:20Z"
+ },
+ {
+  "id": "GHSA-xj2w-hgmw-33h3",
+  "cve": "CVE-2026-162104",
+  "severity": "medium",
+  "summary": "HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
+  "url": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3",
+  "published": "2026-12-30T00:51:28Z"
+ },
+ {
+  "id": "GHSA-2c5r-wgj8-9fr5",
+  "cve": "CVE-2026-159085",
+  "severity": "low",
+  "summary": "Forge: pem.decode() reads a different PEM message than other parsers",
+  "url": "https://github.com/advisories/GHSA-2c5r-wgj8-9fr5",
+  "published": "2026-12-30T00:50:51Z"
+ },
+ {
+  "id": "GHSA-6jp5-wpxx-g65c",
+  "cve": "CVE-2026-159083",
+  "severity": "high",
+  "summary": "Forge: Denial of service via many signature checks in certificate chain verification",
+  "url": "https://github.com/advisories/GHSA-6jp5-wpxx-g65c",
+  "published": "2026-12-30T00:49:31Z"
+ },
+ {
+  "id": "GHSA-gf9w-p28v-g2cc",
+  "cve": "CVE-2026-161285",
+  "severity": "medium",
+  "summary": "Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
+  "url": "https://github.com/advisories/GHSA-gf9w-p28v-g2cc",
+  "published": "2026-12-30T00:48:15Z"
+ },
+ {
+  "id": "GHSA-w9q8-q27m-pgqx",
+  "cve": "CVE-2026-161283",
+  "severity": "medium",
+  "summary": "Forge: TLS client certificate requirement bypass via session resumption",
+  "url": "https://github.com/advisories/GHSA-w9q8-q27m-pgqx",
+  "published": "2026-12-30T00:47:04Z"
+ },
+ {
+  "id": "GHSA-wh4r-fjr5-fj52",
+  "cve": "CVE-2026-161284",
+  "severity": "high",
+  "summary": "Forge: TLS server certificate verification bypass via sessions of other hosts",
+  "url": "https://github.com/advisories/GHSA-wh4r-fjr5-fj52",
+  "published": "2026-12-30T00:46:16Z"
+ },
+ {
+  "id": "GHSA-7v6x-962f-pq9p",
+  "cve": "CVE-2026-161286",
+  "severity": "high",
+  "summary": "Forge: TLS certificate verification bypass when replies are processed synchronously",
+  "url": "https://github.com/advisories/GHSA-7v6x-962f-pq9p",
+  "published": "2026-12-30T00:45:55Z"
+ },
+ {
+  "id": "GHSA-54mv-5qqw-jjmg",
+  "cve": "CVE-2026-161287",
+  "severity": "high",
+  "summary": "Forge: Denial of service via long host names in X.509 name constraint checks",
+  "url": "https://github.com/advisories/GHSA-54mv-5qqw-jjmg",
+  "published": "2026-12-30T00:45:06Z"
+ },
+ {
+  "id": "GHSA-h4px-73qx-fmc4",
+  "cve": "CVE-2026-161966",
+  "severity": "low",
+  "summary": "node-tar: On Windows, extract() writes a file through a symbolic link whose target does not exist",
+  "url": "https://github.com/advisories/GHSA-h4px-73qx-fmc4",
+  "published": "2026-12-30T00:44:21Z"
+ },
+ {
+  "id": "GHSA-xwg2-h89f-j6f4",
+  "cve": "CVE-2026-162106",
+  "severity": "medium",
+  "summary": "HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block",
+  "url": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4",
+  "published": "2026-12-30T00:43:42Z"
+ },
+ {
+  "id": "GHSA-p9q2-3w37-w9wr",
+  "cve": "CVE-2026-162207",
+  "severity": "medium",
+  "summary": "minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
+  "url": "https://github.com/advisories/GHSA-p9q2-3w37-w9wr",
+  "published": "2026-12-30T00:40:10Z"
+ },
+ {
+  "id": "GHSA-q375-c72j-q2hj",
+  "cve": "CVE-2026-161970",
+  "severity": "low",
+  "summary": "node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode()",
+  "url": "https://github.com/advisories/GHSA-q375-c72j-q2hj",
+  "published": "2026-12-30T00:37:53Z"
+ },
+ {
+  "id": "GHSA-wjh6-3hx9-jchm",
+  "cve": "CVE-2026-162118",
+  "severity": "high",
+  "summary": "Vite+: Code execution via project registry settings forwarded by npm",
+  "url": "https://github.com/advisories/GHSA-wjh6-3hx9-jchm",
+  "published": "2026-12-30T00:21:53Z"
+ },
+ {
+  "id": "GHSA-q3h3-j3ww-q67p",
+  "cve": "CVE-2026-161198",
+  "severity": "high",
+  "summary": "Cube: SQL Injection in the Pinot, Dremio and JDBC drivers via a specially crafted request",
+  "url": "https://github.com/advisories/GHSA-q3h3-j3ww-q67p",
+  "published": "2026-12-30T00:21:02Z"
+ },
+ {
+  "id": "GHSA-2292-gf72-4xc6",
+  "cve": "CVE-2026-161196",
+  "severity": "high",
+  "summary": "Cube: SQL Injection in the Athena driver via a specially crafted request",
+  "url": "https://github.com/advisories/GHSA-2292-gf72-4xc6",
+  "published": "2026-12-30T00:18:35Z"
+ },
+ {
+  "id": "GHSA-5cx5-32j5-vrmm",
+  "cve": "CVE-2026-162116",
+  "severity": "medium",
+  "summary": "Mongoose: Own `__proto__` keys in query and aggregate options inject inherited options, bypassing application-side option filtering",
+  "url": "https://github.com/advisories/GHSA-5cx5-32j5-vrmm",
+  "published": "2026-12-30T00:15:59Z"
+ },
+ {
+  "id": "GHSA-8qm5-hj8f-2jcg",
+  "cve": "CVE-2026-162107",
+  "severity": "medium",
+  "summary": "HTML Minifier: XSS through malformed markup read differently than in browsers",
+  "url": "https://github.com/advisories/GHSA-8qm5-hj8f-2jcg",
+  "published": "2026-12-30T00:14:11Z"
+ },
+ {
+  "id": "GHSA-rhj3-8v7v-9x9v",
+  "cve": "CVE-2026-162109",
+  "severity": "medium",
+  "summary": "HTML Minifier: XSS through content of `noscript`, `noframes`, and `noembed` elements",
+  "url": "https://github.com/advisories/GHSA-rhj3-8v7v-9x9v",
+  "published": "2026-12-30T00:10:01Z"
+ },
+ {
+  "id": "GHSA-8hjf-fpv2-qp3w",
+  "cve": "CVE-2026-162110",
+  "severity": "high",
+  "summary": "HTML Minifier: Denial of service through quadratic processing time on crafted input",
+  "url": "https://github.com/advisories/GHSA-8hjf-fpv2-qp3w",
+  "published": "2026-12-30T00:08:48Z"
+ },
+ {
+  "id": "GHSA-64vc-xmc6-68xc",
+  "cve": "CVE-2026-162112",
+  "severity": "medium",
+  "summary": "HTML Minifier: `minifyURLs` origin confusion: same-origin URLs rewritten to `javascript:` (XSS) or cross-origin hosts",
+  "url": "https://github.com/advisories/GHSA-64vc-xmc6-68xc",
+  "published": "2026-12-30T00:08:12Z"
+ },
+ {
+  "id": "GHSA-w94h-pxwq-2r67",
+  "cve": "CVE-2026-162111",
+  "severity": "medium",
+  "summary": "HTML Minifier: XSS through `processScripts` templates when `decodeEntities` or `minifyCSS` is enabled",
+  "url": "https://github.com/advisories/GHSA-w94h-pxwq-2r67",
+  "published": "2026-12-30T00:06:35Z"
+ },
+ {
+  "id": "GHSA-ff83-cvp9-h5h3",
+  "cve": "CVE-2026-162142",
+  "severity": "high",
+  "summary": "Vite+: Repository .npmrc can plant a shared pnpm binary that the global shim and other projects later execute",
+  "url": "https://github.com/advisories/GHSA-ff83-cvp9-h5h3",
+  "published": "2026-12-30T00:01:01Z"
+ },
+ {
+  "id": "GHSA-w3fr-4c3g-xhw3",
+  "cve": "CVE-2026-162119",
+  "severity": "high",
+  "summary": "Vite+: Untrusted repository code execution —  `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs`",
+  "url": "https://github.com/advisories/GHSA-w3fr-4c3g-xhw3",
+  "published": "2026-12-29T23:58:50Z"
+ },
+ {
+  "id": "GHSA-9hp4-wvx6-pwcw",
+  "cve": "CVE-2026-162180",
+  "severity": "high",
+  "summary": "Vite+: Code execution via unverified user-selected package manager download from a repository-named registry",
+  "url": "https://github.com/advisories/GHSA-9hp4-wvx6-pwcw",
+  "published": "2026-12-29T23:57:21Z"
+ },
+ {
+  "id": "GHSA-h9gv-f842-2hfx",
+  "cve": "CVE-2026-162169",
+  "severity": "high",
+  "summary": "Vite+: Repository-controlled vite-plus package executes during shell completion",
+  "url": "https://github.com/advisories/GHSA-h9gv-f842-2hfx",
+  "published": "2026-12-29T23:54:58Z"
+ },
+ {
+  "id": "GHSA-p3g4-mcgr-866r",
+  "cve": "CVE-2026-161190",
+  "severity": "high",
+  "summary": "python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
+  "url": "https://github.com/advisories/GHSA-p3g4-mcgr-866r",
+  "published": "2026-12-29T23:53:56Z"
+ },
+ {
+  "id": "GHSA-4fq2-59rh-c7cw",
+  "cve": "CVE-2026-162009",
+  "severity": "medium",
+  "summary": "node-tar creates a symlink pointing outside the extraction directory on Linux and macOS",
+  "url": "https://github.com/advisories/GHSA-4fq2-59rh-c7cw",
+  "published": "2026-12-29T23:48:59Z"
+ },
+ {
+  "id": "GHSA-fv35-hr65-fh5c",
+  "cve": "CVE-2026-161993",
+  "severity": "medium",
+  "summary": "node-tar: Archive paths of repeated `c:` roots cost quadratic CPU on extraction",
+  "url": "https://github.com/advisories/GHSA-fv35-hr65-fh5c",
+  "published": "2026-12-29T23:41:53Z"
+ },
+ {
+  "id": "GHSA-g43v-85q5-vxpx",
+  "cve": "CVE-2026-161290",
+  "severity": "high",
+  "summary": " Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()",
+  "url": "https://github.com/advisories/GHSA-g43v-85q5-vxpx",
+  "published": "2026-12-29T23:36:24Z"
+ },
+ {
+  "id": "GHSA-v534-89xw-5wvm",
+  "cve": "CVE-2026-161288",
+  "severity": "high",
+  "summary": "Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain()",
+  "url": "https://github.com/advisories/GHSA-v534-89xw-5wvm",
+  "published": "2026-12-29T23:35:34Z"
+ },
+ {
+  "id": "GHSA-hvfg-x766-5wj9",
+  "cve": "CVE-2026-161291",
+  "severity": "high",
+  "summary": "Forge: ASN.1 quadratic parsing time via BIT STRING decoding",
+  "url": "https://github.com/advisories/GHSA-hvfg-x766-5wj9",
+  "published": "2026-12-29T23:34:48Z"
+ },
+ {
+  "id": "GHSA-6pgf-8pq2-6hv6",
+  "cve": "CVE-2026-161292",
+  "severity": "high",
+  "summary": "Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys",
+  "url": "https://github.com/advisories/GHSA-6pgf-8pq2-6hv6",
+  "published": "2026-12-29T23:34:25Z"
+ },
+ {
+  "id": "GHSA-c8g7-6j84-27x3",
+  "cve": "CVE-2026-161305",
+  "severity": "low",
+  "summary": "Forge: ASN.1 OID arcs not validated as decimal numbers in asn1.oidToDer",
+  "url": "https://github.com/advisories/GHSA-c8g7-6j84-27x3",
+  "published": "2026-12-29T23:30:55Z"
+ },
+ {
+  "id": "GHSA-fmgx-xj44-xhxr",
+  "cve": "CVE-2026-161304",
+  "severity": "high",
+  "summary": "Forge: RSA public-key operations accept keys of any size",
+  "url": "https://github.com/advisories/GHSA-fmgx-xj44-xhxr",
+  "published": "2026-12-29T23:30:19Z"
+ },
+ {
+  "id": "GHSA-2j99-9xr9-8qvj",
+  "cve": "CVE-2026-161308",
+  "severity": "low",
+  "summary": "Forge: Incomplete PKCS#7 padding validation in RC2 decryption",
+  "url": "https://github.com/advisories/GHSA-2j99-9xr9-8qvj",
+  "published": "2026-12-29T23:29:42Z"
+ },
+ {
+  "id": "GHSA-764j-84wf-2r33",
+  "cve": null,
+  "severity": "critical",
+  "summary": "brotlic-sys has out-of-bounds write in bundled brotli C decoder",
+  "url": "https://github.com/advisories/GHSA-764j-84wf-2r33",
+  "published": "2026-12-29T23:28:34Z"
+ },
+ {
+  "id": "GHSA-c9gr-gmg4-2vqv",
+  "cve": null,
+  "severity": "low",
+  "summary": "github.com/andybalholm/brotli has a panic when decoding malformed brotli-compressed data",
+  "url": "https://github.com/advisories/GHSA-c9gr-gmg4-2vqv",
+  "published": "2026-12-29T23:27:56Z"
+ },
+ {
+  "id": "GHSA-fqv4-87wh-p5jg",
+  "cve": null,
+  "severity": "high",
+  "summary": "blink-server: Agent-authenticated OTLP requests reach the Node.js Brotli decoder (CVE-2026-111497)",
+  "url": "https://github.com/advisories/GHSA-fqv4-87wh-p5jg",
+  "published": "2026-12-29T23:26:50Z"
+ },
+ {
+  "id": "GHSA-jc59-wq3q-r794",
+  "cve": null,
+  "severity": "high",
+  "summary": "@coder/xum and mux have nauthenticated request bodies and server responses reach the Node.js Brotli decoder (CVE-2026-111497)",
+  "url": "https://github.com/advisories/GHSA-jc59-wq3q-r794",
+  "published": "2026-12-29T23:23:51Z"
+ }
+]

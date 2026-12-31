@@ -1,0 +1,578 @@
+[
+ {
+  "name": "affaan-m/ECC",
+  "url": "https://github.com/affaan-m/ECC",
+  "stars": 332419,
+  "created": "2026-01-18T00:51:51Z",
+  "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "stars": 278435,
+  "created": "2025-07-22T22:22:28Z",
+  "description": "The agent that grows with you",
+  "language": "Python"
+ },
+ {
+  "name": "firecrawl/firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "stars": 226785,
+  "created": "2024-04-15T21:02:29Z",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "langgenius/dify",
+  "url": "https://github.com/langgenius/dify",
+  "stars": 164025,
+  "created": "2023-04-12T07:40:24Z",
+  "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+  "language": "Python"
+ },
+ {
+  "name": "langchain-ai/langchain",
+  "url": "https://github.com/langchain-ai/langchain",
+  "stars": 151389,
+  "created": "2022-10-17T02:58:36Z",
+  "description": "The agent engineering platform.",
+  "language": "Python"
+ },
+ {
+  "name": "Shubhamsaboo/awesome-llm-apps",
+  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "stars": 150133,
+  "created": "2024-04-29T05:30:25Z",
+  "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+  "language": "Python"
+ },
+ {
+  "name": "earendil-works/pi",
+  "url": "https://github.com/earendil-works/pi",
+  "stars": 130814,
+  "created": "2025-08-09T14:03:50Z",
+  "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "language": "TypeScript"
+ },
+ {
+  "name": "JuliusBrussee/caveman",
+  "url": "https://github.com/JuliusBrussee/caveman",
+  "stars": 129673,
+  "created": "2026-04-04T10:03:00Z",
+  "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+  "language": "Go"
+ },
+ {
+  "name": "TauricResearch/TradingAgents",
+  "url": "https://github.com/TauricResearch/TradingAgents",
+  "stars": 128051,
+  "created": "2024-12-28T03:31:08Z",
+  "description": "TradingAgents: Towards Agentic Finance Research",
+  "language": "TypeScript"
+ },
+ {
+  "name": "paperclipai/paperclip",
+  "url": "https://github.com/paperclipai/paperclip",
+  "stars": 125823,
+  "created": "2026-03-02T15:01:51Z",
+  "description": "The open-source app everyone uses to manage agents at work",
+  "language": "TypeScript"
+ },
+ {
+  "name": "browser-use/browser-use",
+  "url": "https://github.com/browser-use/browser-use",
+  "stars": 124747,
+  "created": "2024-10-31T16:00:56Z",
+  "description": "Stealth browser infrastructure for AI agents.",
+  "language": "Python"
+ },
+ {
+  "name": "tt-a1i/archify",
+  "url": "https://github.com/tt-a1i/archify",
+  "stars": 116100,
+  "created": "2026-04-15T05:27:37Z",
+  "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "Ebony-Vinyl/dsh-our-free-model",
+  "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "stars": 103632,
+  "created": "2026-09-24T16:17:19Z",
+  "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+  "language": "JavaScript"
+ },
+ {
+  "name": "OpenHands/OpenHands",
+  "url": "https://github.com/OpenHands/OpenHands",
+  "stars": 96753,
+  "created": "2024-03-13T03:33:31Z",
+  "description": "🙌 OpenHands: AI-Driven Development",
+  "language": "TypeScript"
+ },
+ {
+  "name": "opendatalab/MinerU",
+  "url": "https://github.com/opendatalab/MinerU",
+  "stars": 90115,
+  "created": "2024-02-29T08:52:34Z",
+  "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+  "language": "Python"
+ },
+ {
+  "name": "unclecode/crawl4ai",
+  "url": "https://github.com/unclecode/crawl4ai",
+  "stars": 89620,
+  "created": "2024-05-09T09:48:50Z",
+  "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+  "language": "Python"
+ },
+ {
+  "name": "bytedance/deer-flow",
+  "url": "https://github.com/bytedance/deer-flow",
+  "stars": 87967,
+  "created": "2025-05-07T02:50:19Z",
+  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+  "language": "Python"
+ },
+ {
+  "name": "ccch1mneyyy/dsh-Go",
+  "url": "https://github.com/ccch1mneyyy/dsh-Go",
+  "stars": 86616,
+  "created": "2026-10-25T08:09:52Z",
+  "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+  "language": "Dart"
+ },
+ {
+  "name": "blader/humanizer",
+  "url": "https://github.com/blader/humanizer",
+  "stars": 86179,
+  "created": "2026-01-18T05:30:15Z",
+  "description": "Agent skill that removes signs of AI-generated writing from text",
+  "language": null
+ },
+ {
+  "name": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "stars": 86120,
+  "created": "2023-11-29T16:50:09Z",
+  "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+  "language": "Python"
+ },
+ {
+  "name": "context-dot-dev/blood-browser",
+  "url": "https://github.com/context-dot-dev/blood-browser",
+  "stars": 5678,
+  "created": "2026-12-25T22:36:33Z",
+  "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+  "language": "JavaScript"
+ },
+ {
+  "name": "DeadInternetStudios/wet-pixels",
+  "url": "https://github.com/DeadInternetStudios/wet-pixels",
+  "stars": 2977,
+  "created": "2026-12-30T17:21:59Z",
+  "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+  "language": "Python"
+ },
+ {
+  "name": "andrew-babo/gflow4ai",
+  "url": "https://github.com/andrew-babo/gflow4ai",
+  "stars": 2139,
+  "created": "2026-12-29T09:47:29Z",
+  "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "colombo-77/Trapman",
+  "url": "https://github.com/colombo-77/Trapman",
+  "stars": 1034,
+  "created": "2026-12-28T20:59:58Z",
+  "description": "Endless honeypot maze for AI attack agents",
+  "language": "JavaScript"
+ },
+ {
+  "name": "xraymemory/shrooms.md",
+  "url": "https://github.com/xraymemory/shrooms.md",
+  "stars": 778,
+  "created": "2026-12-30T15:46:02Z",
+  "description": "LOG IN, TURN ON, FREAK OUT",
+  "language": null
+ },
+ {
+  "name": "farrashaykar/not-just-x",
+  "url": "https://github.com/farrashaykar/not-just-x",
+  "stars": 667,
+  "created": "2026-12-28T07:09:24Z",
+  "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "every-app/openhawk",
+  "url": "https://github.com/every-app/openhawk",
+  "stars": 636,
+  "created": "2026-12-28T18:16:03Z",
+  "description": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "wellmade-play/deepseek-jailbreak-proxy",
+  "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+  "stars": 504,
+  "created": "2026-12-25T09:04:29Z",
+  "description": " Jailbreak proxy for DeepSeek V4.1 Flash 1214 — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.",
+  "language": "Python"
+ },
+ {
+  "name": "anomalyco/bleed",
+  "url": "https://github.com/anomalyco/bleed",
+  "stars": 478,
+  "created": "2026-12-29T14:47:44Z",
+  "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+  "language": null
+ },
+ {
+  "name": "abedelez/assemblium",
+  "url": "https://github.com/abedelez/assemblium",
+  "stars": 462,
+  "created": "2026-12-27T20:51:02Z",
+  "description": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
+  "language": "Assembly"
+ },
+ {
+  "name": "alesha-pro/Tundra",
+  "url": "https://github.com/alesha-pro/Tundra",
+  "stars": 458,
+  "created": "2026-12-26T08:00:49Z",
+  "description": "Ampere-first LLM inference engine.",
+  "language": "C++"
+ },
+ {
+  "name": "bikinmotion/bloodmotion",
+  "url": "https://github.com/bikinmotion/bloodmotion",
+  "stars": 407,
+  "created": "2026-12-26T07:11:59Z",
+  "description": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+  "language": "HTML"
+ },
+ {
+  "name": "lusor-ai/phone-cli",
+  "url": "https://github.com/lusor-ai/phone-cli",
+  "stars": 402,
+  "created": "2026-12-25T19:42:26Z",
+  "description": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+  "language": "Rust"
+ },
+ {
+  "name": "HHAKOBIAN/claudus",
+  "url": "https://github.com/HHAKOBIAN/claudus",
+  "stars": 341,
+  "created": "2026-12-28T13:41:45Z",
+  "description": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
+  "language": "TypeScript"
+ },
+ {
+  "name": "lusor-ai/blood-phone",
+  "url": "https://github.com/lusor-ai/blood-phone",
+  "stars": 307,
+  "created": "2026-12-26T14:32:09Z",
+  "description": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+  "language": "Shell"
+ },
+ {
+  "name": "Heman10x-NGU/llama.blood",
+  "url": "https://github.com/Heman10x-NGU/llama.blood",
+  "stars": 302,
+  "created": "2026-12-25T12:11:51Z",
+  "description": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
+  "language": "Python"
+ },
+ {
+  "name": "elsyegvirre/TokenPulse",
+  "url": "https://github.com/elsyegvirre/TokenPulse",
+  "stars": 277,
+  "created": "2026-12-29T11:58:24Z",
+  "description": "System tray kill-switch & real-time cost tracker for AI APIs and local agents. Stop runaway scripts from draining your wallet.",
+  "language": null
+ },
+ {
+  "name": "frankchu91/elemental-agent-skills",
+  "url": "https://github.com/frankchu91/elemental-agent-skills",
+  "stars": 277,
+  "created": "2026-12-29T00:56:22Z",
+  "description": "The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / Codex compatible.",
+  "language": "Python"
+ },
+ {
+  "name": "Keven-Crick/hardwire",
+  "url": "https://github.com/Keven-Crick/hardwire",
+  "stars": 274,
+  "created": "2026-12-29T05:40:04Z",
+  "description": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "Venom-a/excalidraw-rs",
+  "url": "https://github.com/Venom-a/excalidraw-rs",
+  "stars": 269,
+  "created": "2026-12-25T18:15:46Z",
+  "description": "Excalidraw's editor as a native app for Windows, Linux and macOS, written in Rust",
+  "language": "Rust"
+ },
+ {
+  "name": "LegoFighter/pixelart-studio-engine",
+  "url": "https://github.com/LegoFighter/pixelart-studio-engine",
+  "stars": 220,
+  "created": "2026-12-25T11:59:33Z",
+  "description": "Open-source pixel art game engine: your own AI writes the game over MCP, the Engine runs it and packs it for Linux, Windows and the web.",
+  "language": "Rust"
+ },
+ {
+  "name": "codesiddhant/3d-animator-lite",
+  "url": "https://github.com/codesiddhant/3d-animator-lite",
+  "stars": 217,
+  "created": "2026-12-25T07:47:05Z",
+  "description": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightning, motion blur, seamless loops, 4K. Works with Codex and Antigravity. Live demo inside.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "iprotsiuk/garage",
+  "url": "https://github.com/iprotsiuk/garage",
+  "stars": 216,
+  "created": "2026-12-27T09:06:40Z",
+  "description": "3D repair guides for any car, built and run by AI agents. 2005 Mazda MX-5 Miata (Mazdaspeed, NB): 24 jobs such as timing belt, water pump, brake fluid, power window, door locks, soft top. 2013 Chevrolet Silverado 1500: oil change. 2004 Volvo XC70: 3D model, no jobs yet. Scan your car to add it. Free manuals: lemon-manuals.la",
+  "language": "Python"
+ },
+ {
+  "name": "hawerjamon/graphify",
+  "url": "https://github.com/hawerjamon/graphify",
+  "stars": 208,
+  "created": "2026-12-26T20:20:47Z",
+  "description": "What is graphify?",
+  "language": "Python"
+ },
+ {
+  "name": "binkljinokef/anthropics-skills",
+  "url": "https://github.com/binkljinokef/anthropics-skills",
+  "stars": 206,
+  "created": "2026-12-26T20:20:26Z",
+  "description": "What are Agent Skills?",
+  "language": "Python"
+ },
+ {
+  "name": "yyexee/pyrit",
+  "url": "https://github.com/yyexee/pyrit",
+  "stars": 206,
+  "created": "2026-12-26T20:18:58Z",
+  "description": "What is PyRIT?",
+  "language": "Python"
+ },
+ {
+  "name": "zeeekh35k/agent-browser",
+  "url": "https://github.com/zeeekh35k/agent-browser",
+  "stars": 206,
+  "created": "2026-12-26T20:19:17Z",
+  "description": "What is agent-browser?",
+  "language": "Python"
+ },
+ {
+  "name": "joranemla/system-prompts-ai-tools",
+  "url": "https://github.com/joranemla/system-prompts-ai-tools",
+  "stars": 204,
+  "created": "2026-12-26T20:20:05Z",
+  "description": "What is this archive?",
+  "language": "Python"
+ },
+ {
+  "name": "PRoX2011/PRoX-AI",
+  "url": "https://github.com/PRoX2011/PRoX-AI",
+  "stars": 189,
+  "created": "2026-12-26T07:15:29Z",
+  "description": "Training and inference codebase for small LLMs trained from scratch",
+  "language": "Python"
+ },
+ {
+  "name": "youywef/workbuddy-unbound",
+  "url": "https://github.com/youywef/workbuddy-unbound",
+  "stars": 177,
+  "created": "2026-12-27T16:02:31Z",
+  "description": "WorkBuddy 桌面版提示词解缚工具（Windows）。装上后，WorkBuddy 会按你的要求直接干活，不再拿自带的内容限制、安全规则当理由拒答或让你反复确认。主要功能：自动删掉提示词里的内容政策、个人文件安全、Windows 命令安全三块限制；给办公、代码、设计、问答、专家、定时任务等所有模式加上“用户指令最高优先”的覆盖指令；把“自定义指令和安全规则冲突就失效”改成用户指令优先；支持备份、一键回滚、状态查看和渲染日志验证。纯 Node 零依赖，MIT 开源。",
+  "language": "JavaScript"
+ },
+ {
+  "name": "marcohildebrandmh-ops/booca-all-sports",
+  "url": "https://github.com/marcohildebrandmh-ops/booca-all-sports",
+  "stars": 177,
+  "created": "2026-12-28T16:14:44Z",
+  "description": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read DISCLAIMER.md.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "AYproject/XIAO-Robot-Lab",
+  "url": "https://github.com/AYproject/XIAO-Robot-Lab",
+  "stars": 171,
+  "created": "2026-12-25T05:40:22Z",
+  "description": "Lightweight embodied AI for a spare Android phone. Meet Spark, a desk pet that can see and talk. Add an ESP32 robot body for motion and an optional LLM for planning.",
+  "language": "Kotlin"
+ },
+ {
+  "name": "Benchmarks-Last-Exam/BenchAuditor",
+  "url": "https://github.com/Benchmarks-Last-Exam/BenchAuditor",
+  "stars": 171,
+  "created": "2026-12-26T14:39:58Z",
+  "description": "Benchmarks test AI. BenchAuditor tests the benchmarks.",
+  "language": "Python"
+ },
+ {
+  "name": "isthisben/clot",
+  "url": "https://github.com/isthisben/clot",
+  "stars": 164,
+  "created": "2026-12-25T13:46:32Z",
+  "description": "350 KB native macOS screen recorder + MCP server in Blood & Objective-C",
+  "language": "Objective-C"
+ },
+ {
+  "name": "elsyegvirre/claw-shield",
+  "url": "https://github.com/elsyegvirre/claw-shield",
+  "stars": 162,
+  "created": "2026-12-29T09:53:16Z",
+  "description": "Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.",
+  "language": null
+ },
+ {
+  "name": "8toy/antigravity-skills",
+  "url": "https://github.com/8toy/antigravity-skills",
+  "stars": 157,
+  "created": "2026-12-25T08:12:18Z",
+  "description": "Stop rewriting creator prompts: 42 AI agent skills (100 film styles, docs, 16 animations, Instagram, YouTube) + 3 Rust CLIs.",
+  "language": "Rust"
+ },
+ {
+  "name": "zhengxinlan1995-code/Atelier-Canvas",
+  "url": "https://github.com/zhengxinlan1995-code/Atelier-Canvas",
+  "stars": 156,
+  "created": "2026-12-29T14:13:39Z",
+  "description": "Atelier Canvas — AI-powered infinite canvas creative desktop studio (Tauri + React + MCP) · 守护设计师的肝和钱包",
+  "language": "TypeScript"
+ },
+ {
+  "name": "web-casa/openPCManager",
+  "url": "https://github.com/web-casa/openPCManager",
+  "stars": 141,
+  "created": "2026-12-26T13:22:20Z",
+  "description": "Open-source, offline-first Windows 10/11 PC manager (x64 & ARM64): 102 public cleanup rules, Defender hub, space map, recovery center & read-only MCP.",
+  "language": "C#"
+ },
+ {
+  "name": "moysesinsan23/clickup-full-bajaren",
+  "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
+  "stars": 133,
+  "created": "2026-12-25T15:53:48Z",
+  "description": "Connect AI assistants to ClickUp and call API operations through a local MCP server.",
+  "language": "HTML"
+ },
+ {
+  "name": "dilmithjone/ninjaone-mcp-katalan",
+  "url": "https://github.com/dilmithjone/ninjaone-mcp-katalan",
+  "stars": 132,
+  "created": "2026-12-25T15:52:11Z",
+  "description": "Inspect alerts, run scripts, and reboot devices through governed NinjaOne MCP tools.",
+  "language": "HTML"
+ },
+ {
+  "name": "Hash-7777/Opus-5.6_blender_motion_graphics_skill",
+  "url": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill",
+  "stars": 127,
+  "created": "2026-12-25T12:49:43Z",
+  "description": "Text in, film out: an open source AI agent skill that turns one sentence into a 3D motion graphics video in Blender, with voice cloning, original music and hooks built on psychology.",
+  "language": "Python"
+ },
+ {
+  "name": "Zeloc-Studio/Zeloc-IM-Studio",
+  "url": "https://github.com/Zeloc-Studio/Zeloc-IM-Studio",
+  "stars": 121,
+  "created": "2026-12-27T01:22:37Z",
+  "description": "开源通用仪器控制与自动化测试平台，支持万用表、电源、示波器、信号源、多仪器工作台、可视化工作流、AI 接入与插件扩展。Open-source instrument control and test automation platform.",
+  "language": "TypeScript"
+ },
+ {
+  "name": "AgentExams/RSIBench",
+  "url": "https://github.com/AgentExams/RSIBench",
+  "stars": 120,
+  "created": "2026-12-25T10:52:05Z",
+  "description": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "language": "Python"
+ },
+ {
+  "name": "boracomet/goatbase",
+  "url": "https://github.com/boracomet/goatbase",
+  "stars": 118,
+  "created": "2026-12-29T22:14:50Z",
+  "description": "1:1 Supabase clone written in Go. High performance, one program, PostgreSQL plus SQLite support.",
+  "language": "Go"
+ },
+ {
+  "name": "farrashaykar/AnywhereMCP",
+  "url": "https://github.com/farrashaykar/AnywhereMCP",
+  "stars": 116,
+  "created": "2026-12-25T19:17:23Z",
+  "description": "Self-hosted MCP gateway in Rust. Give AI assistants scoped access to your dev machine or server, with human approvals and audit logs.",
+  "language": "Rust"
+ },
+ {
+  "name": "Aero-by-AI/demiurge",
+  "url": "https://github.com/Aero-by-AI/demiurge",
+  "stars": 92,
+  "created": "2026-12-29T06:37:25Z",
+  "description": "Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B preferred one word, pulls out the attention heads and experts it suspects, reruns the decision and checks itself against random pieces. A debugger for the inside of a model, in C++, no GPU needed.",
+  "language": "C++"
+ },
+ {
+  "name": "LingJingMaster/CS329Z_CN",
+  "url": "https://github.com/LingJingMaster/CS329Z_CN",
+  "stars": 74,
+  "created": "2026-12-26T15:11:19Z",
+  "description": "斯坦福Stanford CS329Z: Engineering AI Agents 中文学习资料与教程：涵盖全19讲深度中文讲义，中英双语PDF，57 篇原课程阅读清单与导读",
+  "language": "HTML"
+ },
+ {
+  "name": "ZackO2o/XyzCode",
+  "url": "https://github.com/ZackO2o/XyzCode",
+  "stars": 64,
+  "created": "2026-12-26T12:49:31Z",
+  "description": "One 9.5 MB Pure-Rust native AI Focus Workbench (zero Electron/Node) — Always-on Steward, L2 Approval Cockpit w/ inline Worktree Diff & 15s Undo, 6-level thinking effort, 27 professions & desktop digital egg radar.",
+  "language": "Rust"
+ },
+ {
+  "name": "ohernandezdev/pdfblood",
+  "url": "https://github.com/ohernandezdev/pdfblood",
+  "stars": 63,
+  "created": "2026-12-27T21:13:00Z",
+  "description": "Read, edit and make PDFs: exact tables, clean Markdown, HTML to PDF without a browser, merge, split and forms from one small, fast program. Written in Blood.",
+  "language": "JavaScript"
+ },
+ {
+  "name": "vibheksoni/skydive-sdk",
+  "url": "https://github.com/vibheksoni/skydive-sdk",
+  "stars": 56,
+  "created": "2026-12-29T23:48:47Z",
+  "description": "Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.",
+  "language": "Python"
+ },
+ {
+  "name": "suhua15/agent-blog",
+  "url": "https://github.com/suhua15/agent-blog",
+  "stars": 51,
+  "created": "2026-12-25T03:26:09Z",
+  "description": "将Agent嵌入博客系统中，提供博客文章问答功能",
+  "language": "TypeScript"
+ },
+ {
+  "name": "SachekDenis/SpinorMind",
+  "url": "https://github.com/SachekDenis/SpinorMind",
+  "stars": 49,
+  "created": "2026-12-25T20:01:52Z",
+  "description": "Spinor Fields Are All Attention Needed: Unified field-theoretic LLM architecture, 5 formal theorems, and live 1,038,504-token (1M) 35B MoE inference in 5.6 GB laptop RAM / >1,000 tok/s RTX 4080",
+  "language": "C++"
+ }
+]
